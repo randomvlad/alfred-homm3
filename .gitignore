@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Alfred: personal workflow configuration values
+workflow/prefs.plist
+
+# JetBrains: personal IDE state
+.idea/workspace.xml

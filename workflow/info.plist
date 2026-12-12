@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>com.randomvlad.alfred.homm3</string>
+	<key>category</key>
+	<string>Tools</string>
+	<key>connections</key>
+	<dict/>
+	<key>createdby</key>
+	<string>Vlad Poskatcheev</string>
+	<key>description</key>
+	<string>Quickly lookup Heroes of Might &amp; Magic 3 artifacts and more.</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Heroes of Might &amp; Magic 3 Search</string>
+	<key>objects</key>
+	<array/>
+	<key>readme</key>
+	<string></string>
+	<key>uidata</key>
+	<dict/>
+	<key>userconfigurationconfig</key>
+	<array/>
+	<key>webaddress</key>
+	<string>https://github.com/randomvlad/alfred-homm3</string>
+</dict>
+</plist>
