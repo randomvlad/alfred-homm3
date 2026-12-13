@@ -1,0 +1,2677 @@
+{
+  "artifacts": {
+    "generatedOn": "2026-12-12T01:47:09+00:00",
+    "count": 156,
+    "items": [
+      {
+        "name": "Centaur's Axe",
+        "expansionId": "1",
+        "slot": "Weapon",
+        "class": "Treasure",
+        "cost": 2000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 2
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Centaur%27s_Axe",
+        "imageFile": "images/Artifact_Centaur's_Axe.gif"
+      },
+      {
+        "name": "Blackshard of the Dead Knight",
+        "expansionId": "1",
+        "slot": "Weapon",
+        "class": "Minor",
+        "cost": 3000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 3
+          }
+        ],
+        "combo": "Part of Armor of the Damned",
+        "url": "https://heroes.thelazy.net/index.php/Blackshard_of_the_Dead_Knight",
+        "imageFile": "images/Artifact_Blackshard_of_the_Dead_Knight.gif"
+      },
+      {
+        "name": "Greater Gnoll's Flail",
+        "expansionId": "1",
+        "slot": "Weapon",
+        "class": "Minor",
+        "cost": 4000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 4
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Greater_Gnoll%27s_Flail",
+        "imageFile": "images/Artifact_Greater_Gnoll's_Flail.gif"
+      },
+      {
+        "name": "Ogre's Club of Havoc",
+        "expansionId": "1",
+        "slot": "Weapon",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 5
+          }
+        ],
+        "combo": "Part of Ironfist of the Ogre",
+        "url": "https://heroes.thelazy.net/index.php/Ogre%27s_Club_of_Havoc",
+        "imageFile": "images/Artifact_Ogre's_Club_of_Havoc.gif"
+      },
+      {
+        "name": "Sword of Hellfire",
+        "expansionId": "1",
+        "slot": "Weapon",
+        "class": "Major",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 6
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Sword_of_Hellfire",
+        "imageFile": "images/Artifact_Sword_of_Hellfire.gif"
+      },
+      {
+        "name": "Trident of Dominion",
+        "expansionId": "5",
+        "slot": "Weapon",
+        "class": "Major",
+        "cost": 7000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 7
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Trident_of_Dominion",
+        "imageFile": "images/Artifact_Trident_of_Dominion.gif"
+      },
+      {
+        "name": "Red Dragon Flame Tongue",
+        "expansionId": "1",
+        "slot": "Weapon",
+        "class": "Minor",
+        "cost": 4000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 2,
+            "defense": 2
+          }
+        ],
+        "combo": "Part of Power of the Dragon Father",
+        "url": "https://heroes.thelazy.net/index.php/Red_Dragon_Flame_Tongue",
+        "imageFile": "images/Artifact_Red_Dragon_Flame_Tongue.gif"
+      },
+      {
+        "name": "Titan's Gladius",
+        "expansionId": "1",
+        "slot": "Weapon",
+        "class": "Relic",
+        "cost": 10000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 12,
+            "defense": -3
+          }
+        ],
+        "combo": "Part of Titan's Thunder",
+        "url": "https://heroes.thelazy.net/index.php/Titan%27s_Gladius",
+        "imageFile": "images/Artifact_Titan's_Gladius.gif"
+      },
+      {
+        "name": "Sword of Judgement",
+        "expansionId": "1",
+        "slot": "Weapon",
+        "class": "Relic",
+        "cost": 20000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 5,
+            "defense": 5,
+            "power": 5,
+            "knowledge": 5
+          }
+        ],
+        "combo": "Part of Angelic Alliance",
+        "url": "https://heroes.thelazy.net/index.php/Sword_of_Judgement",
+        "imageFile": "images/Artifact_Sword_of_Judgement.gif"
+      },
+      {
+        "name": "Armageddon's Blade",
+        "expansionId": "2",
+        "slot": "Weapon",
+        "class": "Relic",
+        "cost": 50000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 3,
+            "defense": 3,
+            "power": 6,
+            "knowledge": 3
+          },
+          {
+            "type": "text",
+            "description": "Expert Armageddon"
+          },
+          {
+            "type": "text",
+            "description": "Immunity to Armageddon"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Armageddon%27s_Blade_(artifact)",
+        "imageFile": "images/Artifact_Armageddon's_Blade.gif"
+      },
+      {
+        "name": "Ironfist of the Ogre",
+        "expansionId": "5",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 20000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 5,
+            "defense": 5,
+            "power": 4,
+            "knowledge": 4
+          },
+          {
+            "type": "text",
+            "description": "Casts Expert Bloodlust,"
+          },
+          {
+            "type": "text",
+            "description": "Counterstrike, Fire Shield,"
+          },
+          {
+            "type": "text",
+            "description": "and Haste on all allies for 50 rounds"
+          }
+        ],
+        "combo": "Weapon/Shield/Helm/Torso",
+        "url": "https://heroes.thelazy.net/index.php/Ironfist_of_the_Ogre",
+        "imageFile": "images/Artifact_Ironfist_of_the_Ogre.gif"
+      },
+      {
+        "name": "Titan's Thunder",
+        "expansionId": "3",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 40000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 9,
+            "defense": 9,
+            "power": 8,
+            "knowledge": 8
+          },
+          {
+            "type": "text",
+            "description": "Expert Titan's Lightning Bolt"
+          },
+          {
+            "type": "text",
+            "description": "Adds a permanent Spell Book"
+          }
+        ],
+        "combo": "Weapon/Helm/Torso/Shield",
+        "url": "https://heroes.thelazy.net/index.php/Titan%27s_Thunder",
+        "imageFile": "images/Artifact_Titan's_Thunder.gif"
+      },
+      {
+        "name": "Angelic Alliance",
+        "expansionId": "3",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 84000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 21,
+            "defense": 21,
+            "power": 21,
+            "knowledge": 21
+          },
+          {
+            "type": "text",
+            "description": "Casts Expert Prayer on all allies for 10 rounds"
+          },
+          {
+            "type": "text",
+            "description": "No alignment penalty for mixing creatures from good and neutral towns (except for Conflux)"
+          }
+        ],
+        "combo": "Weapon/Torso/Necklace/Helm/Shield/Feet",
+        "url": "https://heroes.thelazy.net/index.php/Angelic_Alliance",
+        "imageFile": "images/Artifact_Angelic_Alliance.gif"
+      },
+      {
+        "name": "Shield of the Dwarven Lords",
+        "expansionId": "1",
+        "slot": "Shield",
+        "class": "Treasure",
+        "cost": 2000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "defense": 2
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Shield_of_the_Dwarven_Lords",
+        "imageFile": "images/Artifact_Shield_of_the_Dwarven_Lords.gif"
+      },
+      {
+        "name": "Shield of the Yawning Dead",
+        "expansionId": "1",
+        "slot": "Shield",
+        "class": "Minor",
+        "cost": 3000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "defense": 3
+          }
+        ],
+        "combo": "Part of Armor of the Damned",
+        "url": "https://heroes.thelazy.net/index.php/Shield_of_the_Yawning_Dead",
+        "imageFile": "images/Artifact_Shield_of_the_Yawning_Dead.gif"
+      },
+      {
+        "name": "Buckler of the Gnoll King",
+        "expansionId": "1",
+        "slot": "Shield",
+        "class": "Minor",
+        "cost": 4000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "defense": 4
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Buckler_of_the_Gnoll_King",
+        "imageFile": "images/Artifact_Buckler_of_the_Gnoll_King.gif"
+      },
+      {
+        "name": "Targ of the Rampaging Ogre",
+        "expansionId": "1",
+        "slot": "Shield",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "defense": 5
+          }
+        ],
+        "combo": "Part of Ironfist of the Ogre",
+        "url": "https://heroes.thelazy.net/index.php/Targ_of_the_Rampaging_Ogre",
+        "imageFile": "images/Artifact_Targ_of_the_Rampaging_Ogre.gif"
+      },
+      {
+        "name": "Shield of the Damned",
+        "expansionId": "1",
+        "slot": "Shield",
+        "class": "Major",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "defense": 6
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Shield_of_the_Damned",
+        "imageFile": "images/Artifact_Shield_of_the_Damned.gif"
+      },
+      {
+        "name": "Shield of Naval Glory",
+        "expansionId": "5",
+        "slot": "Shield",
+        "class": "Major",
+        "cost": 7000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "defense": 7
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Shield_of_Naval_Glory",
+        "imageFile": "images/Artifact_Shield_of_Naval_Glory.gif"
+      },
+      {
+        "name": "Dragon Scale Shield",
+        "expansionId": "1",
+        "slot": "Shield",
+        "class": "Major",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 3,
+            "defense": 3
+          }
+        ],
+        "combo": "Part of Power of the Dragon Father",
+        "url": "https://heroes.thelazy.net/index.php/Dragon_Scale_Shield",
+        "imageFile": "images/Artifact_Dragon_Scale_Shield.gif"
+      },
+      {
+        "name": "Lion's Shield of Courage",
+        "expansionId": "1",
+        "slot": "Shield",
+        "class": "Relic",
+        "cost": 16000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 4,
+            "defense": 4,
+            "power": 4,
+            "knowledge": 4
+          }
+        ],
+        "combo": "Part of Angelic Alliance",
+        "url": "https://heroes.thelazy.net/index.php/Lion%27s_Shield_of_Courage",
+        "imageFile": "images/Artifact_Lion's_Shield_of_Courage.gif"
+      },
+      {
+        "name": "Sentinel's Shield",
+        "expansionId": "1",
+        "slot": "Shield",
+        "class": "Relic",
+        "cost": 10000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": -3,
+            "defense": 12
+          }
+        ],
+        "combo": "Part of Titan's Thunder",
+        "url": "https://heroes.thelazy.net/index.php/Sentinel%27s_Shield",
+        "imageFile": "images/Artifact_Sentinel's_Shield.gif"
+      },
+      {
+        "name": "Breastplate of Petrified Wood",
+        "expansionId": "1",
+        "slot": "Torso",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "power": 1
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Breastplate_of_Petrified_Wood",
+        "imageFile": "images/Artifact_Breastplate_of_Petrified_Wood.gif"
+      },
+      {
+        "name": "Rib Cage",
+        "expansionId": "1",
+        "slot": "Torso",
+        "class": "Minor",
+        "cost": 3000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "power": 2
+          }
+        ],
+        "combo": "Part of Armor of the Damned",
+        "url": "https://heroes.thelazy.net/index.php/Rib_Cage",
+        "imageFile": "images/Artifact_Rib_Cage.gif"
+      },
+      {
+        "name": "Scales of the Greater Basilisk",
+        "expansionId": "1",
+        "slot": "Torso",
+        "class": "Minor",
+        "cost": 4000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "power": 3
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Scales_of_the_Greater_Basilisk",
+        "imageFile": "images/Artifact_Scales_of_the_Greater_Basilisk.gif"
+      },
+      {
+        "name": "Tunic of the Cyclops King",
+        "expansionId": "1",
+        "slot": "Torso",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "power": 4
+          }
+        ],
+        "combo": "Part of Ironfist of the Ogre",
+        "url": "https://heroes.thelazy.net/index.php/Tunic_of_the_Cyclops_King",
+        "imageFile": "images/Artifact_Tunic_of_the_Cyclops_King.gif"
+      },
+      {
+        "name": "Breastplate of Brimstone",
+        "expansionId": "1",
+        "slot": "Torso",
+        "class": "Major",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "power": 5
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Breastplate_of_Brimstone",
+        "imageFile": "images/Artifact_Breastplate_of_Brimstone.gif"
+      },
+      {
+        "name": "Royal Armor of Nix",
+        "expansionId": "5",
+        "slot": "Torso",
+        "class": "Major",
+        "cost": 7000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "power": 6
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Royal_Armor_of_Nix",
+        "imageFile": "images/Artifact_Royal_Armor_of_Nix.gif"
+      },
+      {
+        "name": "Armor of Wonder",
+        "expansionId": "1",
+        "slot": "Torso",
+        "class": "Minor",
+        "cost": 4000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 1,
+            "defense": 1,
+            "power": 1,
+            "knowledge": 1
+          }
+        ],
+        "combo": "Part of Angelic Alliance",
+        "url": "https://heroes.thelazy.net/index.php/Armor_of_Wonder",
+        "imageFile": "images/Artifact_Armor_of_Wonder.gif"
+      },
+      {
+        "name": "Plate of Dying Light",
+        "expansionId": "5",
+        "slot": "Torso",
+        "class": "Relic",
+        "cost": 10000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "-25% enemy Power skill"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Plate_of_Dying_Light",
+        "imageFile": "images/Artifact_Plate_of_Dying_Light.gif"
+      },
+      {
+        "name": "Dragon Scale Armor",
+        "expansionId": "1",
+        "slot": "Torso",
+        "class": "Relic",
+        "cost": 8000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 4,
+            "defense": 4
+          }
+        ],
+        "combo": "Part of Power of the Dragon Father",
+        "url": "https://heroes.thelazy.net/index.php/Dragon_Scale_Armor",
+        "imageFile": "images/Artifact_Dragon_Scale_Armor.gif"
+      },
+      {
+        "name": "Titan's Cuirass",
+        "expansionId": "1",
+        "slot": "Torso",
+        "class": "Relic",
+        "cost": 10000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "power": 10,
+            "knowledge": -2
+          }
+        ],
+        "combo": "Part of Titan's Thunder",
+        "url": "https://heroes.thelazy.net/index.php/Titan%27s_Cuirass",
+        "imageFile": "images/Artifact_Titan's_Cuirass.gif"
+      },
+      {
+        "name": "Armor of the Damned",
+        "expansionId": "3",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 12000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 3,
+            "defense": 3,
+            "power": 2,
+            "knowledge": 2
+          },
+          {
+            "type": "text",
+            "description": "Casts Expert Curse, Misfortune, Slow, and Weakness on all enemies for 50 rounds"
+          }
+        ],
+        "combo": "Torso/Weapon/Shield/Helmet",
+        "url": "https://heroes.thelazy.net/index.php/Armor_of_the_Damned",
+        "imageFile": "images/Artifact_Armor_of_the_Damned.gif"
+      },
+      {
+        "name": "Power of the Dragon Father",
+        "expansionId": "3",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 42000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 16,
+            "defense": 16,
+            "power": 16,
+            "knowledge": 16
+          },
+          {
+            "type": "text",
+            "description": "+1 Luck, +1 Morale"
+          },
+          {
+            "type": "text",
+            "description": "Immunity to lvl 1-4 spells"
+          }
+        ],
+        "combo": "Torso/All non-miscellaneous slots",
+        "url": "https://heroes.thelazy.net/index.php/Power_of_the_Dragon_Father",
+        "imageFile": "images/Artifact_Power_of_the_Dragon_Father.gif"
+      },
+      {
+        "name": "Helm of the Alabaster Unicorn",
+        "expansionId": "1",
+        "slot": "Helmet",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "knowledge": 1
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Helm_of_the_Alabaster_Unicorn",
+        "imageFile": "images/Artifact_Helm_of_the_Alabaster_Unicorn.gif"
+      },
+      {
+        "name": "Skull Helmet",
+        "expansionId": "1",
+        "slot": "Helmet",
+        "class": "Treasure",
+        "cost": 3000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "knowledge": 2
+          }
+        ],
+        "combo": "Part of Armor of the Damned",
+        "url": "https://heroes.thelazy.net/index.php/Skull_Helmet",
+        "imageFile": "images/Artifact_Skull_Helmet.gif"
+      },
+      {
+        "name": "Helm of Chaos",
+        "expansionId": "1",
+        "slot": "Helmet",
+        "class": "Minor",
+        "cost": 4000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "knowledge": 3
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Helm_of_Chaos",
+        "imageFile": "images/Artifact_Helm_of_Chaos.gif"
+      },
+      {
+        "name": "Crown of the Supreme Magi",
+        "expansionId": "1",
+        "slot": "Helmet",
+        "class": "Minor",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "knowledge": 4
+          }
+        ],
+        "combo": "Part of Ironfist of the Ogre",
+        "url": "https://heroes.thelazy.net/index.php/Crown_of_the_Supreme_Magi",
+        "imageFile": "images/Artifact_Crown_of_the_Supreme_Magi.gif"
+      },
+      {
+        "name": "Hellstorm Helmet",
+        "expansionId": "1",
+        "slot": "Helmet",
+        "class": "Major",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "knowledge": 5
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Hellstorm_Helmet",
+        "imageFile": "images/Artifact_Hellstorm_Helmet.gif"
+      },
+      {
+        "name": "Crown of the Five Seas",
+        "expansionId": "5",
+        "slot": "Helmet",
+        "class": "Major",
+        "cost": 7000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "knowledge": 6
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Crown_of_the_Five_Seas",
+        "imageFile": "images/Artifact_Crown_of_the_Five_Seas.gif"
+      },
+      {
+        "name": "Crown of Dragontooth",
+        "expansionId": "1",
+        "slot": "Helmet",
+        "class": "Relic",
+        "cost": 8000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "power": 4,
+            "knowledge": 4
+          }
+        ],
+        "combo": "Part of Power of the Dragon Father",
+        "url": "https://heroes.thelazy.net/index.php/Crown_of_Dragontooth",
+        "imageFile": "images/Artifact_Crown_of_Dragontooth.gif"
+      },
+      {
+        "name": "Thunder Helmet",
+        "expansionId": "1",
+        "slot": "Helmet",
+        "class": "Relic",
+        "cost": 10000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "power": -2,
+            "knowledge": 10
+          }
+        ],
+        "combo": "Part of Titan's Thunder",
+        "url": "https://heroes.thelazy.net/index.php/Thunder_Helmet",
+        "imageFile": "images/Artifact_Thunder_Helmet.gif"
+      },
+      {
+        "name": "Sea Captain's Hat",
+        "expansionId": "1",
+        "slot": "Helmet",
+        "class": "Relic",
+        "cost": 15000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+500 Movement points at sea"
+          },
+          {
+            "type": "text",
+            "description": "Summon Boat"
+          },
+          {
+            "type": "text",
+            "description": "Scuttle Boat"
+          },
+          {
+            "type": "text",
+            "description": "Protects army from whirlpools"
+          }
+        ],
+        "combo": "Part of Admiral's Hat",
+        "url": "https://heroes.thelazy.net/index.php/Sea_Captain%27s_Hat",
+        "imageFile": "images/Artifact_Sea_Captain's_Hat.gif"
+      },
+      {
+        "name": "Helm of Heavenly Enlightenment",
+        "expansionId": "1",
+        "slot": "Helmet",
+        "class": "Relic",
+        "cost": 24000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 6,
+            "defense": 6,
+            "power": 6,
+            "knowledge": 6
+          }
+        ],
+        "combo": "Part of Angelic Alliance",
+        "url": "https://heroes.thelazy.net/index.php/Helm_of_Heavenly_Enlightenment",
+        "imageFile": "images/Artifact_Helm_of_Heavenly_Enlightenment.gif"
+      },
+      {
+        "name": "Spellbinder's Hat",
+        "expansionId": "1",
+        "slot": "Helmet",
+        "class": "Relic",
+        "cost": 30000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "All lvl 5 Spells"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Spellbinder%27s_Hat",
+        "imageFile": "images/Artifact_Spellbinder's_Hat.gif"
+      },
+      {
+        "name": "Admiral's Hat",
+        "expansionId": "3",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 25000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1500 Movement points at sea"
+          },
+          {
+            "type": "text",
+            "description": "Summon Boat"
+          },
+          {
+            "type": "text",
+            "description": "Scuttle Boat"
+          },
+          {
+            "type": "text",
+            "description": "Protects army from whirlpools"
+          },
+          {
+            "type": "text",
+            "description": "No penalty for boarding/disembarking Boats"
+          },
+          {
+            "type": "text",
+            "description": "(Movement converted between land and sea)"
+          }
+        ],
+        "combo": "Helmet/Necklace",
+        "url": "https://heroes.thelazy.net/index.php/Admiral%27s_Hat",
+        "imageFile": "images/Artifact_Admiral's_Hat.gif"
+      },
+      {
+        "name": "Dragonbone Greaves",
+        "expansionId": "1",
+        "slot": "Feet",
+        "class": "Treasure",
+        "cost": 2000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "power": 1,
+            "knowledge": 1
+          }
+        ],
+        "combo": "Part of Power of the Dragon Father",
+        "url": "https://heroes.thelazy.net/index.php/Dragonbone_Greaves",
+        "imageFile": "images/Artifact_Dragonbone_Greaves.gif"
+      },
+      {
+        "name": "Sandals of the Saint",
+        "expansionId": "1",
+        "slot": "Feet",
+        "class": "Relic",
+        "cost": 8000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 2,
+            "defense": 2,
+            "power": 2,
+            "knowledge": 2
+          }
+        ],
+        "combo": "Part of Angelic Alliance",
+        "url": "https://heroes.thelazy.net/index.php/Sandals_of_the_Saint",
+        "imageFile": "images/Artifact_Sandals_of_the_Saint.gif"
+      },
+      {
+        "name": "Boots of Speed",
+        "expansionId": "1",
+        "slot": "Feet",
+        "class": "Minor",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+400 600 Movement points"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Boots_of_Speed",
+        "imageFile": "images/Artifact_Boots_of_Speed.gif"
+      },
+      {
+        "name": "Wayfarer's Boots",
+        "expansionId": "5",
+        "slot": "Feet",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "No movement penalty over rough terrain"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Wayfarer%27s_Boots",
+        "imageFile": "images/Artifact_Wayfarer's_Boots.gif"
+      },
+      {
+        "name": "Dead Man's Boots",
+        "expansionId": "1",
+        "slot": "Feet",
+        "class": "Major",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+7.5% 15% Necromancy"
+          }
+        ],
+        "combo": "Part of Cloak of the Undead King",
+        "url": "https://heroes.thelazy.net/index.php/Dead_Man%27s_Boots",
+        "imageFile": "images/Artifact_Dead_Man's_Boots.gif"
+      },
+      {
+        "name": "Boots of Polarity",
+        "expansionId": "1",
+        "slot": "Feet",
+        "class": "Relic",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+15% Magic Resistance"
+          }
+        ],
+        "combo": "Part of Pendant of Reflection",
+        "url": "https://heroes.thelazy.net/index.php/Boots_of_Polarity",
+        "imageFile": "images/Artifact_Boots_of_Polarity.gif"
+      },
+      {
+        "name": "Boots of Levitation",
+        "expansionId": "1",
+        "slot": "Feet",
+        "class": "Relic",
+        "cost": 10000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Permanent Water Walk"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Boots_of_Levitation",
+        "imageFile": "images/Artifact_Boots_of_Levitation.gif"
+      },
+      {
+        "name": "Dragon Wing Tabard",
+        "expansionId": "1",
+        "slot": "Cape",
+        "class": "Minor",
+        "cost": 4000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "power": 2,
+            "knowledge": 2
+          }
+        ],
+        "combo": "Part of Power of the Dragon Father",
+        "url": "https://heroes.thelazy.net/index.php/Dragon_Wing_Tabard",
+        "imageFile": "images/Artifact_Dragon_Wing_Tabard.gif"
+      },
+      {
+        "name": "Cape of Conjuring",
+        "expansionId": "1",
+        "slot": "Cape",
+        "class": "Treasure",
+        "cost": 1500,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+3 Spell duration"
+          }
+        ],
+        "combo": "Part of Ring of the Magi",
+        "url": "https://heroes.thelazy.net/index.php/Cape_of_Conjuring",
+        "imageFile": "images/Artifact_Cape_of_Conjuring.gif"
+      },
+      {
+        "name": "Vampire's Cowl",
+        "expansionId": "1",
+        "slot": "Cape",
+        "class": "Minor",
+        "cost": 4000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+5% 10% Necromancy"
+          }
+        ],
+        "combo": "Part of Cloak of the Undead King",
+        "url": "https://heroes.thelazy.net/index.php/Vampire%27s_Cowl",
+        "imageFile": "images/Artifact_Vampire's_Cowl.gif"
+      },
+      {
+        "name": "Surcoat of Counterpoise",
+        "expansionId": "1",
+        "slot": "Cape",
+        "class": "Major",
+        "cost": 4000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+10% Magic Resistance"
+          }
+        ],
+        "combo": "Part of Pendant of Reflection",
+        "url": "https://heroes.thelazy.net/index.php/Surcoat_of_Counterpoise",
+        "imageFile": "images/Artifact_Surcoat_of_Counterpoise.gif"
+      },
+      {
+        "name": "Ambassador's Sash",
+        "expansionId": "1",
+        "slot": "Cape",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "-10% surrender cost"
+          }
+        ],
+        "combo": "Part of Diplomat's Cloak",
+        "url": "https://heroes.thelazy.net/index.php/Ambassador%27s_Sash",
+        "imageFile": "images/Artifact_Ambassador's_Sash.gif"
+      },
+      {
+        "name": "Everflowing Crystal Cloak",
+        "expansionId": "1",
+        "slot": "Cape",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Crystal /day"
+          }
+        ],
+        "combo": "Part of Cornucopia",
+        "url": "https://heroes.thelazy.net/index.php/Everflowing_Crystal_Cloak",
+        "imageFile": "images/Artifact_Everflowing_Crystal_Cloak.gif"
+      },
+      {
+        "name": "Recanter's Cloak",
+        "expansionId": "1",
+        "slot": "Cape",
+        "class": "Major",
+        "cost": 8000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Prevents casting lvl 3+ spells"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Recanter%27s_Cloak",
+        "imageFile": "images/Artifact_Recanter's_Cloak.gif"
+      },
+      {
+        "name": "Cape of Velocity",
+        "expansionId": "1",
+        "slot": "Cape",
+        "class": "Major",
+        "cost": 10000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+2 Unit speed"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Cape_of_Velocity",
+        "imageFile": "images/Artifact_Cape_of_Velocity.gif"
+      },
+      {
+        "name": "Cape of Silence",
+        "expansionId": "5",
+        "slot": "Cape",
+        "class": "Major",
+        "cost": 7500,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Prevents casting lvl 1-2 spells"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Cape_of_Silence",
+        "imageFile": "images/Artifact_Cape_of_Silence.gif"
+      },
+      {
+        "name": "Angel Wings",
+        "expansionId": "1",
+        "slot": "Cape",
+        "class": "Relic",
+        "cost": 20000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Permanent Fly"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Angel_Wings",
+        "imageFile": "images/Artifact_Angel_Wings.gif"
+      },
+      {
+        "name": "Cloak of the Undead King",
+        "expansionId": "3",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 12000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+15% 30% Necromancy"
+          },
+          {
+            "type": "text",
+            "description": "Raise Skeletons/Walking Dead/Wights/Liches based on Necromancy level"
+          }
+        ],
+        "combo": "Cape/Necklace/Feet",
+        "url": "https://heroes.thelazy.net/index.php/Cloak_of_the_Undead_King",
+        "imageFile": "images/Artifact_Cloak_of_the_Undead_King.gif"
+      },
+      {
+        "name": "Diplomat's Cloak",
+        "expansionId": "5",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 15000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "-30% surrender cost"
+          },
+          {
+            "type": "text",
+            "description": "Allows retreat and surrender when battling neutral monsters or defending a town"
+          },
+          {
+            "type": "text",
+            "description": "3x diplomatic army strength"
+          }
+        ],
+        "combo": "Cape/Necklace/Ring",
+        "url": "https://heroes.thelazy.net/index.php/Diplomat%27s_Cloak",
+        "imageFile": "images/Artifact_Diplomat's_Cloak.gif"
+      },
+      {
+        "name": "Necklace of Dragonteeth",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Major",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "power": 3,
+            "knowledge": 3
+          }
+        ],
+        "combo": "Part of Power of the Dragon Father",
+        "url": "https://heroes.thelazy.net/index.php/Necklace_of_Dragonteeth",
+        "imageFile": "images/Artifact_Necklace_of_Dragonteeth.gif"
+      },
+      {
+        "name": "Celestial Necklace of Bliss",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Relic",
+        "cost": 12000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 3,
+            "defense": 3,
+            "power": 3,
+            "knowledge": 3
+          }
+        ],
+        "combo": "Part of Angelic Alliance",
+        "url": "https://heroes.thelazy.net/index.php/Celestial_Necklace_of_Bliss",
+        "imageFile": "images/Artifact_Celestial_Necklace_of_Bliss.gif"
+      },
+      {
+        "name": "Collar of Conjuring",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Treasure",
+        "cost": 500,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 spell duration"
+          }
+        ],
+        "combo": "Part of Ring of the Magi",
+        "url": "https://heroes.thelazy.net/index.php/Collar_of_Conjuring",
+        "imageFile": "images/Artifact_Collar_of_Conjuring.gif"
+      },
+      {
+        "name": "Pendant of Dispassion",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Immune to Berserk"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Pendant_of_Dispassion",
+        "imageFile": "images/Artifact_Pendant_of_Dispassion.gif"
+      },
+      {
+        "name": "Pendant of Free Will",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Immune to Hypnotize"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Pendant_of_Free_Will",
+        "imageFile": "images/Artifact_Pendant_of_Free_Will.gif"
+      },
+      {
+        "name": "Pendant of Holiness",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Immune to Curse"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Pendant_of_Holiness",
+        "imageFile": "images/Artifact_Pendant_of_Holiness.gif"
+      },
+      {
+        "name": "Amulet of the Undertaker",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Treasure",
+        "cost": 2000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+2.5% 5% Necromancy"
+          }
+        ],
+        "combo": "Part of Cloak of the Undead King",
+        "url": "https://heroes.thelazy.net/index.php/Amulet_of_the_Undertaker",
+        "imageFile": "images/Artifact_Amulet_of_the_Undertaker.gif"
+      },
+      {
+        "name": "Pendant of Life",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Treasure",
+        "cost": 2500,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Immune to Death Ripple"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Pendant_of_Life",
+        "imageFile": "images/Artifact_Pendant_of_Life.gif"
+      },
+      {
+        "name": "Pendant of Death",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Treasure",
+        "cost": 2500,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Immune to Destroy Undead"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Pendant_of_Death",
+        "imageFile": "images/Artifact_Pendant_of_Death.gif"
+      },
+      {
+        "name": "Pendant of Total Recall",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Treasure",
+        "cost": 3000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Immune to Forgetfulness"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Pendant_of_Total_Recall",
+        "imageFile": "images/Artifact_Pendant_of_Total_Recall.gif"
+      },
+      {
+        "name": "Garniture of Interference",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Major",
+        "cost": 2000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+5% Magic resistance"
+          }
+        ],
+        "combo": "Part of Pendant of Reflection",
+        "url": "https://heroes.thelazy.net/index.php/Garniture_of_Interference",
+        "imageFile": "images/Artifact_Garniture_of_Interference.gif"
+      },
+      {
+        "name": "Pendant of Second Sight",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Immune to Blind"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Pendant_of_Second_Sight",
+        "imageFile": "images/Artifact_Pendant_of_Second_Sight.gif"
+      },
+      {
+        "name": "Pendant of Negativity",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Immune to Lightning Bolt"
+          },
+          {
+            "type": "text",
+            "description": "Immune to Chain Lightning"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Pendant_of_Negativity",
+        "imageFile": "images/Artifact_Pendant_of_Negativity.gif"
+      },
+      {
+        "name": "Statesman's Medal",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "-10% surrender cost"
+          }
+        ],
+        "combo": "Part of Diplomat's Cloak",
+        "url": "https://heroes.thelazy.net/index.php/Statesman%27s_Medal",
+        "imageFile": "images/Artifact_Statesman's_Medal.gif"
+      },
+      {
+        "name": "Necklace of Swiftness",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Treasure",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Unit speed"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Necklace_of_Swiftness",
+        "imageFile": "images/Artifact_Necklace_of_Swiftness.gif"
+      },
+      {
+        "name": "Pendant of Courage",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Major",
+        "cost": 7000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+3 Luck, +3 Morale"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Pendant_of_Courage",
+        "imageFile": "images/Artifact_Pendant_of_Courage.gif"
+      },
+      {
+        "name": "Pendant of Downfall",
+        "expansionId": "5",
+        "slot": "Necklace",
+        "class": "Major",
+        "cost": 7000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "-2 enemy Morale"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Pendant_of_Downfall",
+        "imageFile": "images/Artifact_Pendant_of_Downfall.gif"
+      },
+      {
+        "name": "Necklace of Ocean Guidance",
+        "expansionId": "1",
+        "slot": "Necklace",
+        "class": "Major",
+        "cost": 10000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1000 Movement points at sea"
+          }
+        ],
+        "combo": "Part of Admiral's Hat",
+        "url": "https://heroes.thelazy.net/index.php/Necklace_of_Ocean_Guidance",
+        "imageFile": "images/Artifact_Necklace_of_Ocean_Guidance.gif"
+      },
+      {
+        "name": "Pendant of Reflection",
+        "expansionId": "5",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 12000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+50% Magic Resistance"
+          }
+        ],
+        "combo": "Necklace/Cape/Feet",
+        "url": "https://heroes.thelazy.net/index.php/Pendant_of_Reflection",
+        "imageFile": "images/Artifact_Pendant_of_Reflection.gif"
+      },
+      {
+        "name": "Still Eye of the Dragon",
+        "expansionId": "1",
+        "slot": "Ring",
+        "class": "Treasure",
+        "cost": 2000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Luck, +1 Morale"
+          }
+        ],
+        "combo": "Part of Power of the Dragon Father",
+        "url": "https://heroes.thelazy.net/index.php/Still_Eye_of_the_Dragon",
+        "imageFile": "images/Artifact_Still_Eye_of_the_Dragon.gif"
+      },
+      {
+        "name": "Quiet Eye of the Dragon",
+        "expansionId": "1",
+        "slot": "Ring",
+        "class": "Treasure",
+        "cost": 2000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 1,
+            "defense": 1
+          }
+        ],
+        "combo": "Part of Power of the Dragon Father",
+        "url": "https://heroes.thelazy.net/index.php/Quiet_Eye_of_the_Dragon",
+        "imageFile": "images/Artifact_Quiet_Eye_of_the_Dragon.gif"
+      },
+      {
+        "name": "Ring of Conjuring",
+        "expansionId": "1",
+        "slot": "Ring",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+2 spell duration"
+          }
+        ],
+        "combo": "Part of Ring of the Magi",
+        "url": "https://heroes.thelazy.net/index.php/Ring_of_Conjuring",
+        "imageFile": "images/Artifact_Ring_of_Conjuring.gif"
+      },
+      {
+        "name": "Ring of Suppression",
+        "expansionId": "5",
+        "slot": "Ring",
+        "class": "Treasure",
+        "cost": 4000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "-1 enemy Morale"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Ring_of_Suppression",
+        "imageFile": "images/Artifact_Ring_of_Suppression.gif"
+      },
+      {
+        "name": "Equestrian's Gloves",
+        "expansionId": "1",
+        "slot": "Ring",
+        "class": "Minor",
+        "cost": 3000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+200 300 Movement points"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Equestrian%27s_Gloves",
+        "imageFile": "images/Artifact_Equestrian's_Gloves.gif"
+      },
+      {
+        "name": "Seal of Sunset",
+        "expansionId": "5",
+        "slot": "Ring",
+        "class": "Minor",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "-10% enemy Power skill"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Seal_of_Sunset",
+        "imageFile": "images/Artifact_Seal_of_Sunset.gif"
+      },
+      {
+        "name": "Diplomat's Ring",
+        "expansionId": "1",
+        "slot": "Ring",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "-10% surrender cost"
+          }
+        ],
+        "combo": "Part of Diplomat's Cloak",
+        "url": "https://heroes.thelazy.net/index.php/Diplomat%27s_Ring",
+        "imageFile": "images/Artifact_Diplomat's_Ring.gif"
+      },
+      {
+        "name": "Ring of the Wayfarer",
+        "expansionId": "1",
+        "slot": "Ring",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Unit speed"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Ring_of_the_Wayfarer",
+        "imageFile": "images/Artifact_Ring_of_the_Wayfarer.gif"
+      },
+      {
+        "name": "Ring of Vitality",
+        "expansionId": "1",
+        "slot": "Ring",
+        "class": "Treasure",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Unit health"
+          }
+        ],
+        "combo": "Part of Elixir of Life",
+        "url": "https://heroes.thelazy.net/index.php/Ring_of_Vitality",
+        "imageFile": "images/Artifact_Ring_of_Vitality.gif"
+      },
+      {
+        "name": "Ring of Life",
+        "expansionId": "1",
+        "slot": "Ring",
+        "class": "Minor",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Unit health"
+          }
+        ],
+        "combo": "Part of Elixir of Life",
+        "url": "https://heroes.thelazy.net/index.php/Ring_of_Life",
+        "imageFile": "images/Artifact_Ring_of_Life.gif"
+      },
+      {
+        "name": "Ring of Infinite Gems",
+        "expansionId": "1",
+        "slot": "Ring",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Gems /day"
+          }
+        ],
+        "combo": "Part of Cornucopia",
+        "url": "https://heroes.thelazy.net/index.php/Ring_of_Infinite_Gems",
+        "imageFile": "images/Artifact_Ring_of_Infinite_Gems.gif"
+      },
+      {
+        "name": "Eversmoking Ring of Sulfur",
+        "expansionId": "1",
+        "slot": "Ring",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Sulfur /day"
+          }
+        ],
+        "combo": "Part of Cornucopia",
+        "url": "https://heroes.thelazy.net/index.php/Eversmoking_Ring_of_Sulfur",
+        "imageFile": "images/Artifact_Eversmoking_Ring_of_Sulfur.gif"
+      },
+      {
+        "name": "Ring of Oblivion",
+        "expansionId": "5",
+        "slot": "Ring",
+        "class": "Major",
+        "cost": 7500,
+        "effect": [
+          {
+            "type": "text",
+            "description": "All losses in combat are irrevocable"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Ring_of_Oblivion",
+        "imageFile": "images/Artifact_Ring_of_Oblivion.gif"
+      },
+      {
+        "name": "Ring of the Magi",
+        "expansionId": "3",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 3000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+56 spell duration"
+          }
+        ],
+        "combo": "Ring/Necklace/Cape",
+        "url": "https://heroes.thelazy.net/index.php/Ring_of_the_Magi",
+        "imageFile": "images/Artifact_Ring_of_the_Magi.gif"
+      },
+      {
+        "name": "Charm of Eclipse",
+        "expansionId": "5",
+        "slot": "Misc",
+        "class": "Minor",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "-10% enemy Power skill"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Charm_of_Eclipse",
+        "imageFile": "images/Artifact_Charm_of_Eclipse.gif"
+      },
+      {
+        "name": "Charm of Mana",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 500,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Spell points/day"
+          }
+        ],
+        "combo": "Part of Wizard's Well",
+        "url": "https://heroes.thelazy.net/index.php/Charm_of_Mana",
+        "imageFile": "images/Artifact_Charm_of_Mana.gif"
+      },
+      {
+        "name": "Talisman of Mana",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+2 Spell points/day"
+          }
+        ],
+        "combo": "Part of Wizard's Well",
+        "url": "https://heroes.thelazy.net/index.php/Talisman_of_Mana",
+        "imageFile": "images/Artifact_Talisman_of_Mana.gif"
+      },
+      {
+        "name": "Mystic Orb of Mana",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 1500,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+3 Spell points/day"
+          }
+        ],
+        "combo": "Part of Wizard's Well",
+        "url": "https://heroes.thelazy.net/index.php/Mystic_Orb_of_Mana",
+        "imageFile": "images/Artifact_Mystic_Orb_of_Mana.gif"
+      },
+      {
+        "name": "Wizard's Well",
+        "expansionId": "3",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 3000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Recover all spell points every day"
+          }
+        ],
+        "combo": "Misc/Misc/Misc",
+        "url": "https://heroes.thelazy.net/index.php/Wizard%27s_Well",
+        "imageFile": "images/Artifact_Wizard's_Well.gif"
+      },
+      {
+        "name": "Orb of Silt",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+50% Earth spell damage"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Orb_of_Silt",
+        "imageFile": "images/Artifact_Orb_of_Silt.gif"
+      },
+      {
+        "name": "Orb of the Firmament",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+50% Air spell damage"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Orb_of_the_Firmament",
+        "imageFile": "images/Artifact_Orb_of_the_Firmament.gif"
+      },
+      {
+        "name": "Orb of Driving Rain",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+50% Water spell damage"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Orb_of_Driving_Rain",
+        "imageFile": "images/Artifact_Orb_of_Driving_Rain.gif"
+      },
+      {
+        "name": "Orb of Tempestuous Fire",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+50% Fire spell damage"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Orb_of_Tempestuous_Fire",
+        "imageFile": "images/Artifact_Orb_of_Tempestuous_Fire.gif"
+      },
+      {
+        "name": "Tome of Earth",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Relic",
+        "cost": 20000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "All Earth spells"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Tome_of_Earth",
+        "imageFile": "images/Artifact_Tome_of_Earth_Magic.gif"
+      },
+      {
+        "name": "Tome of Air",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Relic",
+        "cost": 20000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "All Air spells"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Tome_of_Air",
+        "imageFile": "images/Artifact_Tome_of_Air_Magic.gif"
+      },
+      {
+        "name": "Tome of Water",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Relic",
+        "cost": 20000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "All Water spells"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Tome_of_Water",
+        "imageFile": "images/Artifact_Tome_of_Water_Magic.gif"
+      },
+      {
+        "name": "Tome of Fire",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Relic",
+        "cost": 20000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "All Fire spells"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Tome_of_Fire",
+        "imageFile": "images/Artifact_Tome_of_Fire_Magic.gif"
+      },
+      {
+        "name": "Sphere of Permanence",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 7500,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Immune to Dispel"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Sphere_of_Permanence",
+        "imageFile": "images/Artifact_Sphere_of_Permanence.gif"
+      },
+      {
+        "name": "Orb of Inhibition",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Relic",
+        "cost": 20000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Prevents casting all spells"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Orb_of_Inhibition",
+        "imageFile": "images/Artifact_Orb_of_Inhibition.gif"
+      },
+      {
+        "name": "Orb of Vulnerability",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Relic",
+        "cost": 25000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Negate creatures' spell immunity"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Orb_of_Vulnerability",
+        "imageFile": "images/Artifact_Orb_of_Vulnerability.gif"
+      },
+      {
+        "name": "Bird of Perception",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+5% Eagle Eye"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Bird_of_Perception",
+        "imageFile": "images/Artifact_Bird_of_Perception.gif"
+      },
+      {
+        "name": "Stoic Watchman",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 2000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+10% Eagle Eye"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Stoic_Watchman",
+        "imageFile": "images/Artifact_Stoic_Watchman.gif"
+      },
+      {
+        "name": "Emblem of Cognizance",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Minor",
+        "cost": 3000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+15% Eagle Eye"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Emblem_of_Cognizance",
+        "imageFile": "images/Artifact_Emblem_of_Cognizance.gif"
+      },
+      {
+        "name": "Clover of Fortune",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Luck"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Clover_of_Fortune",
+        "imageFile": "images/Artifact_Clover_of_Fortune.gif"
+      },
+      {
+        "name": "Ladybird of Luck",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Luck"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Ladybird_of_Luck",
+        "imageFile": "images/Artifact_Ladybird_of_Luck.gif"
+      },
+      {
+        "name": "Cards of Prophecy",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Luck"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Cards_of_Prophecy",
+        "imageFile": "images/Artifact_Cards_of_Prophecy.gif"
+      },
+      {
+        "name": "Hourglass of the Evil Hour",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 2000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Negates positive Luck"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Hourglass_of_the_Evil_Hour",
+        "imageFile": "images/Artifact_Hourglass_of_the_Evil_Hour.gif"
+      },
+      {
+        "name": "Runes of Imminency",
+        "expansionId": "5",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 2000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "-1 enemy Luck"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Runes_of_Imminency",
+        "imageFile": "images/Artifact_Runes_of_Imminency.gif"
+      },
+      {
+        "name": "Demon's Horseshoe",
+        "expansionId": "5",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 2000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "-1 enemy Luck"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Demon%27s_Horseshoe",
+        "imageFile": "images/Artifact_Demon's_Horseshoe.gif"
+      },
+      {
+        "name": "Shaman's Puppet",
+        "expansionId": "5",
+        "slot": "Misc",
+        "class": "Minor",
+        "cost": 4000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "-2 enemy Luck"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Shaman%27s_Puppet",
+        "imageFile": "images/Artifact_Shaman's_Puppet.gif"
+      },
+      {
+        "name": "Glyph of Gallantry",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Morale"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Glyph_of_Gallantry",
+        "imageFile": "images/Artifact_Glyph_of_Gallantry.gif"
+      },
+      {
+        "name": "Crest of Valor",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Morale"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Crest_of_Valor",
+        "imageFile": "images/Artifact_Crest_of_Valor.gif"
+      },
+      {
+        "name": "Badge of Courage",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Morale"
+          },
+          {
+            "type": "text",
+            "description": "Bug: immunity to Mind spells (fixed in Horn of the Abyss)"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Badge_of_Courage",
+        "imageFile": "images/Artifact_Badge_of_Courage.gif"
+      },
+      {
+        "name": "Spirit of Oppression",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 2000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Negates positive Morale"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Spirit_of_Oppression",
+        "imageFile": "images/Artifact_Spirit_of_Oppression.gif"
+      },
+      {
+        "name": "Hideous Mask",
+        "expansionId": "5",
+        "slot": "Misc",
+        "class": "Minor",
+        "cost": 4000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "-1 enemy Morale"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Hideous_Mask",
+        "imageFile": "images/Artifact_Hideous_Mask.gif"
+      },
+      {
+        "name": "Spyglass",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Scouting radius"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Spyglass",
+        "imageFile": "images/Artifact_Spyglass.gif"
+      },
+      {
+        "name": "Speculum",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 1000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Scouting radius"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Speculum",
+        "imageFile": "images/Artifact_Speculum.gif"
+      },
+      {
+        "name": "Golden Bow",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 8000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "No range and obstacle penalty"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Golden_Bow",
+        "imageFile": "images/Artifact_Golden_Bow.gif"
+      },
+      {
+        "name": "Bow of Elven Cherrywood",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 2000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+5% Archery"
+          }
+        ],
+        "combo": "Part of Bow of the Sharpshooter",
+        "url": "https://heroes.thelazy.net/index.php/Bow_of_Elven_Cherrywood",
+        "imageFile": "images/Artifact_Bow_of_Elven_Cherrywood.gif"
+      },
+      {
+        "name": "Bowstring of the Unicorn's Mane",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Minor",
+        "cost": 4000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+10% Archery"
+          }
+        ],
+        "combo": "Part of Bow of the Sharpshooter",
+        "url": "https://heroes.thelazy.net/index.php/Bowstring_of_the_Unicorn%27s_Mane",
+        "imageFile": "images/Artifact_Bowstring_of_the_Unicorn's_Mane.gif"
+      },
+      {
+        "name": "Angel Feather Arrows",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 6000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+15% Archery"
+          }
+        ],
+        "combo": "Part of Bow of the Sharpshooter",
+        "url": "https://heroes.thelazy.net/index.php/Angel_Feather_Arrows",
+        "imageFile": "images/Artifact_Angel_Feather_Arrows.gif"
+      },
+      {
+        "name": "Bow of the Sharpshooter",
+        "expansionId": "3",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 12000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+30% Archery"
+          },
+          {
+            "type": "text",
+            "description": "No range and obstacle penalty"
+          },
+          {
+            "type": "text",
+            "description": "Allied shooters may shoot while adjacent to enemies"
+          }
+        ],
+        "combo": "Misc/Misc/Misc",
+        "url": "https://heroes.thelazy.net/index.php/Bow_of_the_Sharpshooter",
+        "imageFile": "images/Artifact_Bow_of_the_Sharpshooter.gif"
+      },
+      {
+        "name": "Vial of Lifeblood",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 10000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+2 Unit health"
+          }
+        ],
+        "combo": "Part of Elixir of Life",
+        "url": "https://heroes.thelazy.net/index.php/Vial_of_Lifeblood",
+        "imageFile": "images/Artifact_Vial_of_Lifeblood.gif"
+      },
+      {
+        "name": "Elixir of Life",
+        "expansionId": "3",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 20000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+4 Unit health"
+          },
+          {
+            "type": "text",
+            "description": "+25% Unit health"
+          },
+          {
+            "type": "text",
+            "description": "Allied units gain Regeneration"
+          }
+        ],
+        "combo": "Misc/Ring/Ring",
+        "url": "https://heroes.thelazy.net/index.php/Elixir_of_Life",
+        "imageFile": "images/Artifact_Elixir_of_Life.gif"
+      },
+      {
+        "name": "Endless Purse of Gold",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+500 Gold/day"
+          }
+        ],
+        "combo": "Part of Golden Goose",
+        "url": "https://heroes.thelazy.net/index.php/Endless_Purse_of_Gold",
+        "imageFile": "images/Artifact_Endless_Purse_of_Gold.gif"
+      },
+      {
+        "name": "Endless Bag of Gold",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 7500,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+750 Gold/day"
+          }
+        ],
+        "combo": "Part of Golden Goose",
+        "url": "https://heroes.thelazy.net/index.php/Endless_Bag_of_Gold",
+        "imageFile": "images/Artifact_Endless_Bag_of_Gold.gif"
+      },
+      {
+        "name": "Endless Sack of Gold",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Relic",
+        "cost": 10000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1000 Gold/day"
+          }
+        ],
+        "combo": "Part of Golden Goose",
+        "url": "https://heroes.thelazy.net/index.php/Endless_Sack_of_Gold",
+        "imageFile": "images/Artifact_Endless_Sack_of_Gold.gif"
+      },
+      {
+        "name": "Golden Goose",
+        "expansionId": "5",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 22500,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+7000 Gold/day"
+          }
+        ],
+        "combo": "Misc/Misc/Misc",
+        "url": "https://heroes.thelazy.net/index.php/Golden_Goose",
+        "imageFile": "images/Artifact_Golden_Goose.gif"
+      },
+      {
+        "name": "Inexhaustible Cart of Lumber",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Minor",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Wood/day"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Inexhaustible_Cart_of_Lumber",
+        "imageFile": "images/Artifact_Inexhaustible_Cart_of_Lumber.gif"
+      },
+      {
+        "name": "Inexhaustible Cart of Ore",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Minor",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Ore/day"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Inexhaustible_Cart_of_Ore",
+        "imageFile": "images/Artifact_Inexhaustible_Cart_of_Ore.gif"
+      },
+      {
+        "name": "Everpouring Vial of Mercury",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 Mercury/day"
+          }
+        ],
+        "combo": "Part of Cornucopia",
+        "url": "https://heroes.thelazy.net/index.php/Everpouring_Vial_of_Mercury",
+        "imageFile": "images/Artifact_Everpouring_Vial_of_Mercury.gif"
+      },
+      {
+        "name": "Cornucopia",
+        "expansionId": "3",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 20000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+5 Mercury, Sulfur, Crystal, and Gems/day"
+          }
+        ],
+        "combo": "Misc/Cape/Ring/Ring",
+        "url": "https://heroes.thelazy.net/index.php/Cornucopia",
+        "imageFile": "images/Artifact_Cornucopia.gif"
+      },
+      {
+        "name": "Legs of Legion",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Treasure",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+5 level 2 Creature growth/week"
+          }
+        ],
+        "combo": "Part of Statue of Legion",
+        "url": "https://heroes.thelazy.net/index.php/Legs_of_Legion",
+        "imageFile": "images/Artifact_Legs_of_Legion.gif"
+      },
+      {
+        "name": "Loins of Legion",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Minor",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+4 level 3 Creature growth/week"
+          }
+        ],
+        "combo": "Part of Statue of Legion",
+        "url": "https://heroes.thelazy.net/index.php/Loins_of_Legion",
+        "imageFile": "images/Artifact_Loins_of_Legion.gif"
+      },
+      {
+        "name": "Torso of Legion",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Minor",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+3 level 4 Creature growth/week"
+          }
+        ],
+        "combo": "Part of Statue of Legion",
+        "url": "https://heroes.thelazy.net/index.php/Torso_of_Legion",
+        "imageFile": "images/Artifact_Torso_of_Legion.gif"
+      },
+      {
+        "name": "Arms of Legion",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+2 level 5 Creature growth/week"
+          }
+        ],
+        "combo": "Part of Statue of Legion",
+        "url": "https://heroes.thelazy.net/index.php/Arms_of_Legion",
+        "imageFile": "images/Artifact_Arms_of_Legion.gif"
+      },
+      {
+        "name": "Head of Legion",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+1 level 6 Creature growth/week"
+          }
+        ],
+        "combo": "Part of Statue of Legion",
+        "url": "https://heroes.thelazy.net/index.php/Head_of_Legion",
+        "imageFile": "images/Artifact_Head_of_Legion.gif"
+      },
+      {
+        "name": "Statue of Legion",
+        "expansionId": "3",
+        "slot": "Combo",
+        "class": "Relic",
+        "cost": 25000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "+50% Creature growth/week"
+          },
+          {
+            "type": "text",
+            "description": "Gain component effects while the equipped hero is in town"
+          }
+        ],
+        "combo": "Misc/Misc/Misc/Misc/Misc",
+        "url": "https://heroes.thelazy.net/index.php/Statue_of_Legion",
+        "imageFile": "images/Artifact_Statue_of_Legion.gif"
+      },
+      {
+        "name": "Shackles of War",
+        "expansionId": "1",
+        "slot": "Misc",
+        "class": "Major",
+        "cost": 5000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Prevents retreat and surrender"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Shackles_of_War",
+        "imageFile": "images/Artifact_Shackles_of_War.gif"
+      },
+      {
+        "name": "Vial of Dragon Blood",
+        "expansionId": "2",
+        "slot": "Misc",
+        "class": "Relic",
+        "cost": 20000,
+        "effect": [
+          {
+            "type": "primary_skill",
+            "attack": 5,
+            "defense": 5
+          },
+          {
+            "type": "text",
+            "description": "to allied Dragons"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Vial_of_Dragon_Blood",
+        "imageFile": "images/Artifact_Vial_of_Dragon_Blood.gif"
+      },
+      {
+        "name": "Sleepkeeper",
+        "expansionId": "5",
+        "slot": "Misc",
+        "class": "Relic",
+        "cost": 50000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Immunity to Mind spells"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Sleepkeeper",
+        "imageFile": "images/Artifact_Sleepkeeper.gif"
+      },
+      {
+        "name": "Horn of the Abyss",
+        "expansionId": "5",
+        "slot": "Misc",
+        "class": "Relic",
+        "cost": 50000,
+        "effect": [
+          {
+            "type": "text",
+            "description": "Raises Fangarms from slain stacks of living creatures"
+          }
+        ],
+        "combo": "",
+        "url": "https://heroes.thelazy.net/index.php/Horn_of_the_Abyss_(artifact)",
+        "imageFile": "images/Artifact_Horn_of_the_Abyss.gif"
+      }
+    ]
+  }
+}
