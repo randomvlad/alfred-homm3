@@ -1,0 +1,18 @@
+{
+  "constraints": { "region": "top" },
+  "id": "searchField",
+  "type": "textfield",
+  "text": "{var:query}",
+  "placeholder": "Search artifacts",
+  "bordered": false,
+  "focus": true,
+  "focusring": false,
+  "textinsets": { "horizontal": 8, "vertical": 8 },
+  "font": { "size": "extralarge" },
+  "events": [
+    {
+      "triggers": "changed",
+      "action": { "type": "function", "src": "artifactList", "args": "filterdata" }
+    }
+  ]
+}

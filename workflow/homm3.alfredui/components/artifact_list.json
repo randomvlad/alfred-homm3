@@ -1,0 +1,77 @@
+{
+  "constraints": { "region": "centre" },
+  "id": "artifactList",
+  "type": "dataview",
+  "placeholder": "No matching artifacts",
+  "spacing": 2,
+  "data": {
+    "type": "basic",
+    "src": "{fileraw:resources/artifacts.json}",
+    "filter": {
+      "type": "basic",
+      "args": "match",
+      "match": "{value:searchField.text}",
+      "matchmode": "wordmatchanyorder"
+    }
+  },
+  "cell": {
+    "height": 72,
+    "init": {
+      "cell.background": null,
+      "name.colour": "labelColor",
+      "primary.colour": "labelColor",
+      "secondary.colour": "secondaryLabelColor",
+      "kind.colour": "secondaryLabelColor",
+      "cost.colour": "secondaryLabelColor",
+      "partOf.colour": "secondaryLabelColor"
+    },
+    "selected": {
+      "cell.background": "alfredSelectedResultBackgroundColor",
+      "name.colour": "alfredSelectedResultTextColor",
+      "primary.colour": "alfredSelectedResultTextColor",
+      "secondary.colour": "alfredSelectedResultTextColor",
+      "kind.colour": "alfredSelectedResultTextColor",
+      "cost.colour": "alfredSelectedResultTextColor",
+      "partOf.colour": "alfredSelectedResultTextColor"
+    },
+    "root": {
+      "id": "cell",
+      "type": "view",
+      "layout": "border",
+      "padding": 8,
+      "spacing": 12,
+      "cornerradius": 6,
+      "components": [
+        {
+          "constraints": { "region": "left", "position": "centre", "size": 44 },
+          "id": "image",
+          "type": "imageview"
+        },
+        {
+          "constraints": { "region": "centre" },
+          "type": "view",
+          "layout": "inline",
+          "direction": "vertical",
+          "spacing": 2,
+          "components": [
+            { "id": "name", "type": "label", "font": { "size": 15, "weight": "semibold" } },
+            { "id": "primary", "type": "label", "font": { "size": 12, "monospaced": "digits" } },
+            { "id": "secondary", "type": "label", "font": { "size": 12 } }
+          ]
+        },
+        {
+          "constraints": { "region": "right", "size": { "width": 200 } },
+          "type": "view",
+          "layout": "inline",
+          "direction": "vertical",
+          "spacing": 2,
+          "components": [
+            { "id": "kind", "type": "label", "textalign": "right", "font": { "size": 12 } },
+            { "id": "cost", "type": "label", "textalign": "right", "font": { "size": 12, "monospaced": "digits" } },
+            { "id": "partOf", "type": "label", "textalign": "right", "font": { "size": 12 } }
+          ]
+        }
+      ]
+    }
+  }
+}

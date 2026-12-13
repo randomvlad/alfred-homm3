@@ -6,3 +6,6 @@ workflow/prefs.plist
 
 # JetBrains: personal IDE state
 .idea/workspace.xml
+
+# Build output
+dist/

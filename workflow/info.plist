@@ -3,11 +3,25 @@
 <plist version="1.0">
 <dict>
 	<key>bundleid</key>
-	<string>com.randomvlad.alfred.homm3</string>
+	<string>com.randomvlad.homm3</string>
 	<key>category</key>
 	<string>Tools</string>
 	<key>connections</key>
-	<dict/>
+	<dict>
+		<key>8E0B6B5C-2C0F-4F0E-9D0B-5B7B1C3E4A11</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>C4D1F7A2-6E35-4B7C-8A49-2F9E0D6B8C22</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<true/>
+			</dict>
+		</array>
+	</dict>
 	<key>createdby</key>
 	<string>Vlad Poskatcheev</string>
 	<key>description</key>
@@ -17,13 +31,91 @@
 	<key>name</key>
 	<string>Heroes of Might &amp; Magic 3 Search</string>
 	<key>objects</key>
-	<array/>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>keyword</key>
+				<string>{var:search_keyword}</string>
+				<key>skipuniversalaction</key>
+				<true/>
+				<key>subtext</key>
+				<string>Search Heroes of Might &amp; Magic 3 artifacts</string>
+				<key>text</key>
+				<string>Search HoMM3 artifacts</string>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.keyword</string>
+			<key>uid</key>
+			<string>8E0B6B5C-2C0F-4F0E-9D0B-5B7B1C3E4A11</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>launchmode</key>
+				<integer>0</integer>
+				<key>path</key>
+				<string>homm3.alfredui</string>
+				<key>stackview</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.userinterface.alfredui</string>
+			<key>uid</key>
+			<string>C4D1F7A2-6E35-4B7C-8A49-2F9E0D6B8C22</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+	</array>
 	<key>readme</key>
 	<string></string>
 	<key>uidata</key>
-	<dict/>
+	<dict>
+		<key>8E0B6B5C-2C0F-4F0E-9D0B-5B7B1C3E4A11</key>
+		<dict>
+			<key>xpos</key>
+			<real>80</real>
+			<key>ypos</key>
+			<real>60</real>
+		</dict>
+		<key>C4D1F7A2-6E35-4B7C-8A49-2F9E0D6B8C22</key>
+		<dict>
+			<key>xpos</key>
+			<real>265</real>
+			<key>ypos</key>
+			<real>60</real>
+		</dict>
+	</dict>
 	<key>userconfigurationconfig</key>
-	<array/>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>h3</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string></string>
+			<key>label</key>
+			<string>Search Keyword</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>search_keyword</string>
+		</dict>
+	</array>
 	<key>webaddress</key>
 	<string>https://github.com/randomvlad/alfred-homm3</string>
 </dict>

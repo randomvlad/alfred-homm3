@@ -1,0 +1,3440 @@
+[
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Centaur's_Axe.gif"
+    },
+    "name.text": "Centaur's Axe",
+    "primary.text": "ATK +2",
+    "secondary.text": "",
+    "kind.text": "Treasure · Weapon",
+    "cost.text": "2,000 gold",
+    "partOf.text": "",
+    "match": "Centaur's Axe Weapon Treasure Attack +2 Centaurs",
+    "artifactName": "Centaur's Axe",
+    "url": "https://heroes.thelazy.net/index.php/Centaur%27s_Axe",
+    "stats": {
+      "attack": 2
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Blackshard_of_the_Dead_Knight.gif"
+    },
+    "name.text": "Blackshard of the Dead Knight",
+    "primary.text": "ATK +3",
+    "secondary.text": "",
+    "kind.text": "Minor · Weapon",
+    "cost.text": "3,000 gold",
+    "partOf.text": "Part of Armor of the Damned",
+    "match": "Blackshard of the Dead Knight Weapon Minor Attack +3 Part of Armor of the Damned",
+    "artifactName": "Blackshard of the Dead Knight",
+    "url": "https://heroes.thelazy.net/index.php/Blackshard_of_the_Dead_Knight",
+    "stats": {
+      "attack": 3
+    },
+    "effects": [],
+    "setName": "Armor of the Damned",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Greater_Gnoll's_Flail.gif"
+    },
+    "name.text": "Greater Gnoll's Flail",
+    "primary.text": "ATK +4",
+    "secondary.text": "",
+    "kind.text": "Minor · Weapon",
+    "cost.text": "4,000 gold",
+    "partOf.text": "",
+    "match": "Greater Gnoll's Flail Weapon Minor Attack +4 Gnolls",
+    "artifactName": "Greater Gnoll's Flail",
+    "url": "https://heroes.thelazy.net/index.php/Greater_Gnoll%27s_Flail",
+    "stats": {
+      "attack": 4
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Ogre's_Club_of_Havoc.gif"
+    },
+    "name.text": "Ogre's Club of Havoc",
+    "primary.text": "ATK +5",
+    "secondary.text": "",
+    "kind.text": "Major · Weapon",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Ironfist of the Ogre",
+    "match": "Ogre's Club of Havoc Weapon Major Attack +5 Part of Ironfist of the Ogre Ogres",
+    "artifactName": "Ogre's Club of Havoc",
+    "url": "https://heroes.thelazy.net/index.php/Ogre%27s_Club_of_Havoc",
+    "stats": {
+      "attack": 5
+    },
+    "effects": [],
+    "setName": "Ironfist of the Ogre",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Sword_of_Hellfire.gif"
+    },
+    "name.text": "Sword of Hellfire",
+    "primary.text": "ATK +6",
+    "secondary.text": "",
+    "kind.text": "Major · Weapon",
+    "cost.text": "6,000 gold",
+    "partOf.text": "",
+    "match": "Sword of Hellfire Weapon Major Attack +6",
+    "artifactName": "Sword of Hellfire",
+    "url": "https://heroes.thelazy.net/index.php/Sword_of_Hellfire",
+    "stats": {
+      "attack": 6
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Trident_of_Dominion.gif"
+    },
+    "name.text": "Trident of Dominion",
+    "primary.text": "ATK +7",
+    "secondary.text": "",
+    "kind.text": "Major · Weapon",
+    "cost.text": "7,000 gold",
+    "partOf.text": "",
+    "match": "Trident of Dominion Weapon Major Attack +7",
+    "artifactName": "Trident of Dominion",
+    "url": "https://heroes.thelazy.net/index.php/Trident_of_Dominion",
+    "stats": {
+      "attack": 7
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Red_Dragon_Flame_Tongue.gif"
+    },
+    "name.text": "Red Dragon Flame Tongue",
+    "primary.text": "ATK +2   DEF +2",
+    "secondary.text": "",
+    "kind.text": "Minor · Weapon",
+    "cost.text": "4,000 gold",
+    "partOf.text": "Part of Power of the Dragon Father",
+    "match": "Red Dragon Flame Tongue Weapon Minor Attack +2 Defense +2 Part of Power of the Dragon Father",
+    "artifactName": "Red Dragon Flame Tongue",
+    "url": "https://heroes.thelazy.net/index.php/Red_Dragon_Flame_Tongue",
+    "stats": {
+      "attack": 2,
+      "defense": 2
+    },
+    "effects": [],
+    "setName": "Power of the Dragon Father",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Titan's_Gladius.gif"
+    },
+    "name.text": "Titan's Gladius",
+    "primary.text": "ATK +12   DEF -3",
+    "secondary.text": "",
+    "kind.text": "Relic · Weapon",
+    "cost.text": "10,000 gold",
+    "partOf.text": "Part of Titan's Thunder",
+    "match": "Titan's Gladius Weapon Relic Attack +12 Defense -3 Part of Titan's Thunder Titans Titans",
+    "artifactName": "Titan's Gladius",
+    "url": "https://heroes.thelazy.net/index.php/Titan%27s_Gladius",
+    "stats": {
+      "attack": 12,
+      "defense": -3
+    },
+    "effects": [],
+    "setName": "Titan's Thunder",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Sword_of_Judgement.gif"
+    },
+    "name.text": "Sword of Judgement",
+    "primary.text": "ATK +5   DEF +5   POW +5   KNO +5",
+    "secondary.text": "",
+    "kind.text": "Relic · Weapon",
+    "cost.text": "20,000 gold",
+    "partOf.text": "Part of Angelic Alliance",
+    "match": "Sword of Judgement Weapon Relic Attack +5 Defense +5 Power +5 Knowledge +5 Part of Angelic Alliance",
+    "artifactName": "Sword of Judgement",
+    "url": "https://heroes.thelazy.net/index.php/Sword_of_Judgement",
+    "stats": {
+      "attack": 5,
+      "defense": 5,
+      "power": 5,
+      "knowledge": 5
+    },
+    "effects": [],
+    "setName": "Angelic Alliance",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Armageddon's_Blade.gif"
+    },
+    "name.text": "Armageddon's Blade",
+    "primary.text": "ATK +3   DEF +3   POW +6   KNO +3",
+    "secondary.text": "Expert Armageddon · Immunity to Armageddon",
+    "kind.text": "Relic · Weapon",
+    "cost.text": "50,000 gold",
+    "partOf.text": "",
+    "match": "Armageddon's Blade Weapon Relic Attack +3 Defense +3 Power +6 Knowledge +3 Expert Armageddon Immunity to Armageddon Armageddons",
+    "artifactName": "Armageddon's Blade",
+    "url": "https://heroes.thelazy.net/index.php/Armageddon%27s_Blade_(artifact)",
+    "stats": {
+      "attack": 3,
+      "defense": 3,
+      "power": 6,
+      "knowledge": 3
+    },
+    "effects": [
+      "Expert Armageddon",
+      "Immunity to Armageddon"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Ironfist_of_the_Ogre.gif"
+    },
+    "name.text": "Ironfist of the Ogre",
+    "primary.text": "ATK +5   DEF +5   POW +4   KNO +4",
+    "secondary.text": "Casts Expert Bloodlust, Counterstrike, Fire Shield, and Haste on all allies for 50 rounds",
+    "kind.text": "Relic · Combo",
+    "cost.text": "20,000 gold",
+    "partOf.text": "",
+    "match": "Ironfist of the Ogre Combo Relic Attack +5 Defense +5 Power +4 Knowledge +4 Casts Expert Bloodlust, Counterstrike, Fire Shield, and Haste on all allies for 50 rounds Weapon/Shield/Helm/Torso",
+    "artifactName": "Ironfist of the Ogre",
+    "url": "https://heroes.thelazy.net/index.php/Ironfist_of_the_Ogre",
+    "stats": {
+      "attack": 5,
+      "defense": 5,
+      "power": 4,
+      "knowledge": 4
+    },
+    "effects": [
+      "Casts Expert Bloodlust, Counterstrike, Fire Shield, and Haste on all allies for 50 rounds"
+    ],
+    "setName": "",
+    "setParts": [
+      "Ogre's Club of Havoc",
+      "Targ of the Rampaging Ogre",
+      "Tunic of the Cyclops King",
+      "Crown of the Supreme Magi"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Titan's_Thunder.gif"
+    },
+    "name.text": "Titan's Thunder",
+    "primary.text": "ATK +9   DEF +9   POW +8   KNO +8",
+    "secondary.text": "Expert Titan's Lightning Bolt · Adds a permanent Spell Book",
+    "kind.text": "Relic · Combo",
+    "cost.text": "40,000 gold",
+    "partOf.text": "",
+    "match": "Titan's Thunder Combo Relic Attack +9 Defense +9 Power +8 Knowledge +8 Expert Titan's Lightning Bolt Adds a permanent Spell Book Weapon/Helm/Torso/Shield Titans Titans",
+    "artifactName": "Titan's Thunder",
+    "url": "https://heroes.thelazy.net/index.php/Titan%27s_Thunder",
+    "stats": {
+      "attack": 9,
+      "defense": 9,
+      "power": 8,
+      "knowledge": 8
+    },
+    "effects": [
+      "Expert Titan's Lightning Bolt",
+      "Adds a permanent Spell Book"
+    ],
+    "setName": "",
+    "setParts": [
+      "Titan's Gladius",
+      "Sentinel's Shield",
+      "Titan's Cuirass",
+      "Thunder Helmet"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Angelic_Alliance.gif"
+    },
+    "name.text": "Angelic Alliance",
+    "primary.text": "ATK +21   DEF +21   POW +21   KNO +21",
+    "secondary.text": "Casts Expert Prayer on all allies for 10 rounds · No alignment penalty for mixing creatures from good and neutral towns (except for Conflux)",
+    "kind.text": "Relic · Combo",
+    "cost.text": "84,000 gold",
+    "partOf.text": "",
+    "match": "Angelic Alliance Combo Relic Attack +21 Defense +21 Power +21 Knowledge +21 Casts Expert Prayer on all allies for 10 rounds No alignment penalty for mixing creatures from good and neutral towns (except for Conflux) Weapon/Torso/Necklace/Helm/Shield/Feet",
+    "artifactName": "Angelic Alliance",
+    "url": "https://heroes.thelazy.net/index.php/Angelic_Alliance",
+    "stats": {
+      "attack": 21,
+      "defense": 21,
+      "power": 21,
+      "knowledge": 21
+    },
+    "effects": [
+      "Casts Expert Prayer on all allies for 10 rounds",
+      "No alignment penalty for mixing creatures from good and neutral towns (except for Conflux)"
+    ],
+    "setName": "",
+    "setParts": [
+      "Sword of Judgement",
+      "Lion's Shield of Courage",
+      "Armor of Wonder",
+      "Helm of Heavenly Enlightenment",
+      "Sandals of the Saint",
+      "Celestial Necklace of Bliss"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Shield_of_the_Dwarven_Lords.gif"
+    },
+    "name.text": "Shield of the Dwarven Lords",
+    "primary.text": "DEF +2",
+    "secondary.text": "",
+    "kind.text": "Treasure · Shield",
+    "cost.text": "2,000 gold",
+    "partOf.text": "",
+    "match": "Shield of the Dwarven Lords Shield Treasure Defense +2",
+    "artifactName": "Shield of the Dwarven Lords",
+    "url": "https://heroes.thelazy.net/index.php/Shield_of_the_Dwarven_Lords",
+    "stats": {
+      "defense": 2
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Shield_of_the_Yawning_Dead.gif"
+    },
+    "name.text": "Shield of the Yawning Dead",
+    "primary.text": "DEF +3",
+    "secondary.text": "",
+    "kind.text": "Minor · Shield",
+    "cost.text": "3,000 gold",
+    "partOf.text": "Part of Armor of the Damned",
+    "match": "Shield of the Yawning Dead Shield Minor Defense +3 Part of Armor of the Damned",
+    "artifactName": "Shield of the Yawning Dead",
+    "url": "https://heroes.thelazy.net/index.php/Shield_of_the_Yawning_Dead",
+    "stats": {
+      "defense": 3
+    },
+    "effects": [],
+    "setName": "Armor of the Damned",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Buckler_of_the_Gnoll_King.gif"
+    },
+    "name.text": "Buckler of the Gnoll King",
+    "primary.text": "DEF +4",
+    "secondary.text": "",
+    "kind.text": "Minor · Shield",
+    "cost.text": "4,000 gold",
+    "partOf.text": "",
+    "match": "Buckler of the Gnoll King Shield Minor Defense +4",
+    "artifactName": "Buckler of the Gnoll King",
+    "url": "https://heroes.thelazy.net/index.php/Buckler_of_the_Gnoll_King",
+    "stats": {
+      "defense": 4
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Targ_of_the_Rampaging_Ogre.gif"
+    },
+    "name.text": "Targ of the Rampaging Ogre",
+    "primary.text": "DEF +5",
+    "secondary.text": "",
+    "kind.text": "Major · Shield",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Ironfist of the Ogre",
+    "match": "Targ of the Rampaging Ogre Shield Major Defense +5 Part of Ironfist of the Ogre",
+    "artifactName": "Targ of the Rampaging Ogre",
+    "url": "https://heroes.thelazy.net/index.php/Targ_of_the_Rampaging_Ogre",
+    "stats": {
+      "defense": 5
+    },
+    "effects": [],
+    "setName": "Ironfist of the Ogre",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Shield_of_the_Damned.gif"
+    },
+    "name.text": "Shield of the Damned",
+    "primary.text": "DEF +6",
+    "secondary.text": "",
+    "kind.text": "Major · Shield",
+    "cost.text": "6,000 gold",
+    "partOf.text": "",
+    "match": "Shield of the Damned Shield Major Defense +6",
+    "artifactName": "Shield of the Damned",
+    "url": "https://heroes.thelazy.net/index.php/Shield_of_the_Damned",
+    "stats": {
+      "defense": 6
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Shield_of_Naval_Glory.gif"
+    },
+    "name.text": "Shield of Naval Glory",
+    "primary.text": "DEF +7",
+    "secondary.text": "",
+    "kind.text": "Major · Shield",
+    "cost.text": "7,000 gold",
+    "partOf.text": "",
+    "match": "Shield of Naval Glory Shield Major Defense +7",
+    "artifactName": "Shield of Naval Glory",
+    "url": "https://heroes.thelazy.net/index.php/Shield_of_Naval_Glory",
+    "stats": {
+      "defense": 7
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Dragon_Scale_Shield.gif"
+    },
+    "name.text": "Dragon Scale Shield",
+    "primary.text": "ATK +3   DEF +3",
+    "secondary.text": "",
+    "kind.text": "Major · Shield",
+    "cost.text": "6,000 gold",
+    "partOf.text": "Part of Power of the Dragon Father",
+    "match": "Dragon Scale Shield Shield Major Attack +3 Defense +3 Part of Power of the Dragon Father",
+    "artifactName": "Dragon Scale Shield",
+    "url": "https://heroes.thelazy.net/index.php/Dragon_Scale_Shield",
+    "stats": {
+      "attack": 3,
+      "defense": 3
+    },
+    "effects": [],
+    "setName": "Power of the Dragon Father",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Lion's_Shield_of_Courage.gif"
+    },
+    "name.text": "Lion's Shield of Courage",
+    "primary.text": "ATK +4   DEF +4   POW +4   KNO +4",
+    "secondary.text": "",
+    "kind.text": "Relic · Shield",
+    "cost.text": "16,000 gold",
+    "partOf.text": "Part of Angelic Alliance",
+    "match": "Lion's Shield of Courage Shield Relic Attack +4 Defense +4 Power +4 Knowledge +4 Part of Angelic Alliance Lions",
+    "artifactName": "Lion's Shield of Courage",
+    "url": "https://heroes.thelazy.net/index.php/Lion%27s_Shield_of_Courage",
+    "stats": {
+      "attack": 4,
+      "defense": 4,
+      "power": 4,
+      "knowledge": 4
+    },
+    "effects": [],
+    "setName": "Angelic Alliance",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Sentinel's_Shield.gif"
+    },
+    "name.text": "Sentinel's Shield",
+    "primary.text": "ATK -3   DEF +12",
+    "secondary.text": "",
+    "kind.text": "Relic · Shield",
+    "cost.text": "10,000 gold",
+    "partOf.text": "Part of Titan's Thunder",
+    "match": "Sentinel's Shield Shield Relic Attack -3 Defense +12 Part of Titan's Thunder Sentinels Titans",
+    "artifactName": "Sentinel's Shield",
+    "url": "https://heroes.thelazy.net/index.php/Sentinel%27s_Shield",
+    "stats": {
+      "attack": -3,
+      "defense": 12
+    },
+    "effects": [],
+    "setName": "Titan's Thunder",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Breastplate_of_Petrified_Wood.gif"
+    },
+    "name.text": "Breastplate of Petrified Wood",
+    "primary.text": "POW +1",
+    "secondary.text": "",
+    "kind.text": "Treasure · Torso",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Breastplate of Petrified Wood Torso Treasure Power +1",
+    "artifactName": "Breastplate of Petrified Wood",
+    "url": "https://heroes.thelazy.net/index.php/Breastplate_of_Petrified_Wood",
+    "stats": {
+      "power": 1
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Rib_Cage.gif"
+    },
+    "name.text": "Rib Cage",
+    "primary.text": "POW +2",
+    "secondary.text": "",
+    "kind.text": "Minor · Torso",
+    "cost.text": "3,000 gold",
+    "partOf.text": "Part of Armor of the Damned",
+    "match": "Rib Cage Torso Minor Power +2 Part of Armor of the Damned",
+    "artifactName": "Rib Cage",
+    "url": "https://heroes.thelazy.net/index.php/Rib_Cage",
+    "stats": {
+      "power": 2
+    },
+    "effects": [],
+    "setName": "Armor of the Damned",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Scales_of_the_Greater_Basilisk.gif"
+    },
+    "name.text": "Scales of the Greater Basilisk",
+    "primary.text": "POW +3",
+    "secondary.text": "",
+    "kind.text": "Minor · Torso",
+    "cost.text": "4,000 gold",
+    "partOf.text": "",
+    "match": "Scales of the Greater Basilisk Torso Minor Power +3",
+    "artifactName": "Scales of the Greater Basilisk",
+    "url": "https://heroes.thelazy.net/index.php/Scales_of_the_Greater_Basilisk",
+    "stats": {
+      "power": 3
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Tunic_of_the_Cyclops_King.gif"
+    },
+    "name.text": "Tunic of the Cyclops King",
+    "primary.text": "POW +4",
+    "secondary.text": "",
+    "kind.text": "Major · Torso",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Ironfist of the Ogre",
+    "match": "Tunic of the Cyclops King Torso Major Power +4 Part of Ironfist of the Ogre",
+    "artifactName": "Tunic of the Cyclops King",
+    "url": "https://heroes.thelazy.net/index.php/Tunic_of_the_Cyclops_King",
+    "stats": {
+      "power": 4
+    },
+    "effects": [],
+    "setName": "Ironfist of the Ogre",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Breastplate_of_Brimstone.gif"
+    },
+    "name.text": "Breastplate of Brimstone",
+    "primary.text": "POW +5",
+    "secondary.text": "",
+    "kind.text": "Major · Torso",
+    "cost.text": "6,000 gold",
+    "partOf.text": "",
+    "match": "Breastplate of Brimstone Torso Major Power +5",
+    "artifactName": "Breastplate of Brimstone",
+    "url": "https://heroes.thelazy.net/index.php/Breastplate_of_Brimstone",
+    "stats": {
+      "power": 5
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Royal_Armor_of_Nix.gif"
+    },
+    "name.text": "Royal Armor of Nix",
+    "primary.text": "POW +6",
+    "secondary.text": "",
+    "kind.text": "Major · Torso",
+    "cost.text": "7,000 gold",
+    "partOf.text": "",
+    "match": "Royal Armor of Nix Torso Major Power +6",
+    "artifactName": "Royal Armor of Nix",
+    "url": "https://heroes.thelazy.net/index.php/Royal_Armor_of_Nix",
+    "stats": {
+      "power": 6
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Armor_of_Wonder.gif"
+    },
+    "name.text": "Armor of Wonder",
+    "primary.text": "ATK +1   DEF +1   POW +1   KNO +1",
+    "secondary.text": "",
+    "kind.text": "Minor · Torso",
+    "cost.text": "4,000 gold",
+    "partOf.text": "Part of Angelic Alliance",
+    "match": "Armor of Wonder Torso Minor Attack +1 Defense +1 Power +1 Knowledge +1 Part of Angelic Alliance",
+    "artifactName": "Armor of Wonder",
+    "url": "https://heroes.thelazy.net/index.php/Armor_of_Wonder",
+    "stats": {
+      "attack": 1,
+      "defense": 1,
+      "power": 1,
+      "knowledge": 1
+    },
+    "effects": [],
+    "setName": "Angelic Alliance",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Plate_of_Dying_Light.gif"
+    },
+    "name.text": "Plate of Dying Light",
+    "primary.text": "-25% enemy Power skill",
+    "secondary.text": "",
+    "kind.text": "Relic · Torso",
+    "cost.text": "10,000 gold",
+    "partOf.text": "",
+    "match": "Plate of Dying Light Torso Relic -25% enemy Power skill",
+    "artifactName": "Plate of Dying Light",
+    "url": "https://heroes.thelazy.net/index.php/Plate_of_Dying_Light",
+    "stats": {},
+    "effects": [
+      "-25% enemy Power skill"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Dragon_Scale_Armor.gif"
+    },
+    "name.text": "Dragon Scale Armor",
+    "primary.text": "ATK +4   DEF +4",
+    "secondary.text": "",
+    "kind.text": "Relic · Torso",
+    "cost.text": "8,000 gold",
+    "partOf.text": "Part of Power of the Dragon Father",
+    "match": "Dragon Scale Armor Torso Relic Attack +4 Defense +4 Part of Power of the Dragon Father",
+    "artifactName": "Dragon Scale Armor",
+    "url": "https://heroes.thelazy.net/index.php/Dragon_Scale_Armor",
+    "stats": {
+      "attack": 4,
+      "defense": 4
+    },
+    "effects": [],
+    "setName": "Power of the Dragon Father",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Titan's_Cuirass.gif"
+    },
+    "name.text": "Titan's Cuirass",
+    "primary.text": "POW +10   KNO -2",
+    "secondary.text": "",
+    "kind.text": "Relic · Torso",
+    "cost.text": "10,000 gold",
+    "partOf.text": "Part of Titan's Thunder",
+    "match": "Titan's Cuirass Torso Relic Power +10 Knowledge -2 Part of Titan's Thunder Titans Titans",
+    "artifactName": "Titan's Cuirass",
+    "url": "https://heroes.thelazy.net/index.php/Titan%27s_Cuirass",
+    "stats": {
+      "power": 10,
+      "knowledge": -2
+    },
+    "effects": [],
+    "setName": "Titan's Thunder",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Armor_of_the_Damned.gif"
+    },
+    "name.text": "Armor of the Damned",
+    "primary.text": "ATK +3   DEF +3   POW +2   KNO +2",
+    "secondary.text": "Casts Expert Curse, Misfortune, Slow, and Weakness on all enemies for 50 rounds",
+    "kind.text": "Relic · Combo",
+    "cost.text": "12,000 gold",
+    "partOf.text": "",
+    "match": "Armor of the Damned Combo Relic Attack +3 Defense +3 Power +2 Knowledge +2 Casts Expert Curse, Misfortune, Slow, and Weakness on all enemies for 50 rounds Torso/Weapon/Shield/Helmet",
+    "artifactName": "Armor of the Damned",
+    "url": "https://heroes.thelazy.net/index.php/Armor_of_the_Damned",
+    "stats": {
+      "attack": 3,
+      "defense": 3,
+      "power": 2,
+      "knowledge": 2
+    },
+    "effects": [
+      "Casts Expert Curse, Misfortune, Slow, and Weakness on all enemies for 50 rounds"
+    ],
+    "setName": "",
+    "setParts": [
+      "Blackshard of the Dead Knight",
+      "Shield of the Yawning Dead",
+      "Rib Cage",
+      "Skull Helmet"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Power_of_the_Dragon_Father.gif"
+    },
+    "name.text": "Power of the Dragon Father",
+    "primary.text": "ATK +16   DEF +16   POW +16   KNO +16",
+    "secondary.text": "+1 Luck, +1 Morale · Immunity to lvl 1-4 spells",
+    "kind.text": "Relic · Combo",
+    "cost.text": "42,000 gold",
+    "partOf.text": "",
+    "match": "Power of the Dragon Father Combo Relic Attack +16 Defense +16 Power +16 Knowledge +16 +1 Luck, +1 Morale Immunity to lvl 1-4 spells Torso/All non-miscellaneous slots",
+    "artifactName": "Power of the Dragon Father",
+    "url": "https://heroes.thelazy.net/index.php/Power_of_the_Dragon_Father",
+    "stats": {
+      "attack": 16,
+      "defense": 16,
+      "power": 16,
+      "knowledge": 16
+    },
+    "effects": [
+      "+1 Luck, +1 Morale",
+      "Immunity to lvl 1-4 spells"
+    ],
+    "setName": "",
+    "setParts": [
+      "Red Dragon Flame Tongue",
+      "Dragon Scale Shield",
+      "Dragon Scale Armor",
+      "Crown of Dragontooth",
+      "Dragonbone Greaves",
+      "Dragon Wing Tabard",
+      "Necklace of Dragonteeth",
+      "Still Eye of the Dragon",
+      "Quiet Eye of the Dragon"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Helm_of_the_Alabaster_Unicorn.gif"
+    },
+    "name.text": "Helm of the Alabaster Unicorn",
+    "primary.text": "KNO +1",
+    "secondary.text": "",
+    "kind.text": "Treasure · Helmet",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Helm of the Alabaster Unicorn Helmet Treasure Knowledge +1",
+    "artifactName": "Helm of the Alabaster Unicorn",
+    "url": "https://heroes.thelazy.net/index.php/Helm_of_the_Alabaster_Unicorn",
+    "stats": {
+      "knowledge": 1
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Skull_Helmet.gif"
+    },
+    "name.text": "Skull Helmet",
+    "primary.text": "KNO +2",
+    "secondary.text": "",
+    "kind.text": "Treasure · Helmet",
+    "cost.text": "3,000 gold",
+    "partOf.text": "Part of Armor of the Damned",
+    "match": "Skull Helmet Helmet Treasure Knowledge +2 Part of Armor of the Damned",
+    "artifactName": "Skull Helmet",
+    "url": "https://heroes.thelazy.net/index.php/Skull_Helmet",
+    "stats": {
+      "knowledge": 2
+    },
+    "effects": [],
+    "setName": "Armor of the Damned",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Helm_of_Chaos.gif"
+    },
+    "name.text": "Helm of Chaos",
+    "primary.text": "KNO +3",
+    "secondary.text": "",
+    "kind.text": "Minor · Helmet",
+    "cost.text": "4,000 gold",
+    "partOf.text": "",
+    "match": "Helm of Chaos Helmet Minor Knowledge +3",
+    "artifactName": "Helm of Chaos",
+    "url": "https://heroes.thelazy.net/index.php/Helm_of_Chaos",
+    "stats": {
+      "knowledge": 3
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Crown_of_the_Supreme_Magi.gif"
+    },
+    "name.text": "Crown of the Supreme Magi",
+    "primary.text": "KNO +4",
+    "secondary.text": "",
+    "kind.text": "Minor · Helmet",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Ironfist of the Ogre",
+    "match": "Crown of the Supreme Magi Helmet Minor Knowledge +4 Part of Ironfist of the Ogre",
+    "artifactName": "Crown of the Supreme Magi",
+    "url": "https://heroes.thelazy.net/index.php/Crown_of_the_Supreme_Magi",
+    "stats": {
+      "knowledge": 4
+    },
+    "effects": [],
+    "setName": "Ironfist of the Ogre",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Hellstorm_Helmet.gif"
+    },
+    "name.text": "Hellstorm Helmet",
+    "primary.text": "KNO +5",
+    "secondary.text": "",
+    "kind.text": "Major · Helmet",
+    "cost.text": "6,000 gold",
+    "partOf.text": "",
+    "match": "Hellstorm Helmet Helmet Major Knowledge +5",
+    "artifactName": "Hellstorm Helmet",
+    "url": "https://heroes.thelazy.net/index.php/Hellstorm_Helmet",
+    "stats": {
+      "knowledge": 5
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Crown_of_the_Five_Seas.gif"
+    },
+    "name.text": "Crown of the Five Seas",
+    "primary.text": "KNO +6",
+    "secondary.text": "",
+    "kind.text": "Major · Helmet",
+    "cost.text": "7,000 gold",
+    "partOf.text": "",
+    "match": "Crown of the Five Seas Helmet Major Knowledge +6",
+    "artifactName": "Crown of the Five Seas",
+    "url": "https://heroes.thelazy.net/index.php/Crown_of_the_Five_Seas",
+    "stats": {
+      "knowledge": 6
+    },
+    "effects": [],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Crown_of_Dragontooth.gif"
+    },
+    "name.text": "Crown of Dragontooth",
+    "primary.text": "POW +4   KNO +4",
+    "secondary.text": "",
+    "kind.text": "Relic · Helmet",
+    "cost.text": "8,000 gold",
+    "partOf.text": "Part of Power of the Dragon Father",
+    "match": "Crown of Dragontooth Helmet Relic Power +4 Knowledge +4 Part of Power of the Dragon Father",
+    "artifactName": "Crown of Dragontooth",
+    "url": "https://heroes.thelazy.net/index.php/Crown_of_Dragontooth",
+    "stats": {
+      "power": 4,
+      "knowledge": 4
+    },
+    "effects": [],
+    "setName": "Power of the Dragon Father",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Thunder_Helmet.gif"
+    },
+    "name.text": "Thunder Helmet",
+    "primary.text": "POW -2   KNO +10",
+    "secondary.text": "",
+    "kind.text": "Relic · Helmet",
+    "cost.text": "10,000 gold",
+    "partOf.text": "Part of Titan's Thunder",
+    "match": "Thunder Helmet Helmet Relic Power -2 Knowledge +10 Part of Titan's Thunder Titans",
+    "artifactName": "Thunder Helmet",
+    "url": "https://heroes.thelazy.net/index.php/Thunder_Helmet",
+    "stats": {
+      "power": -2,
+      "knowledge": 10
+    },
+    "effects": [],
+    "setName": "Titan's Thunder",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Sea_Captain's_Hat.gif"
+    },
+    "name.text": "Sea Captain's Hat",
+    "primary.text": "+500 Movement points at sea · Summon Boat · Scuttle Boat · Protects army from whirlpools",
+    "secondary.text": "",
+    "kind.text": "Relic · Helmet",
+    "cost.text": "15,000 gold",
+    "partOf.text": "Part of Admiral's Hat",
+    "match": "Sea Captain's Hat Helmet Relic +500 Movement points at sea Summon Boat Scuttle Boat Protects army from whirlpools Part of Admiral's Hat Captains Admirals",
+    "artifactName": "Sea Captain's Hat",
+    "url": "https://heroes.thelazy.net/index.php/Sea_Captain%27s_Hat",
+    "stats": {},
+    "effects": [
+      "+500 Movement points at sea",
+      "Summon Boat",
+      "Scuttle Boat",
+      "Protects army from whirlpools"
+    ],
+    "setName": "Admiral's Hat",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Helm_of_Heavenly_Enlightenment.gif"
+    },
+    "name.text": "Helm of Heavenly Enlightenment",
+    "primary.text": "ATK +6   DEF +6   POW +6   KNO +6",
+    "secondary.text": "",
+    "kind.text": "Relic · Helmet",
+    "cost.text": "24,000 gold",
+    "partOf.text": "Part of Angelic Alliance",
+    "match": "Helm of Heavenly Enlightenment Helmet Relic Attack +6 Defense +6 Power +6 Knowledge +6 Part of Angelic Alliance",
+    "artifactName": "Helm of Heavenly Enlightenment",
+    "url": "https://heroes.thelazy.net/index.php/Helm_of_Heavenly_Enlightenment",
+    "stats": {
+      "attack": 6,
+      "defense": 6,
+      "power": 6,
+      "knowledge": 6
+    },
+    "effects": [],
+    "setName": "Angelic Alliance",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Spellbinder's_Hat.gif"
+    },
+    "name.text": "Spellbinder's Hat",
+    "primary.text": "All lvl 5 Spells",
+    "secondary.text": "",
+    "kind.text": "Relic · Helmet",
+    "cost.text": "30,000 gold",
+    "partOf.text": "",
+    "match": "Spellbinder's Hat Helmet Relic All lvl 5 Spells Spellbinders",
+    "artifactName": "Spellbinder's Hat",
+    "url": "https://heroes.thelazy.net/index.php/Spellbinder%27s_Hat",
+    "stats": {},
+    "effects": [
+      "All lvl 5 Spells"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Admiral's_Hat.gif"
+    },
+    "name.text": "Admiral's Hat",
+    "primary.text": "+1500 Movement points at sea · Summon Boat · Scuttle Boat · Protects army from whirlpools · No penalty for boarding/disembarking Boats (Movement converted between land and sea)",
+    "secondary.text": "",
+    "kind.text": "Relic · Combo",
+    "cost.text": "25,000 gold",
+    "partOf.text": "",
+    "match": "Admiral's Hat Combo Relic +1500 Movement points at sea Summon Boat Scuttle Boat Protects army from whirlpools No penalty for boarding/disembarking Boats (Movement converted between land and sea) Helmet/Necklace Admirals",
+    "artifactName": "Admiral's Hat",
+    "url": "https://heroes.thelazy.net/index.php/Admiral%27s_Hat",
+    "stats": {},
+    "effects": [
+      "+1500 Movement points at sea",
+      "Summon Boat",
+      "Scuttle Boat",
+      "Protects army from whirlpools",
+      "No penalty for boarding/disembarking Boats (Movement converted between land and sea)"
+    ],
+    "setName": "",
+    "setParts": [
+      "Sea Captain's Hat",
+      "Necklace of Ocean Guidance"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Dragonbone_Greaves.gif"
+    },
+    "name.text": "Dragonbone Greaves",
+    "primary.text": "POW +1   KNO +1",
+    "secondary.text": "",
+    "kind.text": "Treasure · Feet",
+    "cost.text": "2,000 gold",
+    "partOf.text": "Part of Power of the Dragon Father",
+    "match": "Dragonbone Greaves Feet Treasure Power +1 Knowledge +1 Part of Power of the Dragon Father",
+    "artifactName": "Dragonbone Greaves",
+    "url": "https://heroes.thelazy.net/index.php/Dragonbone_Greaves",
+    "stats": {
+      "power": 1,
+      "knowledge": 1
+    },
+    "effects": [],
+    "setName": "Power of the Dragon Father",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Sandals_of_the_Saint.gif"
+    },
+    "name.text": "Sandals of the Saint",
+    "primary.text": "ATK +2   DEF +2   POW +2   KNO +2",
+    "secondary.text": "",
+    "kind.text": "Relic · Feet",
+    "cost.text": "8,000 gold",
+    "partOf.text": "Part of Angelic Alliance",
+    "match": "Sandals of the Saint Feet Relic Attack +2 Defense +2 Power +2 Knowledge +2 Part of Angelic Alliance",
+    "artifactName": "Sandals of the Saint",
+    "url": "https://heroes.thelazy.net/index.php/Sandals_of_the_Saint",
+    "stats": {
+      "attack": 2,
+      "defense": 2,
+      "power": 2,
+      "knowledge": 2
+    },
+    "effects": [],
+    "setName": "Angelic Alliance",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Boots_of_Speed.gif"
+    },
+    "name.text": "Boots of Speed",
+    "primary.text": "+400 600 Movement points",
+    "secondary.text": "",
+    "kind.text": "Minor · Feet",
+    "cost.text": "6,000 gold",
+    "partOf.text": "",
+    "match": "Boots of Speed Feet Minor +400 600 Movement points",
+    "artifactName": "Boots of Speed",
+    "url": "https://heroes.thelazy.net/index.php/Boots_of_Speed",
+    "stats": {},
+    "effects": [
+      "+400 600 Movement points"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Wayfarer's_Boots.gif"
+    },
+    "name.text": "Wayfarer's Boots",
+    "primary.text": "No movement penalty over rough terrain",
+    "secondary.text": "",
+    "kind.text": "Major · Feet",
+    "cost.text": "5,000 gold",
+    "partOf.text": "",
+    "match": "Wayfarer's Boots Feet Major No movement penalty over rough terrain Wayfarers",
+    "artifactName": "Wayfarer's Boots",
+    "url": "https://heroes.thelazy.net/index.php/Wayfarer%27s_Boots",
+    "stats": {},
+    "effects": [
+      "No movement penalty over rough terrain"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Dead_Man's_Boots.gif"
+    },
+    "name.text": "Dead Man's Boots",
+    "primary.text": "+7.5% 15% Necromancy",
+    "secondary.text": "",
+    "kind.text": "Major · Feet",
+    "cost.text": "6,000 gold",
+    "partOf.text": "Part of Cloak of the Undead King",
+    "match": "Dead Man's Boots Feet Major +7.5% 15% Necromancy Part of Cloak of the Undead King Mans",
+    "artifactName": "Dead Man's Boots",
+    "url": "https://heroes.thelazy.net/index.php/Dead_Man%27s_Boots",
+    "stats": {},
+    "effects": [
+      "+7.5% 15% Necromancy"
+    ],
+    "setName": "Cloak of the Undead King",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Boots_of_Polarity.gif"
+    },
+    "name.text": "Boots of Polarity",
+    "primary.text": "+15% Magic Resistance",
+    "secondary.text": "",
+    "kind.text": "Relic · Feet",
+    "cost.text": "6,000 gold",
+    "partOf.text": "Part of Pendant of Reflection",
+    "match": "Boots of Polarity Feet Relic +15% Magic Resistance Part of Pendant of Reflection",
+    "artifactName": "Boots of Polarity",
+    "url": "https://heroes.thelazy.net/index.php/Boots_of_Polarity",
+    "stats": {},
+    "effects": [
+      "+15% Magic Resistance"
+    ],
+    "setName": "Pendant of Reflection",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Boots_of_Levitation.gif"
+    },
+    "name.text": "Boots of Levitation",
+    "primary.text": "Permanent Water Walk",
+    "secondary.text": "",
+    "kind.text": "Relic · Feet",
+    "cost.text": "10,000 gold",
+    "partOf.text": "",
+    "match": "Boots of Levitation Feet Relic Permanent Water Walk",
+    "artifactName": "Boots of Levitation",
+    "url": "https://heroes.thelazy.net/index.php/Boots_of_Levitation",
+    "stats": {},
+    "effects": [
+      "Permanent Water Walk"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Dragon_Wing_Tabard.gif"
+    },
+    "name.text": "Dragon Wing Tabard",
+    "primary.text": "POW +2   KNO +2",
+    "secondary.text": "",
+    "kind.text": "Minor · Cape",
+    "cost.text": "4,000 gold",
+    "partOf.text": "Part of Power of the Dragon Father",
+    "match": "Dragon Wing Tabard Cape Minor Power +2 Knowledge +2 Part of Power of the Dragon Father",
+    "artifactName": "Dragon Wing Tabard",
+    "url": "https://heroes.thelazy.net/index.php/Dragon_Wing_Tabard",
+    "stats": {
+      "power": 2,
+      "knowledge": 2
+    },
+    "effects": [],
+    "setName": "Power of the Dragon Father",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Cape_of_Conjuring.gif"
+    },
+    "name.text": "Cape of Conjuring",
+    "primary.text": "+3 Spell duration",
+    "secondary.text": "",
+    "kind.text": "Treasure · Cape",
+    "cost.text": "1,500 gold",
+    "partOf.text": "Part of Ring of the Magi",
+    "match": "Cape of Conjuring Cape Treasure +3 Spell duration Part of Ring of the Magi",
+    "artifactName": "Cape of Conjuring",
+    "url": "https://heroes.thelazy.net/index.php/Cape_of_Conjuring",
+    "stats": {},
+    "effects": [
+      "+3 Spell duration"
+    ],
+    "setName": "Ring of the Magi",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Vampire's_Cowl.gif"
+    },
+    "name.text": "Vampire's Cowl",
+    "primary.text": "+5% 10% Necromancy",
+    "secondary.text": "",
+    "kind.text": "Minor · Cape",
+    "cost.text": "4,000 gold",
+    "partOf.text": "Part of Cloak of the Undead King",
+    "match": "Vampire's Cowl Cape Minor +5% 10% Necromancy Part of Cloak of the Undead King Vampires",
+    "artifactName": "Vampire's Cowl",
+    "url": "https://heroes.thelazy.net/index.php/Vampire%27s_Cowl",
+    "stats": {},
+    "effects": [
+      "+5% 10% Necromancy"
+    ],
+    "setName": "Cloak of the Undead King",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Surcoat_of_Counterpoise.gif"
+    },
+    "name.text": "Surcoat of Counterpoise",
+    "primary.text": "+10% Magic Resistance",
+    "secondary.text": "",
+    "kind.text": "Major · Cape",
+    "cost.text": "4,000 gold",
+    "partOf.text": "Part of Pendant of Reflection",
+    "match": "Surcoat of Counterpoise Cape Major +10% Magic Resistance Part of Pendant of Reflection",
+    "artifactName": "Surcoat of Counterpoise",
+    "url": "https://heroes.thelazy.net/index.php/Surcoat_of_Counterpoise",
+    "stats": {},
+    "effects": [
+      "+10% Magic Resistance"
+    ],
+    "setName": "Pendant of Reflection",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Ambassador's_Sash.gif"
+    },
+    "name.text": "Ambassador's Sash",
+    "primary.text": "-10% surrender cost",
+    "secondary.text": "",
+    "kind.text": "Major · Cape",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Diplomat's Cloak",
+    "match": "Ambassador's Sash Cape Major -10% surrender cost Part of Diplomat's Cloak Ambassadors Diplomats",
+    "artifactName": "Ambassador's Sash",
+    "url": "https://heroes.thelazy.net/index.php/Ambassador%27s_Sash",
+    "stats": {},
+    "effects": [
+      "-10% surrender cost"
+    ],
+    "setName": "Diplomat's Cloak",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Everflowing_Crystal_Cloak.gif"
+    },
+    "name.text": "Everflowing Crystal Cloak",
+    "primary.text": "+1 Crystal /day",
+    "secondary.text": "",
+    "kind.text": "Major · Cape",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Cornucopia",
+    "match": "Everflowing Crystal Cloak Cape Major +1 Crystal /day Part of Cornucopia",
+    "artifactName": "Everflowing Crystal Cloak",
+    "url": "https://heroes.thelazy.net/index.php/Everflowing_Crystal_Cloak",
+    "stats": {},
+    "effects": [
+      "+1 Crystal /day"
+    ],
+    "setName": "Cornucopia",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Recanter's_Cloak.gif"
+    },
+    "name.text": "Recanter's Cloak",
+    "primary.text": "Prevents casting lvl 3+ spells",
+    "secondary.text": "",
+    "kind.text": "Major · Cape",
+    "cost.text": "8,000 gold",
+    "partOf.text": "",
+    "match": "Recanter's Cloak Cape Major Prevents casting lvl 3+ spells Recanters",
+    "artifactName": "Recanter's Cloak",
+    "url": "https://heroes.thelazy.net/index.php/Recanter%27s_Cloak",
+    "stats": {},
+    "effects": [
+      "Prevents casting lvl 3+ spells"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Cape_of_Velocity.gif"
+    },
+    "name.text": "Cape of Velocity",
+    "primary.text": "+2 Unit speed",
+    "secondary.text": "",
+    "kind.text": "Major · Cape",
+    "cost.text": "10,000 gold",
+    "partOf.text": "",
+    "match": "Cape of Velocity Cape Major +2 Unit speed",
+    "artifactName": "Cape of Velocity",
+    "url": "https://heroes.thelazy.net/index.php/Cape_of_Velocity",
+    "stats": {},
+    "effects": [
+      "+2 Unit speed"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Cape_of_Silence.gif"
+    },
+    "name.text": "Cape of Silence",
+    "primary.text": "Prevents casting lvl 1-2 spells",
+    "secondary.text": "",
+    "kind.text": "Major · Cape",
+    "cost.text": "7,500 gold",
+    "partOf.text": "",
+    "match": "Cape of Silence Cape Major Prevents casting lvl 1-2 spells",
+    "artifactName": "Cape of Silence",
+    "url": "https://heroes.thelazy.net/index.php/Cape_of_Silence",
+    "stats": {},
+    "effects": [
+      "Prevents casting lvl 1-2 spells"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Angel_Wings.gif"
+    },
+    "name.text": "Angel Wings",
+    "primary.text": "Permanent Fly",
+    "secondary.text": "",
+    "kind.text": "Relic · Cape",
+    "cost.text": "20,000 gold",
+    "partOf.text": "",
+    "match": "Angel Wings Cape Relic Permanent Fly",
+    "artifactName": "Angel Wings",
+    "url": "https://heroes.thelazy.net/index.php/Angel_Wings",
+    "stats": {},
+    "effects": [
+      "Permanent Fly"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Cloak_of_the_Undead_King.gif"
+    },
+    "name.text": "Cloak of the Undead King",
+    "primary.text": "+15% 30% Necromancy · Raise Skeletons/Walking Dead/Wights/Liches based on Necromancy level",
+    "secondary.text": "",
+    "kind.text": "Relic · Combo",
+    "cost.text": "12,000 gold",
+    "partOf.text": "",
+    "match": "Cloak of the Undead King Combo Relic +15% 30% Necromancy Raise Skeletons/Walking Dead/Wights/Liches based on Necromancy level Cape/Necklace/Feet",
+    "artifactName": "Cloak of the Undead King",
+    "url": "https://heroes.thelazy.net/index.php/Cloak_of_the_Undead_King",
+    "stats": {},
+    "effects": [
+      "+15% 30% Necromancy",
+      "Raise Skeletons/Walking Dead/Wights/Liches based on Necromancy level"
+    ],
+    "setName": "",
+    "setParts": [
+      "Dead Man's Boots",
+      "Vampire's Cowl",
+      "Amulet of the Undertaker"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Diplomat's_Cloak.gif"
+    },
+    "name.text": "Diplomat's Cloak",
+    "primary.text": "-30% surrender cost · Allows retreat and surrender when battling neutral monsters or defending a town · 3x diplomatic army strength",
+    "secondary.text": "",
+    "kind.text": "Relic · Combo",
+    "cost.text": "15,000 gold",
+    "partOf.text": "",
+    "match": "Diplomat's Cloak Combo Relic -30% surrender cost Allows retreat and surrender when battling neutral monsters or defending a town 3x diplomatic army strength Cape/Necklace/Ring Diplomats",
+    "artifactName": "Diplomat's Cloak",
+    "url": "https://heroes.thelazy.net/index.php/Diplomat%27s_Cloak",
+    "stats": {},
+    "effects": [
+      "-30% surrender cost",
+      "Allows retreat and surrender when battling neutral monsters or defending a town",
+      "3x diplomatic army strength"
+    ],
+    "setName": "",
+    "setParts": [
+      "Ambassador's Sash",
+      "Statesman's Medal",
+      "Diplomat's Ring"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Necklace_of_Dragonteeth.gif"
+    },
+    "name.text": "Necklace of Dragonteeth",
+    "primary.text": "POW +3   KNO +3",
+    "secondary.text": "",
+    "kind.text": "Major · Necklace",
+    "cost.text": "6,000 gold",
+    "partOf.text": "Part of Power of the Dragon Father",
+    "match": "Necklace of Dragonteeth Necklace Major Power +3 Knowledge +3 Part of Power of the Dragon Father",
+    "artifactName": "Necklace of Dragonteeth",
+    "url": "https://heroes.thelazy.net/index.php/Necklace_of_Dragonteeth",
+    "stats": {
+      "power": 3,
+      "knowledge": 3
+    },
+    "effects": [],
+    "setName": "Power of the Dragon Father",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Celestial_Necklace_of_Bliss.gif"
+    },
+    "name.text": "Celestial Necklace of Bliss",
+    "primary.text": "ATK +3   DEF +3   POW +3   KNO +3",
+    "secondary.text": "",
+    "kind.text": "Relic · Necklace",
+    "cost.text": "12,000 gold",
+    "partOf.text": "Part of Angelic Alliance",
+    "match": "Celestial Necklace of Bliss Necklace Relic Attack +3 Defense +3 Power +3 Knowledge +3 Part of Angelic Alliance",
+    "artifactName": "Celestial Necklace of Bliss",
+    "url": "https://heroes.thelazy.net/index.php/Celestial_Necklace_of_Bliss",
+    "stats": {
+      "attack": 3,
+      "defense": 3,
+      "power": 3,
+      "knowledge": 3
+    },
+    "effects": [],
+    "setName": "Angelic Alliance",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Collar_of_Conjuring.gif"
+    },
+    "name.text": "Collar of Conjuring",
+    "primary.text": "+1 spell duration",
+    "secondary.text": "",
+    "kind.text": "Treasure · Necklace",
+    "cost.text": "500 gold",
+    "partOf.text": "Part of Ring of the Magi",
+    "match": "Collar of Conjuring Necklace Treasure +1 spell duration Part of Ring of the Magi",
+    "artifactName": "Collar of Conjuring",
+    "url": "https://heroes.thelazy.net/index.php/Collar_of_Conjuring",
+    "stats": {},
+    "effects": [
+      "+1 spell duration"
+    ],
+    "setName": "Ring of the Magi",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Pendant_of_Dispassion.gif"
+    },
+    "name.text": "Pendant of Dispassion",
+    "primary.text": "Immune to Berserk",
+    "secondary.text": "",
+    "kind.text": "Treasure · Necklace",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Pendant of Dispassion Necklace Treasure Immune to Berserk",
+    "artifactName": "Pendant of Dispassion",
+    "url": "https://heroes.thelazy.net/index.php/Pendant_of_Dispassion",
+    "stats": {},
+    "effects": [
+      "Immune to Berserk"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Pendant_of_Free_Will.gif"
+    },
+    "name.text": "Pendant of Free Will",
+    "primary.text": "Immune to Hypnotize",
+    "secondary.text": "",
+    "kind.text": "Treasure · Necklace",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Pendant of Free Will Necklace Treasure Immune to Hypnotize",
+    "artifactName": "Pendant of Free Will",
+    "url": "https://heroes.thelazy.net/index.php/Pendant_of_Free_Will",
+    "stats": {},
+    "effects": [
+      "Immune to Hypnotize"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Pendant_of_Holiness.gif"
+    },
+    "name.text": "Pendant of Holiness",
+    "primary.text": "Immune to Curse",
+    "secondary.text": "",
+    "kind.text": "Treasure · Necklace",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Pendant of Holiness Necklace Treasure Immune to Curse",
+    "artifactName": "Pendant of Holiness",
+    "url": "https://heroes.thelazy.net/index.php/Pendant_of_Holiness",
+    "stats": {},
+    "effects": [
+      "Immune to Curse"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Amulet_of_the_Undertaker.gif"
+    },
+    "name.text": "Amulet of the Undertaker",
+    "primary.text": "+2.5% 5% Necromancy",
+    "secondary.text": "",
+    "kind.text": "Treasure · Necklace",
+    "cost.text": "2,000 gold",
+    "partOf.text": "Part of Cloak of the Undead King",
+    "match": "Amulet of the Undertaker Necklace Treasure +2.5% 5% Necromancy Part of Cloak of the Undead King",
+    "artifactName": "Amulet of the Undertaker",
+    "url": "https://heroes.thelazy.net/index.php/Amulet_of_the_Undertaker",
+    "stats": {},
+    "effects": [
+      "+2.5% 5% Necromancy"
+    ],
+    "setName": "Cloak of the Undead King",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Pendant_of_Life.gif"
+    },
+    "name.text": "Pendant of Life",
+    "primary.text": "Immune to Death Ripple",
+    "secondary.text": "",
+    "kind.text": "Treasure · Necklace",
+    "cost.text": "2,500 gold",
+    "partOf.text": "",
+    "match": "Pendant of Life Necklace Treasure Immune to Death Ripple",
+    "artifactName": "Pendant of Life",
+    "url": "https://heroes.thelazy.net/index.php/Pendant_of_Life",
+    "stats": {},
+    "effects": [
+      "Immune to Death Ripple"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Pendant_of_Death.gif"
+    },
+    "name.text": "Pendant of Death",
+    "primary.text": "Immune to Destroy Undead",
+    "secondary.text": "",
+    "kind.text": "Treasure · Necklace",
+    "cost.text": "2,500 gold",
+    "partOf.text": "",
+    "match": "Pendant of Death Necklace Treasure Immune to Destroy Undead",
+    "artifactName": "Pendant of Death",
+    "url": "https://heroes.thelazy.net/index.php/Pendant_of_Death",
+    "stats": {},
+    "effects": [
+      "Immune to Destroy Undead"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Pendant_of_Total_Recall.gif"
+    },
+    "name.text": "Pendant of Total Recall",
+    "primary.text": "Immune to Forgetfulness",
+    "secondary.text": "",
+    "kind.text": "Treasure · Necklace",
+    "cost.text": "3,000 gold",
+    "partOf.text": "",
+    "match": "Pendant of Total Recall Necklace Treasure Immune to Forgetfulness",
+    "artifactName": "Pendant of Total Recall",
+    "url": "https://heroes.thelazy.net/index.php/Pendant_of_Total_Recall",
+    "stats": {},
+    "effects": [
+      "Immune to Forgetfulness"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Garniture_of_Interference.gif"
+    },
+    "name.text": "Garniture of Interference",
+    "primary.text": "+5% Magic resistance",
+    "secondary.text": "",
+    "kind.text": "Major · Necklace",
+    "cost.text": "2,000 gold",
+    "partOf.text": "Part of Pendant of Reflection",
+    "match": "Garniture of Interference Necklace Major +5% Magic resistance Part of Pendant of Reflection",
+    "artifactName": "Garniture of Interference",
+    "url": "https://heroes.thelazy.net/index.php/Garniture_of_Interference",
+    "stats": {},
+    "effects": [
+      "+5% Magic resistance"
+    ],
+    "setName": "Pendant of Reflection",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Pendant_of_Second_Sight.gif"
+    },
+    "name.text": "Pendant of Second Sight",
+    "primary.text": "Immune to Blind",
+    "secondary.text": "",
+    "kind.text": "Major · Necklace",
+    "cost.text": "5,000 gold",
+    "partOf.text": "",
+    "match": "Pendant of Second Sight Necklace Major Immune to Blind",
+    "artifactName": "Pendant of Second Sight",
+    "url": "https://heroes.thelazy.net/index.php/Pendant_of_Second_Sight",
+    "stats": {},
+    "effects": [
+      "Immune to Blind"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Pendant_of_Negativity.gif"
+    },
+    "name.text": "Pendant of Negativity",
+    "primary.text": "Immune to Lightning Bolt · Immune to Chain Lightning",
+    "secondary.text": "",
+    "kind.text": "Major · Necklace",
+    "cost.text": "5,000 gold",
+    "partOf.text": "",
+    "match": "Pendant of Negativity Necklace Major Immune to Lightning Bolt Immune to Chain Lightning",
+    "artifactName": "Pendant of Negativity",
+    "url": "https://heroes.thelazy.net/index.php/Pendant_of_Negativity",
+    "stats": {},
+    "effects": [
+      "Immune to Lightning Bolt",
+      "Immune to Chain Lightning"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Statesman's_Medal.gif"
+    },
+    "name.text": "Statesman's Medal",
+    "primary.text": "-10% surrender cost",
+    "secondary.text": "",
+    "kind.text": "Major · Necklace",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Diplomat's Cloak",
+    "match": "Statesman's Medal Necklace Major -10% surrender cost Part of Diplomat's Cloak Statesmans Diplomats",
+    "artifactName": "Statesman's Medal",
+    "url": "https://heroes.thelazy.net/index.php/Statesman%27s_Medal",
+    "stats": {},
+    "effects": [
+      "-10% surrender cost"
+    ],
+    "setName": "Diplomat's Cloak",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Necklace_of_Swiftness.gif"
+    },
+    "name.text": "Necklace of Swiftness",
+    "primary.text": "+1 Unit speed",
+    "secondary.text": "",
+    "kind.text": "Treasure · Necklace",
+    "cost.text": "5,000 gold",
+    "partOf.text": "",
+    "match": "Necklace of Swiftness Necklace Treasure +1 Unit speed",
+    "artifactName": "Necklace of Swiftness",
+    "url": "https://heroes.thelazy.net/index.php/Necklace_of_Swiftness",
+    "stats": {},
+    "effects": [
+      "+1 Unit speed"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Pendant_of_Courage.gif"
+    },
+    "name.text": "Pendant of Courage",
+    "primary.text": "+3 Luck, +3 Morale",
+    "secondary.text": "",
+    "kind.text": "Major · Necklace",
+    "cost.text": "7,000 gold",
+    "partOf.text": "",
+    "match": "Pendant of Courage Necklace Major +3 Luck, +3 Morale",
+    "artifactName": "Pendant of Courage",
+    "url": "https://heroes.thelazy.net/index.php/Pendant_of_Courage",
+    "stats": {},
+    "effects": [
+      "+3 Luck, +3 Morale"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Pendant_of_Downfall.gif"
+    },
+    "name.text": "Pendant of Downfall",
+    "primary.text": "-2 enemy Morale",
+    "secondary.text": "",
+    "kind.text": "Major · Necklace",
+    "cost.text": "7,000 gold",
+    "partOf.text": "",
+    "match": "Pendant of Downfall Necklace Major -2 enemy Morale",
+    "artifactName": "Pendant of Downfall",
+    "url": "https://heroes.thelazy.net/index.php/Pendant_of_Downfall",
+    "stats": {},
+    "effects": [
+      "-2 enemy Morale"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Necklace_of_Ocean_Guidance.gif"
+    },
+    "name.text": "Necklace of Ocean Guidance",
+    "primary.text": "+1000 Movement points at sea",
+    "secondary.text": "",
+    "kind.text": "Major · Necklace",
+    "cost.text": "10,000 gold",
+    "partOf.text": "Part of Admiral's Hat",
+    "match": "Necklace of Ocean Guidance Necklace Major +1000 Movement points at sea Part of Admiral's Hat Admirals",
+    "artifactName": "Necklace of Ocean Guidance",
+    "url": "https://heroes.thelazy.net/index.php/Necklace_of_Ocean_Guidance",
+    "stats": {},
+    "effects": [
+      "+1000 Movement points at sea"
+    ],
+    "setName": "Admiral's Hat",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Pendant_of_Reflection.gif"
+    },
+    "name.text": "Pendant of Reflection",
+    "primary.text": "+50% Magic Resistance",
+    "secondary.text": "",
+    "kind.text": "Relic · Combo",
+    "cost.text": "12,000 gold",
+    "partOf.text": "",
+    "match": "Pendant of Reflection Combo Relic +50% Magic Resistance Necklace/Cape/Feet",
+    "artifactName": "Pendant of Reflection",
+    "url": "https://heroes.thelazy.net/index.php/Pendant_of_Reflection",
+    "stats": {},
+    "effects": [
+      "+50% Magic Resistance"
+    ],
+    "setName": "",
+    "setParts": [
+      "Boots of Polarity",
+      "Surcoat of Counterpoise",
+      "Garniture of Interference"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Still_Eye_of_the_Dragon.gif"
+    },
+    "name.text": "Still Eye of the Dragon",
+    "primary.text": "+1 Luck, +1 Morale",
+    "secondary.text": "",
+    "kind.text": "Treasure · Ring",
+    "cost.text": "2,000 gold",
+    "partOf.text": "Part of Power of the Dragon Father",
+    "match": "Still Eye of the Dragon Ring Treasure +1 Luck, +1 Morale Part of Power of the Dragon Father",
+    "artifactName": "Still Eye of the Dragon",
+    "url": "https://heroes.thelazy.net/index.php/Still_Eye_of_the_Dragon",
+    "stats": {},
+    "effects": [
+      "+1 Luck, +1 Morale"
+    ],
+    "setName": "Power of the Dragon Father",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Quiet_Eye_of_the_Dragon.gif"
+    },
+    "name.text": "Quiet Eye of the Dragon",
+    "primary.text": "ATK +1   DEF +1",
+    "secondary.text": "",
+    "kind.text": "Treasure · Ring",
+    "cost.text": "2,000 gold",
+    "partOf.text": "Part of Power of the Dragon Father",
+    "match": "Quiet Eye of the Dragon Ring Treasure Attack +1 Defense +1 Part of Power of the Dragon Father",
+    "artifactName": "Quiet Eye of the Dragon",
+    "url": "https://heroes.thelazy.net/index.php/Quiet_Eye_of_the_Dragon",
+    "stats": {
+      "attack": 1,
+      "defense": 1
+    },
+    "effects": [],
+    "setName": "Power of the Dragon Father",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Ring_of_Conjuring.gif"
+    },
+    "name.text": "Ring of Conjuring",
+    "primary.text": "+2 spell duration",
+    "secondary.text": "",
+    "kind.text": "Treasure · Ring",
+    "cost.text": "1,000 gold",
+    "partOf.text": "Part of Ring of the Magi",
+    "match": "Ring of Conjuring Ring Treasure +2 spell duration Part of Ring of the Magi",
+    "artifactName": "Ring of Conjuring",
+    "url": "https://heroes.thelazy.net/index.php/Ring_of_Conjuring",
+    "stats": {},
+    "effects": [
+      "+2 spell duration"
+    ],
+    "setName": "Ring of the Magi",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Ring_of_Suppression.gif"
+    },
+    "name.text": "Ring of Suppression",
+    "primary.text": "-1 enemy Morale",
+    "secondary.text": "",
+    "kind.text": "Treasure · Ring",
+    "cost.text": "4,000 gold",
+    "partOf.text": "",
+    "match": "Ring of Suppression Ring Treasure -1 enemy Morale",
+    "artifactName": "Ring of Suppression",
+    "url": "https://heroes.thelazy.net/index.php/Ring_of_Suppression",
+    "stats": {},
+    "effects": [
+      "-1 enemy Morale"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Equestrian's_Gloves.gif"
+    },
+    "name.text": "Equestrian's Gloves",
+    "primary.text": "+200 300 Movement points",
+    "secondary.text": "",
+    "kind.text": "Minor · Ring",
+    "cost.text": "3,000 gold",
+    "partOf.text": "",
+    "match": "Equestrian's Gloves Ring Minor +200 300 Movement points Equestrians",
+    "artifactName": "Equestrian's Gloves",
+    "url": "https://heroes.thelazy.net/index.php/Equestrian%27s_Gloves",
+    "stats": {},
+    "effects": [
+      "+200 300 Movement points"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Seal_of_Sunset.gif"
+    },
+    "name.text": "Seal of Sunset",
+    "primary.text": "-10% enemy Power skill",
+    "secondary.text": "",
+    "kind.text": "Minor · Ring",
+    "cost.text": "5,000 gold",
+    "partOf.text": "",
+    "match": "Seal of Sunset Ring Minor -10% enemy Power skill",
+    "artifactName": "Seal of Sunset",
+    "url": "https://heroes.thelazy.net/index.php/Seal_of_Sunset",
+    "stats": {},
+    "effects": [
+      "-10% enemy Power skill"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Diplomat's_Ring.gif"
+    },
+    "name.text": "Diplomat's Ring",
+    "primary.text": "-10% surrender cost",
+    "secondary.text": "",
+    "kind.text": "Major · Ring",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Diplomat's Cloak",
+    "match": "Diplomat's Ring Ring Major -10% surrender cost Part of Diplomat's Cloak Diplomats Diplomats",
+    "artifactName": "Diplomat's Ring",
+    "url": "https://heroes.thelazy.net/index.php/Diplomat%27s_Ring",
+    "stats": {},
+    "effects": [
+      "-10% surrender cost"
+    ],
+    "setName": "Diplomat's Cloak",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Ring_of_the_Wayfarer.gif"
+    },
+    "name.text": "Ring of the Wayfarer",
+    "primary.text": "+1 Unit speed",
+    "secondary.text": "",
+    "kind.text": "Major · Ring",
+    "cost.text": "5,000 gold",
+    "partOf.text": "",
+    "match": "Ring of the Wayfarer Ring Major +1 Unit speed",
+    "artifactName": "Ring of the Wayfarer",
+    "url": "https://heroes.thelazy.net/index.php/Ring_of_the_Wayfarer",
+    "stats": {},
+    "effects": [
+      "+1 Unit speed"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Ring_of_Vitality.gif"
+    },
+    "name.text": "Ring of Vitality",
+    "primary.text": "+1 Unit health",
+    "secondary.text": "",
+    "kind.text": "Treasure · Ring",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Elixir of Life",
+    "match": "Ring of Vitality Ring Treasure +1 Unit health Part of Elixir of Life",
+    "artifactName": "Ring of Vitality",
+    "url": "https://heroes.thelazy.net/index.php/Ring_of_Vitality",
+    "stats": {},
+    "effects": [
+      "+1 Unit health"
+    ],
+    "setName": "Elixir of Life",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Ring_of_Life.gif"
+    },
+    "name.text": "Ring of Life",
+    "primary.text": "+1 Unit health",
+    "secondary.text": "",
+    "kind.text": "Minor · Ring",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Elixir of Life",
+    "match": "Ring of Life Ring Minor +1 Unit health Part of Elixir of Life",
+    "artifactName": "Ring of Life",
+    "url": "https://heroes.thelazy.net/index.php/Ring_of_Life",
+    "stats": {},
+    "effects": [
+      "+1 Unit health"
+    ],
+    "setName": "Elixir of Life",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Ring_of_Infinite_Gems.gif"
+    },
+    "name.text": "Ring of Infinite Gems",
+    "primary.text": "+1 Gems /day",
+    "secondary.text": "",
+    "kind.text": "Major · Ring",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Cornucopia",
+    "match": "Ring of Infinite Gems Ring Major +1 Gems /day Part of Cornucopia",
+    "artifactName": "Ring of Infinite Gems",
+    "url": "https://heroes.thelazy.net/index.php/Ring_of_Infinite_Gems",
+    "stats": {},
+    "effects": [
+      "+1 Gems /day"
+    ],
+    "setName": "Cornucopia",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Eversmoking_Ring_of_Sulfur.gif"
+    },
+    "name.text": "Eversmoking Ring of Sulfur",
+    "primary.text": "+1 Sulfur /day",
+    "secondary.text": "",
+    "kind.text": "Major · Ring",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Cornucopia",
+    "match": "Eversmoking Ring of Sulfur Ring Major +1 Sulfur /day Part of Cornucopia",
+    "artifactName": "Eversmoking Ring of Sulfur",
+    "url": "https://heroes.thelazy.net/index.php/Eversmoking_Ring_of_Sulfur",
+    "stats": {},
+    "effects": [
+      "+1 Sulfur /day"
+    ],
+    "setName": "Cornucopia",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Ring_of_Oblivion.gif"
+    },
+    "name.text": "Ring of Oblivion",
+    "primary.text": "All losses in combat are irrevocable",
+    "secondary.text": "",
+    "kind.text": "Major · Ring",
+    "cost.text": "7,500 gold",
+    "partOf.text": "",
+    "match": "Ring of Oblivion Ring Major All losses in combat are irrevocable",
+    "artifactName": "Ring of Oblivion",
+    "url": "https://heroes.thelazy.net/index.php/Ring_of_Oblivion",
+    "stats": {},
+    "effects": [
+      "All losses in combat are irrevocable"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Ring_of_the_Magi.gif"
+    },
+    "name.text": "Ring of the Magi",
+    "primary.text": "+56 spell duration",
+    "secondary.text": "",
+    "kind.text": "Relic · Combo",
+    "cost.text": "3,000 gold",
+    "partOf.text": "",
+    "match": "Ring of the Magi Combo Relic +56 spell duration Ring/Necklace/Cape",
+    "artifactName": "Ring of the Magi",
+    "url": "https://heroes.thelazy.net/index.php/Ring_of_the_Magi",
+    "stats": {},
+    "effects": [
+      "+56 spell duration"
+    ],
+    "setName": "",
+    "setParts": [
+      "Cape of Conjuring",
+      "Collar of Conjuring",
+      "Ring of Conjuring"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Charm_of_Eclipse.gif"
+    },
+    "name.text": "Charm of Eclipse",
+    "primary.text": "-10% enemy Power skill",
+    "secondary.text": "",
+    "kind.text": "Minor · Misc",
+    "cost.text": "5,000 gold",
+    "partOf.text": "",
+    "match": "Charm of Eclipse Misc Minor -10% enemy Power skill",
+    "artifactName": "Charm of Eclipse",
+    "url": "https://heroes.thelazy.net/index.php/Charm_of_Eclipse",
+    "stats": {},
+    "effects": [
+      "-10% enemy Power skill"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Charm_of_Mana.gif"
+    },
+    "name.text": "Charm of Mana",
+    "primary.text": "+1 Spell points/day",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "500 gold",
+    "partOf.text": "Part of Wizard's Well",
+    "match": "Charm of Mana Misc Treasure +1 Spell points/day Part of Wizard's Well Wizards",
+    "artifactName": "Charm of Mana",
+    "url": "https://heroes.thelazy.net/index.php/Charm_of_Mana",
+    "stats": {},
+    "effects": [
+      "+1 Spell points/day"
+    ],
+    "setName": "Wizard's Well",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Talisman_of_Mana.gif"
+    },
+    "name.text": "Talisman of Mana",
+    "primary.text": "+2 Spell points/day",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "1,000 gold",
+    "partOf.text": "Part of Wizard's Well",
+    "match": "Talisman of Mana Misc Treasure +2 Spell points/day Part of Wizard's Well Wizards",
+    "artifactName": "Talisman of Mana",
+    "url": "https://heroes.thelazy.net/index.php/Talisman_of_Mana",
+    "stats": {},
+    "effects": [
+      "+2 Spell points/day"
+    ],
+    "setName": "Wizard's Well",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Mystic_Orb_of_Mana.gif"
+    },
+    "name.text": "Mystic Orb of Mana",
+    "primary.text": "+3 Spell points/day",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "1,500 gold",
+    "partOf.text": "Part of Wizard's Well",
+    "match": "Mystic Orb of Mana Misc Treasure +3 Spell points/day Part of Wizard's Well Wizards",
+    "artifactName": "Mystic Orb of Mana",
+    "url": "https://heroes.thelazy.net/index.php/Mystic_Orb_of_Mana",
+    "stats": {},
+    "effects": [
+      "+3 Spell points/day"
+    ],
+    "setName": "Wizard's Well",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Wizard's_Well.gif"
+    },
+    "name.text": "Wizard's Well",
+    "primary.text": "Recover all spell points every day",
+    "secondary.text": "",
+    "kind.text": "Relic · Combo",
+    "cost.text": "3,000 gold",
+    "partOf.text": "",
+    "match": "Wizard's Well Combo Relic Recover all spell points every day Misc/Misc/Misc Wizards",
+    "artifactName": "Wizard's Well",
+    "url": "https://heroes.thelazy.net/index.php/Wizard%27s_Well",
+    "stats": {},
+    "effects": [
+      "Recover all spell points every day"
+    ],
+    "setName": "",
+    "setParts": [
+      "Charm of Mana",
+      "Talisman of Mana",
+      "Mystic Orb of Mana"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Orb_of_Silt.gif"
+    },
+    "name.text": "Orb of Silt",
+    "primary.text": "+50% Earth spell damage",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "6,000 gold",
+    "partOf.text": "",
+    "match": "Orb of Silt Misc Major +50% Earth spell damage",
+    "artifactName": "Orb of Silt",
+    "url": "https://heroes.thelazy.net/index.php/Orb_of_Silt",
+    "stats": {},
+    "effects": [
+      "+50% Earth spell damage"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Orb_of_the_Firmament.gif"
+    },
+    "name.text": "Orb of the Firmament",
+    "primary.text": "+50% Air spell damage",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "6,000 gold",
+    "partOf.text": "",
+    "match": "Orb of the Firmament Misc Major +50% Air spell damage",
+    "artifactName": "Orb of the Firmament",
+    "url": "https://heroes.thelazy.net/index.php/Orb_of_the_Firmament",
+    "stats": {},
+    "effects": [
+      "+50% Air spell damage"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Orb_of_Driving_Rain.gif"
+    },
+    "name.text": "Orb of Driving Rain",
+    "primary.text": "+50% Water spell damage",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "6,000 gold",
+    "partOf.text": "",
+    "match": "Orb of Driving Rain Misc Major +50% Water spell damage",
+    "artifactName": "Orb of Driving Rain",
+    "url": "https://heroes.thelazy.net/index.php/Orb_of_Driving_Rain",
+    "stats": {},
+    "effects": [
+      "+50% Water spell damage"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Orb_of_Tempestuous_Fire.gif"
+    },
+    "name.text": "Orb of Tempestuous Fire",
+    "primary.text": "+50% Fire spell damage",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "6,000 gold",
+    "partOf.text": "",
+    "match": "Orb of Tempestuous Fire Misc Major +50% Fire spell damage",
+    "artifactName": "Orb of Tempestuous Fire",
+    "url": "https://heroes.thelazy.net/index.php/Orb_of_Tempestuous_Fire",
+    "stats": {},
+    "effects": [
+      "+50% Fire spell damage"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Tome_of_Earth_Magic.gif"
+    },
+    "name.text": "Tome of Earth",
+    "primary.text": "All Earth spells",
+    "secondary.text": "",
+    "kind.text": "Relic · Misc",
+    "cost.text": "20,000 gold",
+    "partOf.text": "",
+    "match": "Tome of Earth Misc Relic All Earth spells",
+    "artifactName": "Tome of Earth",
+    "url": "https://heroes.thelazy.net/index.php/Tome_of_Earth",
+    "stats": {},
+    "effects": [
+      "All Earth spells"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Tome_of_Air_Magic.gif"
+    },
+    "name.text": "Tome of Air",
+    "primary.text": "All Air spells",
+    "secondary.text": "",
+    "kind.text": "Relic · Misc",
+    "cost.text": "20,000 gold",
+    "partOf.text": "",
+    "match": "Tome of Air Misc Relic All Air spells",
+    "artifactName": "Tome of Air",
+    "url": "https://heroes.thelazy.net/index.php/Tome_of_Air",
+    "stats": {},
+    "effects": [
+      "All Air spells"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Tome_of_Water_Magic.gif"
+    },
+    "name.text": "Tome of Water",
+    "primary.text": "All Water spells",
+    "secondary.text": "",
+    "kind.text": "Relic · Misc",
+    "cost.text": "20,000 gold",
+    "partOf.text": "",
+    "match": "Tome of Water Misc Relic All Water spells",
+    "artifactName": "Tome of Water",
+    "url": "https://heroes.thelazy.net/index.php/Tome_of_Water",
+    "stats": {},
+    "effects": [
+      "All Water spells"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Tome_of_Fire_Magic.gif"
+    },
+    "name.text": "Tome of Fire",
+    "primary.text": "All Fire spells",
+    "secondary.text": "",
+    "kind.text": "Relic · Misc",
+    "cost.text": "20,000 gold",
+    "partOf.text": "",
+    "match": "Tome of Fire Misc Relic All Fire spells",
+    "artifactName": "Tome of Fire",
+    "url": "https://heroes.thelazy.net/index.php/Tome_of_Fire",
+    "stats": {},
+    "effects": [
+      "All Fire spells"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Sphere_of_Permanence.gif"
+    },
+    "name.text": "Sphere of Permanence",
+    "primary.text": "Immune to Dispel",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "7,500 gold",
+    "partOf.text": "",
+    "match": "Sphere of Permanence Misc Major Immune to Dispel",
+    "artifactName": "Sphere of Permanence",
+    "url": "https://heroes.thelazy.net/index.php/Sphere_of_Permanence",
+    "stats": {},
+    "effects": [
+      "Immune to Dispel"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Orb_of_Inhibition.gif"
+    },
+    "name.text": "Orb of Inhibition",
+    "primary.text": "Prevents casting all spells",
+    "secondary.text": "",
+    "kind.text": "Relic · Misc",
+    "cost.text": "20,000 gold",
+    "partOf.text": "",
+    "match": "Orb of Inhibition Misc Relic Prevents casting all spells",
+    "artifactName": "Orb of Inhibition",
+    "url": "https://heroes.thelazy.net/index.php/Orb_of_Inhibition",
+    "stats": {},
+    "effects": [
+      "Prevents casting all spells"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Orb_of_Vulnerability.gif"
+    },
+    "name.text": "Orb of Vulnerability",
+    "primary.text": "Negate creatures' spell immunity",
+    "secondary.text": "",
+    "kind.text": "Relic · Misc",
+    "cost.text": "25,000 gold",
+    "partOf.text": "",
+    "match": "Orb of Vulnerability Misc Relic Negate creatures' spell immunity creatures",
+    "artifactName": "Orb of Vulnerability",
+    "url": "https://heroes.thelazy.net/index.php/Orb_of_Vulnerability",
+    "stats": {},
+    "effects": [
+      "Negate creatures' spell immunity"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Bird_of_Perception.gif"
+    },
+    "name.text": "Bird of Perception",
+    "primary.text": "+5% Eagle Eye",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Bird of Perception Misc Treasure +5% Eagle Eye",
+    "artifactName": "Bird of Perception",
+    "url": "https://heroes.thelazy.net/index.php/Bird_of_Perception",
+    "stats": {},
+    "effects": [
+      "+5% Eagle Eye"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Stoic_Watchman.gif"
+    },
+    "name.text": "Stoic Watchman",
+    "primary.text": "+10% Eagle Eye",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "2,000 gold",
+    "partOf.text": "",
+    "match": "Stoic Watchman Misc Treasure +10% Eagle Eye",
+    "artifactName": "Stoic Watchman",
+    "url": "https://heroes.thelazy.net/index.php/Stoic_Watchman",
+    "stats": {},
+    "effects": [
+      "+10% Eagle Eye"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Emblem_of_Cognizance.gif"
+    },
+    "name.text": "Emblem of Cognizance",
+    "primary.text": "+15% Eagle Eye",
+    "secondary.text": "",
+    "kind.text": "Minor · Misc",
+    "cost.text": "3,000 gold",
+    "partOf.text": "",
+    "match": "Emblem of Cognizance Misc Minor +15% Eagle Eye",
+    "artifactName": "Emblem of Cognizance",
+    "url": "https://heroes.thelazy.net/index.php/Emblem_of_Cognizance",
+    "stats": {},
+    "effects": [
+      "+15% Eagle Eye"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Clover_of_Fortune.gif"
+    },
+    "name.text": "Clover of Fortune",
+    "primary.text": "+1 Luck",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Clover of Fortune Misc Treasure +1 Luck",
+    "artifactName": "Clover of Fortune",
+    "url": "https://heroes.thelazy.net/index.php/Clover_of_Fortune",
+    "stats": {},
+    "effects": [
+      "+1 Luck"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Ladybird_of_Luck.gif"
+    },
+    "name.text": "Ladybird of Luck",
+    "primary.text": "+1 Luck",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Ladybird of Luck Misc Treasure +1 Luck",
+    "artifactName": "Ladybird of Luck",
+    "url": "https://heroes.thelazy.net/index.php/Ladybird_of_Luck",
+    "stats": {},
+    "effects": [
+      "+1 Luck"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Cards_of_Prophecy.gif"
+    },
+    "name.text": "Cards of Prophecy",
+    "primary.text": "+1 Luck",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Cards of Prophecy Misc Treasure +1 Luck",
+    "artifactName": "Cards of Prophecy",
+    "url": "https://heroes.thelazy.net/index.php/Cards_of_Prophecy",
+    "stats": {},
+    "effects": [
+      "+1 Luck"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Hourglass_of_the_Evil_Hour.gif"
+    },
+    "name.text": "Hourglass of the Evil Hour",
+    "primary.text": "Negates positive Luck",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "2,000 gold",
+    "partOf.text": "",
+    "match": "Hourglass of the Evil Hour Misc Treasure Negates positive Luck",
+    "artifactName": "Hourglass of the Evil Hour",
+    "url": "https://heroes.thelazy.net/index.php/Hourglass_of_the_Evil_Hour",
+    "stats": {},
+    "effects": [
+      "Negates positive Luck"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Runes_of_Imminency.gif"
+    },
+    "name.text": "Runes of Imminency",
+    "primary.text": "-1 enemy Luck",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "2,000 gold",
+    "partOf.text": "",
+    "match": "Runes of Imminency Misc Treasure -1 enemy Luck",
+    "artifactName": "Runes of Imminency",
+    "url": "https://heroes.thelazy.net/index.php/Runes_of_Imminency",
+    "stats": {},
+    "effects": [
+      "-1 enemy Luck"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Demon's_Horseshoe.gif"
+    },
+    "name.text": "Demon's Horseshoe",
+    "primary.text": "-1 enemy Luck",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "2,000 gold",
+    "partOf.text": "",
+    "match": "Demon's Horseshoe Misc Treasure -1 enemy Luck Demons",
+    "artifactName": "Demon's Horseshoe",
+    "url": "https://heroes.thelazy.net/index.php/Demon%27s_Horseshoe",
+    "stats": {},
+    "effects": [
+      "-1 enemy Luck"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Shaman's_Puppet.gif"
+    },
+    "name.text": "Shaman's Puppet",
+    "primary.text": "-2 enemy Luck",
+    "secondary.text": "",
+    "kind.text": "Minor · Misc",
+    "cost.text": "4,000 gold",
+    "partOf.text": "",
+    "match": "Shaman's Puppet Misc Minor -2 enemy Luck Shamans",
+    "artifactName": "Shaman's Puppet",
+    "url": "https://heroes.thelazy.net/index.php/Shaman%27s_Puppet",
+    "stats": {},
+    "effects": [
+      "-2 enemy Luck"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Glyph_of_Gallantry.gif"
+    },
+    "name.text": "Glyph of Gallantry",
+    "primary.text": "+1 Morale",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Glyph of Gallantry Misc Treasure +1 Morale",
+    "artifactName": "Glyph of Gallantry",
+    "url": "https://heroes.thelazy.net/index.php/Glyph_of_Gallantry",
+    "stats": {},
+    "effects": [
+      "+1 Morale"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Crest_of_Valor.gif"
+    },
+    "name.text": "Crest of Valor",
+    "primary.text": "+1 Morale",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Crest of Valor Misc Treasure +1 Morale",
+    "artifactName": "Crest of Valor",
+    "url": "https://heroes.thelazy.net/index.php/Crest_of_Valor",
+    "stats": {},
+    "effects": [
+      "+1 Morale"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Badge_of_Courage.gif"
+    },
+    "name.text": "Badge of Courage",
+    "primary.text": "+1 Morale · Bug: immunity to Mind spells (fixed in Horn of the Abyss)",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Badge of Courage Misc Treasure +1 Morale Bug: immunity to Mind spells (fixed in Horn of the Abyss)",
+    "artifactName": "Badge of Courage",
+    "url": "https://heroes.thelazy.net/index.php/Badge_of_Courage",
+    "stats": {},
+    "effects": [
+      "+1 Morale",
+      "Bug: immunity to Mind spells (fixed in Horn of the Abyss)"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Spirit_of_Oppression.gif"
+    },
+    "name.text": "Spirit of Oppression",
+    "primary.text": "Negates positive Morale",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "2,000 gold",
+    "partOf.text": "",
+    "match": "Spirit of Oppression Misc Treasure Negates positive Morale",
+    "artifactName": "Spirit of Oppression",
+    "url": "https://heroes.thelazy.net/index.php/Spirit_of_Oppression",
+    "stats": {},
+    "effects": [
+      "Negates positive Morale"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Hideous_Mask.gif"
+    },
+    "name.text": "Hideous Mask",
+    "primary.text": "-1 enemy Morale",
+    "secondary.text": "",
+    "kind.text": "Minor · Misc",
+    "cost.text": "4,000 gold",
+    "partOf.text": "",
+    "match": "Hideous Mask Misc Minor -1 enemy Morale",
+    "artifactName": "Hideous Mask",
+    "url": "https://heroes.thelazy.net/index.php/Hideous_Mask",
+    "stats": {},
+    "effects": [
+      "-1 enemy Morale"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Spyglass.gif"
+    },
+    "name.text": "Spyglass",
+    "primary.text": "+1 Scouting radius",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Spyglass Misc Treasure +1 Scouting radius",
+    "artifactName": "Spyglass",
+    "url": "https://heroes.thelazy.net/index.php/Spyglass",
+    "stats": {},
+    "effects": [
+      "+1 Scouting radius"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Speculum.gif"
+    },
+    "name.text": "Speculum",
+    "primary.text": "+1 Scouting radius",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "1,000 gold",
+    "partOf.text": "",
+    "match": "Speculum Misc Treasure +1 Scouting radius",
+    "artifactName": "Speculum",
+    "url": "https://heroes.thelazy.net/index.php/Speculum",
+    "stats": {},
+    "effects": [
+      "+1 Scouting radius"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Golden_Bow.gif"
+    },
+    "name.text": "Golden Bow",
+    "primary.text": "No range and obstacle penalty",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "8,000 gold",
+    "partOf.text": "",
+    "match": "Golden Bow Misc Major No range and obstacle penalty",
+    "artifactName": "Golden Bow",
+    "url": "https://heroes.thelazy.net/index.php/Golden_Bow",
+    "stats": {},
+    "effects": [
+      "No range and obstacle penalty"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Bow_of_Elven_Cherrywood.gif"
+    },
+    "name.text": "Bow of Elven Cherrywood",
+    "primary.text": "+5% Archery",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "2,000 gold",
+    "partOf.text": "Part of Bow of the Sharpshooter",
+    "match": "Bow of Elven Cherrywood Misc Treasure +5% Archery Part of Bow of the Sharpshooter",
+    "artifactName": "Bow of Elven Cherrywood",
+    "url": "https://heroes.thelazy.net/index.php/Bow_of_Elven_Cherrywood",
+    "stats": {},
+    "effects": [
+      "+5% Archery"
+    ],
+    "setName": "Bow of the Sharpshooter",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Bowstring_of_the_Unicorn's_Mane.gif"
+    },
+    "name.text": "Bowstring of the Unicorn's Mane",
+    "primary.text": "+10% Archery",
+    "secondary.text": "",
+    "kind.text": "Minor · Misc",
+    "cost.text": "4,000 gold",
+    "partOf.text": "Part of Bow of the Sharpshooter",
+    "match": "Bowstring of the Unicorn's Mane Misc Minor +10% Archery Part of Bow of the Sharpshooter Unicorns",
+    "artifactName": "Bowstring of the Unicorn's Mane",
+    "url": "https://heroes.thelazy.net/index.php/Bowstring_of_the_Unicorn%27s_Mane",
+    "stats": {},
+    "effects": [
+      "+10% Archery"
+    ],
+    "setName": "Bow of the Sharpshooter",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Angel_Feather_Arrows.gif"
+    },
+    "name.text": "Angel Feather Arrows",
+    "primary.text": "+15% Archery",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "6,000 gold",
+    "partOf.text": "Part of Bow of the Sharpshooter",
+    "match": "Angel Feather Arrows Misc Major +15% Archery Part of Bow of the Sharpshooter",
+    "artifactName": "Angel Feather Arrows",
+    "url": "https://heroes.thelazy.net/index.php/Angel_Feather_Arrows",
+    "stats": {},
+    "effects": [
+      "+15% Archery"
+    ],
+    "setName": "Bow of the Sharpshooter",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Bow_of_the_Sharpshooter.gif"
+    },
+    "name.text": "Bow of the Sharpshooter",
+    "primary.text": "+30% Archery · No range and obstacle penalty · Allied shooters may shoot while adjacent to enemies",
+    "secondary.text": "",
+    "kind.text": "Relic · Combo",
+    "cost.text": "12,000 gold",
+    "partOf.text": "",
+    "match": "Bow of the Sharpshooter Combo Relic +30% Archery No range and obstacle penalty Allied shooters may shoot while adjacent to enemies Misc/Misc/Misc",
+    "artifactName": "Bow of the Sharpshooter",
+    "url": "https://heroes.thelazy.net/index.php/Bow_of_the_Sharpshooter",
+    "stats": {},
+    "effects": [
+      "+30% Archery",
+      "No range and obstacle penalty",
+      "Allied shooters may shoot while adjacent to enemies"
+    ],
+    "setName": "",
+    "setParts": [
+      "Bow of Elven Cherrywood",
+      "Bowstring of the Unicorn's Mane",
+      "Angel Feather Arrows"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Vial_of_Lifeblood.gif"
+    },
+    "name.text": "Vial of Lifeblood",
+    "primary.text": "+2 Unit health",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "10,000 gold",
+    "partOf.text": "Part of Elixir of Life",
+    "match": "Vial of Lifeblood Misc Major +2 Unit health Part of Elixir of Life",
+    "artifactName": "Vial of Lifeblood",
+    "url": "https://heroes.thelazy.net/index.php/Vial_of_Lifeblood",
+    "stats": {},
+    "effects": [
+      "+2 Unit health"
+    ],
+    "setName": "Elixir of Life",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Elixir_of_Life.gif"
+    },
+    "name.text": "Elixir of Life",
+    "primary.text": "+4 Unit health · +25% Unit health · Allied units gain Regeneration",
+    "secondary.text": "",
+    "kind.text": "Relic · Combo",
+    "cost.text": "20,000 gold",
+    "partOf.text": "",
+    "match": "Elixir of Life Combo Relic +4 Unit health +25% Unit health Allied units gain Regeneration Misc/Ring/Ring",
+    "artifactName": "Elixir of Life",
+    "url": "https://heroes.thelazy.net/index.php/Elixir_of_Life",
+    "stats": {},
+    "effects": [
+      "+4 Unit health",
+      "+25% Unit health",
+      "Allied units gain Regeneration"
+    ],
+    "setName": "",
+    "setParts": [
+      "Ring of Vitality",
+      "Ring of Life",
+      "Vial of Lifeblood"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Endless_Purse_of_Gold.gif"
+    },
+    "name.text": "Endless Purse of Gold",
+    "primary.text": "+500 Gold/day",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Golden Goose",
+    "match": "Endless Purse of Gold Misc Major +500 Gold/day Part of Golden Goose",
+    "artifactName": "Endless Purse of Gold",
+    "url": "https://heroes.thelazy.net/index.php/Endless_Purse_of_Gold",
+    "stats": {},
+    "effects": [
+      "+500 Gold/day"
+    ],
+    "setName": "Golden Goose",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Endless_Bag_of_Gold.gif"
+    },
+    "name.text": "Endless Bag of Gold",
+    "primary.text": "+750 Gold/day",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "7,500 gold",
+    "partOf.text": "Part of Golden Goose",
+    "match": "Endless Bag of Gold Misc Major +750 Gold/day Part of Golden Goose",
+    "artifactName": "Endless Bag of Gold",
+    "url": "https://heroes.thelazy.net/index.php/Endless_Bag_of_Gold",
+    "stats": {},
+    "effects": [
+      "+750 Gold/day"
+    ],
+    "setName": "Golden Goose",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Endless_Sack_of_Gold.gif"
+    },
+    "name.text": "Endless Sack of Gold",
+    "primary.text": "+1000 Gold/day",
+    "secondary.text": "",
+    "kind.text": "Relic · Misc",
+    "cost.text": "10,000 gold",
+    "partOf.text": "Part of Golden Goose",
+    "match": "Endless Sack of Gold Misc Relic +1000 Gold/day Part of Golden Goose",
+    "artifactName": "Endless Sack of Gold",
+    "url": "https://heroes.thelazy.net/index.php/Endless_Sack_of_Gold",
+    "stats": {},
+    "effects": [
+      "+1000 Gold/day"
+    ],
+    "setName": "Golden Goose",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Golden_Goose.gif"
+    },
+    "name.text": "Golden Goose",
+    "primary.text": "+7000 Gold/day",
+    "secondary.text": "",
+    "kind.text": "Relic · Combo",
+    "cost.text": "22,500 gold",
+    "partOf.text": "",
+    "match": "Golden Goose Combo Relic +7000 Gold/day Misc/Misc/Misc",
+    "artifactName": "Golden Goose",
+    "url": "https://heroes.thelazy.net/index.php/Golden_Goose",
+    "stats": {},
+    "effects": [
+      "+7000 Gold/day"
+    ],
+    "setName": "",
+    "setParts": [
+      "Endless Purse of Gold",
+      "Endless Bag of Gold",
+      "Endless Sack of Gold"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Inexhaustible_Cart_of_Lumber.gif"
+    },
+    "name.text": "Inexhaustible Cart of Lumber",
+    "primary.text": "+1 Wood/day",
+    "secondary.text": "",
+    "kind.text": "Minor · Misc",
+    "cost.text": "5,000 gold",
+    "partOf.text": "",
+    "match": "Inexhaustible Cart of Lumber Misc Minor +1 Wood/day",
+    "artifactName": "Inexhaustible Cart of Lumber",
+    "url": "https://heroes.thelazy.net/index.php/Inexhaustible_Cart_of_Lumber",
+    "stats": {},
+    "effects": [
+      "+1 Wood/day"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Inexhaustible_Cart_of_Ore.gif"
+    },
+    "name.text": "Inexhaustible Cart of Ore",
+    "primary.text": "+1 Ore/day",
+    "secondary.text": "",
+    "kind.text": "Minor · Misc",
+    "cost.text": "5,000 gold",
+    "partOf.text": "",
+    "match": "Inexhaustible Cart of Ore Misc Minor +1 Ore/day",
+    "artifactName": "Inexhaustible Cart of Ore",
+    "url": "https://heroes.thelazy.net/index.php/Inexhaustible_Cart_of_Ore",
+    "stats": {},
+    "effects": [
+      "+1 Ore/day"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Everpouring_Vial_of_Mercury.gif"
+    },
+    "name.text": "Everpouring Vial of Mercury",
+    "primary.text": "+1 Mercury/day",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Cornucopia",
+    "match": "Everpouring Vial of Mercury Misc Major +1 Mercury/day Part of Cornucopia",
+    "artifactName": "Everpouring Vial of Mercury",
+    "url": "https://heroes.thelazy.net/index.php/Everpouring_Vial_of_Mercury",
+    "stats": {},
+    "effects": [
+      "+1 Mercury/day"
+    ],
+    "setName": "Cornucopia",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Cornucopia.gif"
+    },
+    "name.text": "Cornucopia",
+    "primary.text": "+5 Mercury, Sulfur, Crystal, and Gems/day",
+    "secondary.text": "",
+    "kind.text": "Relic · Combo",
+    "cost.text": "20,000 gold",
+    "partOf.text": "",
+    "match": "Cornucopia Combo Relic +5 Mercury, Sulfur, Crystal, and Gems/day Misc/Cape/Ring/Ring",
+    "artifactName": "Cornucopia",
+    "url": "https://heroes.thelazy.net/index.php/Cornucopia",
+    "stats": {},
+    "effects": [
+      "+5 Mercury, Sulfur, Crystal, and Gems/day"
+    ],
+    "setName": "",
+    "setParts": [
+      "Everflowing Crystal Cloak",
+      "Ring of Infinite Gems",
+      "Eversmoking Ring of Sulfur",
+      "Everpouring Vial of Mercury"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Legs_of_Legion.gif"
+    },
+    "name.text": "Legs of Legion",
+    "primary.text": "+5 level 2 Creature growth/week",
+    "secondary.text": "",
+    "kind.text": "Treasure · Misc",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Statue of Legion",
+    "match": "Legs of Legion Misc Treasure +5 level 2 Creature growth/week Part of Statue of Legion",
+    "artifactName": "Legs of Legion",
+    "url": "https://heroes.thelazy.net/index.php/Legs_of_Legion",
+    "stats": {},
+    "effects": [
+      "+5 level 2 Creature growth/week"
+    ],
+    "setName": "Statue of Legion",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Loins_of_Legion.gif"
+    },
+    "name.text": "Loins of Legion",
+    "primary.text": "+4 level 3 Creature growth/week",
+    "secondary.text": "",
+    "kind.text": "Minor · Misc",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Statue of Legion",
+    "match": "Loins of Legion Misc Minor +4 level 3 Creature growth/week Part of Statue of Legion",
+    "artifactName": "Loins of Legion",
+    "url": "https://heroes.thelazy.net/index.php/Loins_of_Legion",
+    "stats": {},
+    "effects": [
+      "+4 level 3 Creature growth/week"
+    ],
+    "setName": "Statue of Legion",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Torso_of_Legion.gif"
+    },
+    "name.text": "Torso of Legion",
+    "primary.text": "+3 level 4 Creature growth/week",
+    "secondary.text": "",
+    "kind.text": "Minor · Misc",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Statue of Legion",
+    "match": "Torso of Legion Misc Minor +3 level 4 Creature growth/week Part of Statue of Legion",
+    "artifactName": "Torso of Legion",
+    "url": "https://heroes.thelazy.net/index.php/Torso_of_Legion",
+    "stats": {},
+    "effects": [
+      "+3 level 4 Creature growth/week"
+    ],
+    "setName": "Statue of Legion",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Arms_of_Legion.gif"
+    },
+    "name.text": "Arms of Legion",
+    "primary.text": "+2 level 5 Creature growth/week",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Statue of Legion",
+    "match": "Arms of Legion Misc Major +2 level 5 Creature growth/week Part of Statue of Legion",
+    "artifactName": "Arms of Legion",
+    "url": "https://heroes.thelazy.net/index.php/Arms_of_Legion",
+    "stats": {},
+    "effects": [
+      "+2 level 5 Creature growth/week"
+    ],
+    "setName": "Statue of Legion",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Head_of_Legion.gif"
+    },
+    "name.text": "Head of Legion",
+    "primary.text": "+1 level 6 Creature growth/week",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "5,000 gold",
+    "partOf.text": "Part of Statue of Legion",
+    "match": "Head of Legion Misc Major +1 level 6 Creature growth/week Part of Statue of Legion",
+    "artifactName": "Head of Legion",
+    "url": "https://heroes.thelazy.net/index.php/Head_of_Legion",
+    "stats": {},
+    "effects": [
+      "+1 level 6 Creature growth/week"
+    ],
+    "setName": "Statue of Legion",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Statue_of_Legion.gif"
+    },
+    "name.text": "Statue of Legion",
+    "primary.text": "+50% Creature growth/week · Gain component effects while the equipped hero is in town",
+    "secondary.text": "",
+    "kind.text": "Relic · Combo",
+    "cost.text": "25,000 gold",
+    "partOf.text": "",
+    "match": "Statue of Legion Combo Relic +50% Creature growth/week Gain component effects while the equipped hero is in town Misc/Misc/Misc/Misc/Misc",
+    "artifactName": "Statue of Legion",
+    "url": "https://heroes.thelazy.net/index.php/Statue_of_Legion",
+    "stats": {},
+    "effects": [
+      "+50% Creature growth/week",
+      "Gain component effects while the equipped hero is in town"
+    ],
+    "setName": "",
+    "setParts": [
+      "Legs of Legion",
+      "Loins of Legion",
+      "Torso of Legion",
+      "Arms of Legion",
+      "Head of Legion"
+    ]
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Shackles_of_War.gif"
+    },
+    "name.text": "Shackles of War",
+    "primary.text": "Prevents retreat and surrender",
+    "secondary.text": "",
+    "kind.text": "Major · Misc",
+    "cost.text": "5,000 gold",
+    "partOf.text": "",
+    "match": "Shackles of War Misc Major Prevents retreat and surrender",
+    "artifactName": "Shackles of War",
+    "url": "https://heroes.thelazy.net/index.php/Shackles_of_War",
+    "stats": {},
+    "effects": [
+      "Prevents retreat and surrender"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Vial_of_Dragon_Blood.gif"
+    },
+    "name.text": "Vial of Dragon Blood",
+    "primary.text": "ATK +5   DEF +5",
+    "secondary.text": "to allied Dragons",
+    "kind.text": "Relic · Misc",
+    "cost.text": "20,000 gold",
+    "partOf.text": "",
+    "match": "Vial of Dragon Blood Misc Relic Attack +5 Defense +5 to allied Dragons",
+    "artifactName": "Vial of Dragon Blood",
+    "url": "https://heroes.thelazy.net/index.php/Vial_of_Dragon_Blood",
+    "stats": {
+      "attack": 5,
+      "defense": 5
+    },
+    "effects": [
+      "to allied Dragons"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Sleepkeeper.gif"
+    },
+    "name.text": "Sleepkeeper",
+    "primary.text": "Immunity to Mind spells",
+    "secondary.text": "",
+    "kind.text": "Relic · Misc",
+    "cost.text": "50,000 gold",
+    "partOf.text": "",
+    "match": "Sleepkeeper Misc Relic Immunity to Mind spells",
+    "artifactName": "Sleepkeeper",
+    "url": "https://heroes.thelazy.net/index.php/Sleepkeeper",
+    "stats": {},
+    "effects": [
+      "Immunity to Mind spells"
+    ],
+    "setName": "",
+    "setParts": []
+  },
+  {
+    "image.image": {
+      "type": "file",
+      "src": "../data/images/Artifact_Horn_of_the_Abyss.gif"
+    },
+    "name.text": "Horn of the Abyss",
+    "primary.text": "Raises Fangarms from slain stacks of living creatures",
+    "secondary.text": "",
+    "kind.text": "Relic · Misc",
+    "cost.text": "50,000 gold",
+    "partOf.text": "",
+    "match": "Horn of the Abyss Misc Relic Raises Fangarms from slain stacks of living creatures",
+    "artifactName": "Horn of the Abyss",
+    "url": "https://heroes.thelazy.net/index.php/Horn_of_the_Abyss_(artifact)",
+    "stats": {},
+    "effects": [
+      "Raises Fangarms from slain stacks of living creatures"
+    ],
+    "setName": "",
+    "setParts": []
+  }
+]
