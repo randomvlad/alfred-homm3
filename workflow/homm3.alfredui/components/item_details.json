@@ -10,14 +10,16 @@
   "spacing": 4,
   "components": [
     {
-      "constraints": { "region": "top" },
+      "constraints": { "region": "centre" },
       "id": "detailContent",
       "type": "view",
-      "layout": "inline",
-      "direction": "vertical",
-      "spacing": 12,
+      "layout": "flex",
+      "cols": 1,
+      "rows": 6,
+      "spacing": 4,
       "components": [
         {
+          "constraints": { "grid": { "col": 0, "row": 0, "colweight": 1 }, "insets": { "bottom": 8 } },
           "type": "view",
           "layout": "border",
           "spacing": 12,
@@ -56,6 +58,7 @@
           ]
         },
         {
+          "constraints": { "grid": { "col": 0, "row": 1, "colweight": 1 } },
           "type": "view",
           "layout": "flex",
           "cols": 2,
@@ -161,36 +164,34 @@
           ]
         },
         {
-          "type": "view",
-          "layout": "inline",
-          "direction": "vertical",
-          "spacing": 4,
-          "components": [
-            { "type": "label", "text": "Effects", "colour": "secondaryLabelColor" },
-            {
-              "constraints": { "size": { "height": 94 } },
-              "id": "detailEffects",
-              "type": "textarea",
-              "font": { "size": 12 },
-              "editable": false,
-              "selectable": true,
-              "background": null,
-              "colour": "labelColor"
-            }
-          ]
+          "constraints": { "grid": { "col": 0, "row": 2, "colweight": 1 }, "insets": { "top": 8 } },
+          "type": "label",
+          "text": "Effects",
+          "colour": "secondaryLabelColor"
         },
-        { "type": "label", "text": "Combines", "colour": "secondaryLabelColor" }
+        {
+          "constraints": { "grid": { "col": 0, "row": 3, "colweight": 1 }, "size": { "width": 380 } },
+          "id": "detailEffects",
+          "type": "label",
+          "linebreak": "wordwrap",
+          "font": { "size": 12 },
+          "selectable": true
+        },
+        {
+          "constraints": { "grid": { "col": 0, "row": 4, "colweight": 1 }, "insets": { "top": 8 } },
+          "type": "label",
+          "text": "Combines",
+          "colour": "secondaryLabelColor"
+        },
+        {
+          "constraints": { "grid": { "col": 0, "row": 5, "colweight": 1, "rowweight": 1 } },
+          "id": "detailParts",
+          "type": "label",
+          "linebreak": "wordwrap",
+          "font": { "size": 12 },
+          "selectable": true
+        }
       ]
-    },
-    {
-      "constraints": { "region": "centre" },
-      "id": "detailParts",
-      "type": "textarea",
-      "font": { "size": 12 },
-      "editable": false,
-      "selectable": true,
-      "background": null,
-      "colour": "labelColor"
     }
   ]
 }

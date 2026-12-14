@@ -27,6 +27,7 @@
           },
           "src": {
             "update": {
+              "relayout": true,
               "ids": {
                 "detailImage": { "image": { "type": "file", "src": "{var:imageSrc}" } },
                 "detailName": { "text": "{var:name}" },
