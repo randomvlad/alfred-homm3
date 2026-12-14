@@ -8,6 +8,7 @@ Type `h3`, optionally followed by keywords, and press <kbd>↩</kbd> to open the
 
 * Type to filter. Words can be partial and in any order, e.g. `dragon ring`.
 * <kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> Move through the grid. Details of the selected artifact are shown on the right.
+* Click the global icon in the details to open corresponding wiki page in your browser.
 * <kbd>⎋</kbd> Close.
 
 The `h3` keyword can be changed in the workflow's configuration.

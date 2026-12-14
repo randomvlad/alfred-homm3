@@ -11,6 +11,7 @@
   "components": [
     {
       "constraints": { "region": "top" },
+      "id": "detailContent",
       "type": "view",
       "layout": "inline",
       "direction": "vertical",
@@ -32,6 +33,25 @@
               "type": "label",
               "colour": "rgb(247, 222, 123)",
               "font": { "size": 20, "weight": "semibold" }
+            },
+            {
+              "constraints": { "region": "right", "position": "right" },
+              "id": "detailWikiButton",
+              "type": "button",
+              "bordered": false,
+              "image": { "type": "symbol", "src": "globe" },
+              "font": { "size": 18 },
+              "tooltip": "Open wiki page in browser",
+              "events": [
+                {
+                  "triggers": "actioned",
+                  "action": {
+                    "type": "script",
+                    "src": "/usr/bin/open",
+                    "args": "{value:itemsList.selected.url}"
+                  }
+                }
+              ]
             }
           ]
         },
