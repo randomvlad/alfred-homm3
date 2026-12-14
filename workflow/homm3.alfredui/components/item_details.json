@@ -15,7 +15,7 @@
       "type": "view",
       "layout": "flex",
       "cols": 1,
-      "rows": 6,
+      "rows": 4,
       "spacing": 4,
       "components": [
         {
@@ -41,7 +41,7 @@
               "id": "detailWikiButton",
               "type": "button",
               "bordered": false,
-              "image": { "type": "symbol", "src": "globe" },
+              "image": { "type": "symbol", "src": "scroll" },
               "font": { "size": 18 },
               "tooltip": "Open wiki page in browser",
               "events": [
@@ -73,7 +73,7 @@
           "selectable": true
         },
         {
-          "constraints": { "grid": { "col": 0, "row": 3, "colweight": 1 }, "insets": { "top": 8 } },
+          "constraints": { "grid": { "col": 0, "row": 3, "colweight": 1, "rowweight": 1 }, "insets": { "top": 8 } },
           "type": "view",
           "layout": "flex",
           "cols": 2,
@@ -120,34 +120,21 @@
               "font": { "size": 15, "monospaced": "digits" }
             },
             {
-              "constraints": { "grid": { "col": 0, "row": 3 } },
+              "constraints": { "grid": { "col": 0, "row": 3 }, "position": "topleft", "size": { "width": 76 } },
+              "id": "detailSetLabel",
               "type": "label",
-              "text": "Part of",
               "colour": "secondaryLabelColor",
               "font": { "size": 15 }
             },
             {
-              "constraints": { "grid": { "col": 1, "row": 3, "colweight": 1 } },
-              "id": "detailPartOf",
+              "constraints": { "grid": { "col": 1, "row": 3, "colweight": 1, "rowweight": 1 }, "position": "topleft", "size": { "width": 300 } },
+              "id": "detailSetText",
               "type": "label",
-              "font": { "size": 15, "monospaced": "digits" }
+              "linebreak": "wordwrap",
+              "font": { "size": 15 },
+              "selectable": true
             }
           ]
-        },
-        {
-          "constraints": { "grid": { "col": 0, "row": 4, "colweight": 1 }, "insets": { "top": 8 } },
-          "type": "label",
-          "text": "Combines",
-          "colour": "secondaryLabelColor",
-          "font": { "size": 15 }
-        },
-        {
-          "constraints": { "grid": { "col": 0, "row": 5, "colweight": 1, "rowweight": 1 } },
-          "id": "detailParts",
-          "type": "label",
-          "linebreak": "wordwrap",
-          "font": { "size": 15 },
-          "selectable": true
         }
       ]
     }

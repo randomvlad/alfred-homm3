@@ -22,7 +22,6 @@ SKILLS = [
     ("power", "Power"),
     ("knowledge", "Knowledge"),
 ]
-NONE = "–"
 PART_PREFIX = "Part of "
 
 
@@ -60,6 +59,16 @@ def build_row(item, parts_by_set):
     # Primary skills first, then the other effects; skills that don't apply are left out.
     effect_lines = [f"{stats[k]:+d} {w}" for k, w in SKILLS if k in stats] + effects
     part_of = item["combo"].removeprefix(PART_PREFIX) if item["combo"].startswith(PART_PREFIX) else ""
+    parts = parts_by_set.get(name, [])
+    # The details card has a single row for combo info, blank when neither applies.
+    if part_of and parts:
+        raise ValueError(f"{name}: both part of a set and a set itself")
+    if part_of:
+        set_label, set_text = "Part of", part_of
+    elif parts:
+        set_label, set_text = "Combines", "\n".join(parts)
+    else:
+        set_label, set_text = "", ""
 
     match = " ".join(
         filter(None, [name, item["slot"], item["class"], stat_words, *effects, item["combo"]])
@@ -77,8 +86,8 @@ def build_row(item, parts_by_set):
         "slot": item["slot"],
         "cost": f"{item['cost']:,} gold",
         "effects": "\n".join(effect_lines),
-        "partOf": part_of or NONE,
-        "parts": "\n".join(parts_by_set.get(name, [])) or NONE,
+        "setLabel": set_label,
+        "setText": set_text,
         "url": item["url"],
     }
 

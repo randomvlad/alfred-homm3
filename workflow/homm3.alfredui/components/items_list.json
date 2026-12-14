@@ -18,8 +18,8 @@
             "slot": "{value:self.selected.slot}",
             "cost": "{value:self.selected.cost}",
             "effects": "{value:self.selected.effects}",
-            "partOf": "{value:self.selected.partOf}",
-            "parts": "{value:self.selected.parts}"
+            "setLabel": "{value:self.selected.setLabel}",
+            "setText": "{value:self.selected.setText}"
           },
           "src": {
             "update": {
@@ -31,8 +31,8 @@
                 "detailSlot": { "text": "{var:slot}" },
                 "detailCost": { "text": "{var:cost}" },
                 "detailEffects": { "text": "{var:effects}" },
-                "detailPartOf": { "text": "{var:partOf}" },
-                "detailParts": { "text": "{var:parts}" }
+                "detailSetLabel": { "text": "{var:setLabel}" },
+                "detailSetText": { "text": "{var:setText}" }
               }
             }
           }
