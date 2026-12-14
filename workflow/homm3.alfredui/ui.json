@@ -6,19 +6,30 @@
   "log": { "level": "warning", "internal": true },
   "window": {
     "title": "Heroes of Might & Magic 3",
-    "size": { "height": 600 },
+    "size": { "height": 600, "width": 904 },
     "padding": 12,
     "root": {
       "type": "view",
       "layout": "border",
-      "spacing": 8,
+      "spacing": 16,
       "shortcuts": [
-        { "shortcut": "↑", "action": { "type": "function", "src": "artifactList", "args": "selectup" } },
-        { "shortcut": "↓", "action": { "type": "function", "src": "artifactList", "args": "selectdown" } }
+        { "shortcut": "↑", "action": { "type": "function", "src": "itemsList", "args": "selectup" } },
+        { "shortcut": "↓", "action": { "type": "function", "src": "itemsList", "args": "selectdown" } },
+        { "shortcut": "←", "action": { "type": "function", "src": "itemsList", "args": "selectprevious" } },
+        { "shortcut": "→", "action": { "type": "function", "src": "itemsList", "args": "selectnext" } }
       ],
       "components": [
-        "{file:components/search_field.json}",
-        "{file:components/artifact_list.json}"
+        {
+          "constraints": { "region": "left", "size": { "width": 452 } },
+          "type": "view",
+          "layout": "border",
+          "spacing": 8,
+          "components": [
+            "{file:components/search_field.json}",
+            "{file:components/items_list.json}"
+          ]
+        },
+        "{file:components/item_details.json}"
       ]
     }
   }

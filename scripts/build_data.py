@@ -3,9 +3,9 @@
 
 Run after editing the source data:  python3 scripts/build_data.py
 
-Keys containing a dot ("name.text") set a property on the cell component with
-that id. The other keys are plain data: "match" is what the search filter reads,
-the rest is there for a future artifact detail screen.
+"image.image" sets the image of the grid cell and "match" is what the search
+filter reads. The other keys are the values shown by item_details.json, copied
+there by the "changed" event in items_list.json.
 """
 import json
 import sys
@@ -17,11 +17,12 @@ UI_DIR = ROOT / "workflow" / "homm3.alfredui"
 OUTPUT = UI_DIR / "resources" / "artifacts.json"
 
 SKILLS = [
-    ("attack", "ATK", "Attack"),
-    ("defense", "DEF", "Defense"),
-    ("power", "POW", "Power"),
-    ("knowledge", "KNO", "Knowledge"),
+    ("attack", "Attack"),
+    ("defense", "Defense"),
+    ("power", "Power"),
+    ("knowledge", "Knowledge"),
 ]
+NONE = "–"
 PART_PREFIX = "Part of "
 
 
@@ -55,9 +56,7 @@ def build_row(item, parts_by_set):
             raise ValueError(f"{name}: unknown effect type {effect['type']!r}")
 
     effects = join_effects(descriptions)
-    stat_line = "   ".join(f"{s} {stats[k]:+d}" for k, s, _ in SKILLS if k in stats)
-    stat_words = " ".join(f"{w} {stats[k]:+d}" for k, _, w in SKILLS if k in stats)
-    effect_line = " · ".join(effects)
+    stat_words = " ".join(f"{w} {stats[k]:+d}" for k, w in SKILLS if k in stats)
     part_of = item["combo"].removeprefix(PART_PREFIX) if item["combo"].startswith(PART_PREFIX) else ""
 
     match = " ".join(
@@ -66,22 +65,20 @@ def build_row(item, parts_by_set):
     if "'" in match:  # let "centaurs" find "Centaur's"
         match += " " + " ".join(w.replace("'", "") for w in match.split() if "'" in w)
 
+    image_src = f"../data/{item['imageFile']}"
     return {
-        "image.image": {"type": "file", "src": f"../data/{item['imageFile']}"},
-        "name.text": name,
-        # Artifacts without stats move their effect up instead of leaving a gap.
-        "primary.text": stat_line or effect_line,
-        "secondary.text": effect_line if stat_line else "",
-        "kind.text": f"{item['class']} · {item['slot']}",
-        "cost.text": f"{item['cost']:,} gold",
-        "partOf.text": item["combo"] if part_of else "",
+        "image.image": {"type": "file", "src": image_src},
+        "imageSrc": image_src,
         "match": match,
-        "artifactName": name,
+        "name": name,
+        "class": item["class"],
+        "slot": item["slot"],
+        "cost": f"{item['cost']:,} gold",
+        **{k: f"{stats[k]:+d}" if k in stats else NONE for k, _ in SKILLS},
+        "effects": "\n".join(effects) or NONE,
+        "partOf": part_of or NONE,
+        "parts": "\n".join(parts_by_set.get(name, [])) or NONE,
         "url": item["url"],
-        "stats": stats,
-        "effects": effects,
-        "setName": part_of,
-        "setParts": parts_by_set.get(name, []),
     }
 
 
