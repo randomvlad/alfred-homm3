@@ -65,7 +65,7 @@
           "font": { "size": 15 }
         },
         {
-          "constraints": { "grid": { "col": 0, "row": 2, "colweight": 1 }, "size": { "width": 380 } },
+          "constraints": { "grid": { "col": 0, "row": 2, "colweight": 1 }, "size": { "width": 436 } },
           "id": "detailEffects",
           "type": "label",
           "linebreak": "wordwrap",
@@ -127,7 +127,7 @@
               "font": { "size": 15 }
             },
             {
-              "constraints": { "grid": { "col": 1, "row": 3, "colweight": 1, "rowweight": 1 }, "position": "topleft", "size": { "width": 300 } },
+              "constraints": { "grid": { "col": 1, "row": 3, "colweight": 1, "rowweight": 1 }, "position": "topleft", "size": { "width": 356 } },
               "id": "detailSetText",
               "type": "label",
               "linebreak": "wordwrap",

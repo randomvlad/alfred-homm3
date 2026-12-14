@@ -6,7 +6,7 @@
   "log": { "level": "warning", "internal": true },
   "window": {
     "title": "Heroes of Might & Magic 3",
-    "size": { "height": 600, "width": 904 },
+    "size": { "height": 600, "width": 960 },
     "padding": 12,
     "root": {
       "type": "view",
