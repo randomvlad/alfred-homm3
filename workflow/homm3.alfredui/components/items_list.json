@@ -17,10 +17,6 @@
             "class": "{value:self.selected.class}",
             "slot": "{value:self.selected.slot}",
             "cost": "{value:self.selected.cost}",
-            "attack": "{value:self.selected.attack}",
-            "defense": "{value:self.selected.defense}",
-            "power": "{value:self.selected.power}",
-            "knowledge": "{value:self.selected.knowledge}",
             "effects": "{value:self.selected.effects}",
             "partOf": "{value:self.selected.partOf}",
             "parts": "{value:self.selected.parts}"
@@ -34,10 +30,6 @@
                 "detailClass": { "text": "{var:class}" },
                 "detailSlot": { "text": "{var:slot}" },
                 "detailCost": { "text": "{var:cost}" },
-                "detailAttack": { "text": "{var:attack}" },
-                "detailDefense": { "text": "{var:defense}" },
-                "detailPower": { "text": "{var:power}" },
-                "detailKnowledge": { "text": "{var:knowledge}" },
                 "detailEffects": { "text": "{var:effects}" },
                 "detailPartOf": { "text": "{var:partOf}" },
                 "detailParts": { "text": "{var:parts}" }

@@ -9,7 +9,7 @@
       "id": "searchField",
       "type": "textfield",
       "text": "{var:query}",
-      "placeholder": "Search artifacts",
+      "placeholder": "Search",
       "background": null,
       "bordered": false,
       "focus": true,

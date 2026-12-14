@@ -59,136 +59,94 @@
         },
         {
           "constraints": { "grid": { "col": 0, "row": 1, "colweight": 1 } },
+          "type": "label",
+          "text": "Effects",
+          "colour": "secondaryLabelColor",
+          "font": { "size": 15 }
+        },
+        {
+          "constraints": { "grid": { "col": 0, "row": 2, "colweight": 1 }, "size": { "width": 380 } },
+          "id": "detailEffects",
+          "type": "label",
+          "linebreak": "wordwrap",
+          "font": { "size": 15 },
+          "selectable": true
+        },
+        {
+          "constraints": { "grid": { "col": 0, "row": 3, "colweight": 1 }, "insets": { "top": 8 } },
           "type": "view",
           "layout": "flex",
           "cols": 2,
-          "rows": 8,
+          "rows": 4,
           "spacing": 4,
           "components": [
             {
               "constraints": { "grid": { "col": 0, "row": 0 } },
               "type": "label",
-              "text": "Class",
-              "colour": "secondaryLabelColor"
+              "text": "Slot",
+              "colour": "secondaryLabelColor",
+              "font": { "size": 15 }
             },
             {
               "constraints": { "grid": { "col": 1, "row": 0, "colweight": 1 } },
-              "id": "detailClass",
+              "id": "detailSlot",
               "type": "label",
-              "font": { "monospaced": "digits" }
+              "font": { "size": 15, "monospaced": "digits" }
             },
             {
               "constraints": { "grid": { "col": 0, "row": 1 } },
               "type": "label",
-              "text": "Slot",
-              "colour": "secondaryLabelColor"
+              "text": "Class",
+              "colour": "secondaryLabelColor",
+              "font": { "size": 15 }
             },
             {
               "constraints": { "grid": { "col": 1, "row": 1, "colweight": 1 } },
-              "id": "detailSlot",
+              "id": "detailClass",
               "type": "label",
-              "font": { "monospaced": "digits" }
+              "font": { "size": 15, "monospaced": "digits" }
             },
             {
               "constraints": { "grid": { "col": 0, "row": 2 } },
               "type": "label",
               "text": "Cost",
-              "colour": "secondaryLabelColor"
+              "colour": "secondaryLabelColor",
+              "font": { "size": 15 }
             },
             {
               "constraints": { "grid": { "col": 1, "row": 2, "colweight": 1 } },
               "id": "detailCost",
               "type": "label",
-              "font": { "monospaced": "digits" }
+              "font": { "size": 15, "monospaced": "digits" }
             },
             {
               "constraints": { "grid": { "col": 0, "row": 3 } },
               "type": "label",
-              "text": "Attack",
-              "colour": "secondaryLabelColor"
+              "text": "Part of",
+              "colour": "secondaryLabelColor",
+              "font": { "size": 15 }
             },
             {
               "constraints": { "grid": { "col": 1, "row": 3, "colweight": 1 } },
-              "id": "detailAttack",
-              "type": "label",
-              "font": { "monospaced": "digits" }
-            },
-            {
-              "constraints": { "grid": { "col": 0, "row": 4 } },
-              "type": "label",
-              "text": "Defense",
-              "colour": "secondaryLabelColor"
-            },
-            {
-              "constraints": { "grid": { "col": 1, "row": 4, "colweight": 1 } },
-              "id": "detailDefense",
-              "type": "label",
-              "font": { "monospaced": "digits" }
-            },
-            {
-              "constraints": { "grid": { "col": 0, "row": 5 } },
-              "type": "label",
-              "text": "Power",
-              "colour": "secondaryLabelColor"
-            },
-            {
-              "constraints": { "grid": { "col": 1, "row": 5, "colweight": 1 } },
-              "id": "detailPower",
-              "type": "label",
-              "font": { "monospaced": "digits" }
-            },
-            {
-              "constraints": { "grid": { "col": 0, "row": 6 } },
-              "type": "label",
-              "text": "Knowledge",
-              "colour": "secondaryLabelColor"
-            },
-            {
-              "constraints": { "grid": { "col": 1, "row": 6, "colweight": 1 } },
-              "id": "detailKnowledge",
-              "type": "label",
-              "font": { "monospaced": "digits" }
-            },
-            {
-              "constraints": { "grid": { "col": 0, "row": 7 } },
-              "type": "label",
-              "text": "Part of",
-              "colour": "secondaryLabelColor"
-            },
-            {
-              "constraints": { "grid": { "col": 1, "row": 7, "colweight": 1 } },
               "id": "detailPartOf",
               "type": "label",
-              "font": { "monospaced": "digits" }
+              "font": { "size": 15, "monospaced": "digits" }
             }
           ]
-        },
-        {
-          "constraints": { "grid": { "col": 0, "row": 2, "colweight": 1 }, "insets": { "top": 8 } },
-          "type": "label",
-          "text": "Effects",
-          "colour": "secondaryLabelColor"
-        },
-        {
-          "constraints": { "grid": { "col": 0, "row": 3, "colweight": 1 }, "size": { "width": 380 } },
-          "id": "detailEffects",
-          "type": "label",
-          "linebreak": "wordwrap",
-          "font": { "size": 12 },
-          "selectable": true
         },
         {
           "constraints": { "grid": { "col": 0, "row": 4, "colweight": 1 }, "insets": { "top": 8 } },
           "type": "label",
           "text": "Combines",
-          "colour": "secondaryLabelColor"
+          "colour": "secondaryLabelColor",
+          "font": { "size": 15 }
         },
         {
           "constraints": { "grid": { "col": 0, "row": 5, "colweight": 1, "rowweight": 1 } },
           "id": "detailParts",
           "type": "label",
           "linebreak": "wordwrap",
-          "font": { "size": 12 },
+          "font": { "size": 15 },
           "selectable": true
         }
       ]

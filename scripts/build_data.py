@@ -57,6 +57,8 @@ def build_row(item, parts_by_set):
 
     effects = join_effects(descriptions)
     stat_words = " ".join(f"{w} {stats[k]:+d}" for k, w in SKILLS if k in stats)
+    # Primary skills first, then the other effects; skills that don't apply are left out.
+    effect_lines = [f"{stats[k]:+d} {w}" for k, w in SKILLS if k in stats] + effects
     part_of = item["combo"].removeprefix(PART_PREFIX) if item["combo"].startswith(PART_PREFIX) else ""
 
     match = " ".join(
@@ -74,8 +76,7 @@ def build_row(item, parts_by_set):
         "class": item["class"],
         "slot": item["slot"],
         "cost": f"{item['cost']:,} gold",
-        **{k: f"{stats[k]:+d}" if k in stats else NONE for k, _ in SKILLS},
-        "effects": "\n".join(effects) or NONE,
+        "effects": "\n".join(effect_lines),
         "partOf": part_of or NONE,
         "parts": "\n".join(parts_by_set.get(name, [])) or NONE,
         "url": item["url"],
