@@ -3,13 +3,16 @@
   "type": "view",
   "layout": "stack",
   "cornerradius": 8,
-  "background": "#00000033",
+  "background": "#00000066",
+  "border": { "width": 1, "colour": "#A8873F99" },
   "components": [
     {
       "id": "searchField",
       "type": "textfield",
       "text": "{var:query}",
       "placeholder": "Search",
+      "colour": "#EFE6CF",
+      "placeholdercolour": "#C2A878",
       "background": null,
       "bordered": false,
       "focus": true,

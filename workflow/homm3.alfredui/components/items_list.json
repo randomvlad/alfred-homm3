@@ -58,7 +58,7 @@
   "cell": {
     "height": 72,
     "init": { "cell.background": null },
-    "selected": { "cell.background": "alfredSelectedResultBackgroundColor" },
+    "selected": { "cell.background": "#F7DE7B40" },
     "root": {
       "id": "cell",
       "type": "view",
