@@ -14,12 +14,7 @@
           "variables": {
             "imageSrc": "{value:self.selected.imageSrc}",
             "name": "{value:self.selected.name}",
-            "class": "{value:self.selected.class}",
-            "slot": "{value:self.selected.slot}",
-            "cost": "{value:self.selected.cost}",
-            "effects": "{value:self.selected.effects}",
-            "setLabel": "{value:self.selected.setLabel}",
-            "setText": "{value:self.selected.setText}"
+            "details": "{value:self.selected.details}"
           },
           "src": {
             "update": {
@@ -27,12 +22,7 @@
               "ids": {
                 "detailImage": { "image": { "type": "file", "src": "{var:imageSrc}" } },
                 "detailName": { "text": "{var:name}" },
-                "detailClass": { "text": "{var:class}" },
-                "detailSlot": { "text": "{var:slot}" },
-                "detailCost": { "text": "{var:cost}" },
-                "detailEffects": { "text": "{var:effects}" },
-                "detailSetLabel": { "text": "{var:setLabel}" },
-                "detailSetText": { "text": "{var:setText}" }
+                "detailText": { "text": "{var:details}" }
               }
             }
           }
@@ -47,7 +37,7 @@
   ],
   "data": {
     "type": "basic",
-    "src": "{fileraw:resources/artifacts.json}",
+    "src": "{fileraw:resources/items.json}",
     "filter": {
       "type": "basic",
       "args": "match",

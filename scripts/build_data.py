@@ -1,20 +1,23 @@
 #!/usr/bin/env python3
-"""Convert workflow/data/artifacts.json into rows for the AlfredUI dataview.
+"""Convert the source data in workflow/data into rows for the AlfredUI dataview.
 
 Run after editing the source data:  python3 scripts/build_data.py
 
-"image.image" sets the image of the grid cell and "match" is what the search
-filter reads. The other keys are the values shown by item_details.json, copied
-there by the "changed" event in items_list.json.
+Every item type ends up with the same keys. "image.image" sets the image of the
+grid cell and "match" is what the search filter reads. "imageSrc", "name" and
+"details" are shown by item_details.json, copied there by the "changed" event in
+items_list.json. "details" is markdown, so each type decides what its card shows:
+to add a type, write a function that returns make_row(...) and call it in main().
 """
 import json
+import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "workflow" / "data"
 UI_DIR = ROOT / "workflow" / "homm3.alfredui"
-OUTPUT = UI_DIR / "resources" / "artifacts.json"
+OUTPUT = UI_DIR / "resources" / "items.json"
 
 SKILLS = [
     ("attack", "Attack"),
@@ -23,6 +26,7 @@ SKILLS = [
     ("knowledge", "Knowledge"),
 ]
 PART_PREFIX = "Part of "
+MARKDOWN_SYNTAX = re.compile(r"[*_`|<>\[\]\\]")
 
 
 def join_effects(descriptions):
@@ -39,12 +43,46 @@ def join_effects(descriptions):
     return effects
 
 
-def build_row(item, parts_by_set):
+def plain(name, text):
+    """Return text for use in markdown, refusing characters that would be read as syntax."""
+    if MARKDOWN_SYNTAX.search(text):
+        raise ValueError(f"{name}: text contains markdown syntax: {text!r}")
+    return text
+
+
+def lines(*texts):
+    """Join texts into one markdown paragraph with a line break after each."""
+    return "  \n".join(texts)
+
+
+def format_cost(cost):
+    """Add thousands separators: "3000 gold, 1 gem" -> "3,000 gold, 1 gem"."""
+    return re.sub(r"\d+", lambda m: f"{int(m[0]):,}", cost)
+
+
+def make_row(item, match_terms, details):
     name = item["name"]
     image = DATA_DIR / item["imageFile"]
     if not image.is_file():
         raise ValueError(f"{name}: missing image {image}")
 
+    match = " ".join(filter(None, [name, *match_terms]))
+    if "'" in match:  # let "centaurs" find "Centaur's"
+        match += " " + " ".join(w.replace("'", "") for w in match.split() if "'" in w)
+
+    image_src = f"../data/{item['imageFile']}"
+    return {
+        "image.image": {"type": "file", "src": image_src},
+        "imageSrc": image_src,
+        "match": match,
+        "name": name,
+        "details": details,
+        "url": item["url"],
+    }
+
+
+def artifact_row(item, parts_by_set):
+    name = item["name"]
     stats, descriptions = {}, []
     for effect in item["effect"]:
         if effect["type"] == "primary_skill":
@@ -58,57 +96,67 @@ def build_row(item, parts_by_set):
     stat_words = " ".join(f"{w} {stats[k]:+d}" for k, w in SKILLS if k in stats)
     # Primary skills first, then the other effects; skills that don't apply are left out.
     effect_lines = [f"{stats[k]:+d} {w}" for k, w in SKILLS if k in stats] + effects
-    part_of = item["combo"].removeprefix(PART_PREFIX) if item["combo"].startswith(PART_PREFIX) else ""
-    parts = parts_by_set.get(name, [])
-    # The details card has a single row for combo info, blank when neither applies.
-    if part_of and parts:
-        raise ValueError(f"{name}: both part of a set and a set itself")
-    if part_of:
-        set_label, set_text = "Part of", part_of
-    elif parts:
-        set_label, set_text = "Combines", "\n".join(parts)
-    else:
-        set_label, set_text = "", ""
 
-    match = " ".join(
-        filter(None, [name, item["slot"], item["class"], stat_words, *effects, item["combo"]])
+    facts = [
+        f"**Slot:** {item['slot']}",
+        f"**Class:** {item['class']}",
+        f"**Cost:** {item['cost']:,} gold",
+    ]
+    if item["combo"].startswith(PART_PREFIX):
+        facts.append(f"**Part of:** {plain(name, item['combo'].removeprefix(PART_PREFIX))}")
+    if name in parts_by_set:
+        facts.append(f"**Combines:** {plain(name, ', '.join(parts_by_set[name]))}")
+
+    details = "\n\n".join(
+        [lines("**Effects**", *(plain(name, e) for e in effect_lines)), lines(*facts)]
     )
-    if "'" in match:  # let "centaurs" find "Centaur's"
-        match += " " + " ".join(w.replace("'", "") for w in match.split() if "'" in w)
+    return make_row(
+        item, [item["slot"], item["class"], stat_words, *effects, item["combo"]], details
+    )
 
-    image_src = f"../data/{item['imageFile']}"
-    return {
-        "image.image": {"type": "file", "src": image_src},
-        "imageSrc": image_src,
-        "match": match,
-        "name": name,
-        "class": item["class"],
-        "slot": item["slot"],
-        "cost": f"{item['cost']:,} gold",
-        "effects": "\n".join(effect_lines),
-        "setLabel": set_label,
-        "setText": set_text,
-        "url": item["url"],
-    }
+
+def dwelling_row(item):
+    name, units = item["name"], item["units"]
+    table = ["| Unit (level) | Growth | Cost |", "| --- | --- | --- |"]
+    for unit in units:
+        unit_name, cost = plain(name, unit["name"]), plain(name, format_cost(unit["cost"]))
+        table.append(f"| {unit_name} ({unit['level']}) | {unit['growth']} | {cost} |")
+
+    facts = [
+        f"**Town:** {plain(name, item['town'])}",
+        f"**Guards:** {plain(name, item['guardedBy']) or 'None'}",
+    ]
+    details = "\n\n".join(["**Recruits**", "\n".join(table), lines(*facts)])
+    unit_words = [f"{u['name']} level {u['level']}" for u in units]
+    return make_row(item, [item["town"], "dwelling", *unit_words], details)
+
+
+def load_items(file_name, key):
+    return json.loads((DATA_DIR / file_name).read_text())[key]["items"]
 
 
 def main():
-    items = json.loads((DATA_DIR / "artifacts.json").read_text())["artifacts"]["items"]
+    artifacts = load_items("artifacts.json", "artifacts")
+    dwellings = load_items("externalDwellings.json", "externalDwellings")
 
     parts_by_set = {}
-    for item in items:
+    for item in artifacts:
         if item["combo"].startswith(PART_PREFIX):
             parts_by_set.setdefault(item["combo"].removeprefix(PART_PREFIX), []).append(item["name"])
-    unknown = parts_by_set.keys() - {i["name"] for i in items if i["slot"] == "Combo"}
+    unknown = parts_by_set.keys() - {i["name"] for i in artifacts if i["slot"] == "Combo"}
     if unknown:
         raise ValueError(f"parts refer to unknown sets: {sorted(unknown)}")
 
-    rows = [build_row(item, parts_by_set) for item in items]
+    rows = [artifact_row(item, parts_by_set) for item in artifacts]
+    rows += [dwelling_row(item) for item in dwellings]
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(
         "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n"
     )
-    print(f"Wrote {len(rows)} artifacts to {OUTPUT.relative_to(ROOT)}")
+    print(
+        f"Wrote {len(artifacts)} artifacts and {len(dwellings)} external dwellings"
+        f" to {OUTPUT.relative_to(ROOT)}"
+    )
 
 
 if __name__ == "__main__":
