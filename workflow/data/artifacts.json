@@ -1,6 +1,6 @@
 {
   "artifacts": {
-    "generatedOn": "2026-12-12T01:47:09+00:00",
+    "generatedOn": "2026-12-16T21:56:04+00:00",
     "count": 156,
     "items": [
       {
@@ -17,7 +17,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Centaur%27s_Axe",
-        "imageFile": "images/Artifact_Centaur's_Axe.gif"
+        "imageFile": "images/artifacts/Artifact_Centaur's_Axe.gif"
       },
       {
         "name": "Blackshard of the Dead Knight",
@@ -33,7 +33,7 @@
         ],
         "combo": "Part of Armor of the Damned",
         "url": "https://heroes.thelazy.net/index.php/Blackshard_of_the_Dead_Knight",
-        "imageFile": "images/Artifact_Blackshard_of_the_Dead_Knight.gif"
+        "imageFile": "images/artifacts/Artifact_Blackshard_of_the_Dead_Knight.gif"
       },
       {
         "name": "Greater Gnoll's Flail",
@@ -49,7 +49,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Greater_Gnoll%27s_Flail",
-        "imageFile": "images/Artifact_Greater_Gnoll's_Flail.gif"
+        "imageFile": "images/artifacts/Artifact_Greater_Gnoll's_Flail.gif"
       },
       {
         "name": "Ogre's Club of Havoc",
@@ -65,7 +65,7 @@
         ],
         "combo": "Part of Ironfist of the Ogre",
         "url": "https://heroes.thelazy.net/index.php/Ogre%27s_Club_of_Havoc",
-        "imageFile": "images/Artifact_Ogre's_Club_of_Havoc.gif"
+        "imageFile": "images/artifacts/Artifact_Ogre's_Club_of_Havoc.gif"
       },
       {
         "name": "Sword of Hellfire",
@@ -81,7 +81,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Sword_of_Hellfire",
-        "imageFile": "images/Artifact_Sword_of_Hellfire.gif"
+        "imageFile": "images/artifacts/Artifact_Sword_of_Hellfire.gif"
       },
       {
         "name": "Trident of Dominion",
@@ -97,7 +97,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Trident_of_Dominion",
-        "imageFile": "images/Artifact_Trident_of_Dominion.gif"
+        "imageFile": "images/artifacts/Artifact_Trident_of_Dominion.gif"
       },
       {
         "name": "Red Dragon Flame Tongue",
@@ -114,7 +114,7 @@
         ],
         "combo": "Part of Power of the Dragon Father",
         "url": "https://heroes.thelazy.net/index.php/Red_Dragon_Flame_Tongue",
-        "imageFile": "images/Artifact_Red_Dragon_Flame_Tongue.gif"
+        "imageFile": "images/artifacts/Artifact_Red_Dragon_Flame_Tongue.gif"
       },
       {
         "name": "Titan's Gladius",
@@ -131,7 +131,7 @@
         ],
         "combo": "Part of Titan's Thunder",
         "url": "https://heroes.thelazy.net/index.php/Titan%27s_Gladius",
-        "imageFile": "images/Artifact_Titan's_Gladius.gif"
+        "imageFile": "images/artifacts/Artifact_Titan's_Gladius.gif"
       },
       {
         "name": "Sword of Judgement",
@@ -150,7 +150,7 @@
         ],
         "combo": "Part of Angelic Alliance",
         "url": "https://heroes.thelazy.net/index.php/Sword_of_Judgement",
-        "imageFile": "images/Artifact_Sword_of_Judgement.gif"
+        "imageFile": "images/artifacts/Artifact_Sword_of_Judgement.gif"
       },
       {
         "name": "Armageddon's Blade",
@@ -177,7 +177,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Armageddon%27s_Blade_(artifact)",
-        "imageFile": "images/Artifact_Armageddon's_Blade.gif"
+        "imageFile": "images/artifacts/Artifact_Armageddon's_Blade.gif"
       },
       {
         "name": "Ironfist of the Ogre",
@@ -208,7 +208,7 @@
         ],
         "combo": "Weapon/Shield/Helm/Torso",
         "url": "https://heroes.thelazy.net/index.php/Ironfist_of_the_Ogre",
-        "imageFile": "images/Artifact_Ironfist_of_the_Ogre.gif"
+        "imageFile": "images/artifacts/Artifact_Ironfist_of_the_Ogre.gif"
       },
       {
         "name": "Titan's Thunder",
@@ -235,7 +235,7 @@
         ],
         "combo": "Weapon/Helm/Torso/Shield",
         "url": "https://heroes.thelazy.net/index.php/Titan%27s_Thunder",
-        "imageFile": "images/Artifact_Titan's_Thunder.gif"
+        "imageFile": "images/artifacts/Artifact_Titan's_Thunder.gif"
       },
       {
         "name": "Angelic Alliance",
@@ -262,7 +262,7 @@
         ],
         "combo": "Weapon/Torso/Necklace/Helm/Shield/Feet",
         "url": "https://heroes.thelazy.net/index.php/Angelic_Alliance",
-        "imageFile": "images/Artifact_Angelic_Alliance.gif"
+        "imageFile": "images/artifacts/Artifact_Angelic_Alliance.gif"
       },
       {
         "name": "Shield of the Dwarven Lords",
@@ -278,7 +278,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Shield_of_the_Dwarven_Lords",
-        "imageFile": "images/Artifact_Shield_of_the_Dwarven_Lords.gif"
+        "imageFile": "images/artifacts/Artifact_Shield_of_the_Dwarven_Lords.gif"
       },
       {
         "name": "Shield of the Yawning Dead",
@@ -294,7 +294,7 @@
         ],
         "combo": "Part of Armor of the Damned",
         "url": "https://heroes.thelazy.net/index.php/Shield_of_the_Yawning_Dead",
-        "imageFile": "images/Artifact_Shield_of_the_Yawning_Dead.gif"
+        "imageFile": "images/artifacts/Artifact_Shield_of_the_Yawning_Dead.gif"
       },
       {
         "name": "Buckler of the Gnoll King",
@@ -310,7 +310,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Buckler_of_the_Gnoll_King",
-        "imageFile": "images/Artifact_Buckler_of_the_Gnoll_King.gif"
+        "imageFile": "images/artifacts/Artifact_Buckler_of_the_Gnoll_King.gif"
       },
       {
         "name": "Targ of the Rampaging Ogre",
@@ -326,7 +326,7 @@
         ],
         "combo": "Part of Ironfist of the Ogre",
         "url": "https://heroes.thelazy.net/index.php/Targ_of_the_Rampaging_Ogre",
-        "imageFile": "images/Artifact_Targ_of_the_Rampaging_Ogre.gif"
+        "imageFile": "images/artifacts/Artifact_Targ_of_the_Rampaging_Ogre.gif"
       },
       {
         "name": "Shield of the Damned",
@@ -342,7 +342,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Shield_of_the_Damned",
-        "imageFile": "images/Artifact_Shield_of_the_Damned.gif"
+        "imageFile": "images/artifacts/Artifact_Shield_of_the_Damned.gif"
       },
       {
         "name": "Shield of Naval Glory",
@@ -358,7 +358,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Shield_of_Naval_Glory",
-        "imageFile": "images/Artifact_Shield_of_Naval_Glory.gif"
+        "imageFile": "images/artifacts/Artifact_Shield_of_Naval_Glory.gif"
       },
       {
         "name": "Dragon Scale Shield",
@@ -375,7 +375,7 @@
         ],
         "combo": "Part of Power of the Dragon Father",
         "url": "https://heroes.thelazy.net/index.php/Dragon_Scale_Shield",
-        "imageFile": "images/Artifact_Dragon_Scale_Shield.gif"
+        "imageFile": "images/artifacts/Artifact_Dragon_Scale_Shield.gif"
       },
       {
         "name": "Lion's Shield of Courage",
@@ -394,7 +394,7 @@
         ],
         "combo": "Part of Angelic Alliance",
         "url": "https://heroes.thelazy.net/index.php/Lion%27s_Shield_of_Courage",
-        "imageFile": "images/Artifact_Lion's_Shield_of_Courage.gif"
+        "imageFile": "images/artifacts/Artifact_Lion's_Shield_of_Courage.gif"
       },
       {
         "name": "Sentinel's Shield",
@@ -411,7 +411,7 @@
         ],
         "combo": "Part of Titan's Thunder",
         "url": "https://heroes.thelazy.net/index.php/Sentinel%27s_Shield",
-        "imageFile": "images/Artifact_Sentinel's_Shield.gif"
+        "imageFile": "images/artifacts/Artifact_Sentinel's_Shield.gif"
       },
       {
         "name": "Breastplate of Petrified Wood",
@@ -427,7 +427,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Breastplate_of_Petrified_Wood",
-        "imageFile": "images/Artifact_Breastplate_of_Petrified_Wood.gif"
+        "imageFile": "images/artifacts/Artifact_Breastplate_of_Petrified_Wood.gif"
       },
       {
         "name": "Rib Cage",
@@ -443,7 +443,7 @@
         ],
         "combo": "Part of Armor of the Damned",
         "url": "https://heroes.thelazy.net/index.php/Rib_Cage",
-        "imageFile": "images/Artifact_Rib_Cage.gif"
+        "imageFile": "images/artifacts/Artifact_Rib_Cage.gif"
       },
       {
         "name": "Scales of the Greater Basilisk",
@@ -459,7 +459,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Scales_of_the_Greater_Basilisk",
-        "imageFile": "images/Artifact_Scales_of_the_Greater_Basilisk.gif"
+        "imageFile": "images/artifacts/Artifact_Scales_of_the_Greater_Basilisk.gif"
       },
       {
         "name": "Tunic of the Cyclops King",
@@ -475,7 +475,7 @@
         ],
         "combo": "Part of Ironfist of the Ogre",
         "url": "https://heroes.thelazy.net/index.php/Tunic_of_the_Cyclops_King",
-        "imageFile": "images/Artifact_Tunic_of_the_Cyclops_King.gif"
+        "imageFile": "images/artifacts/Artifact_Tunic_of_the_Cyclops_King.gif"
       },
       {
         "name": "Breastplate of Brimstone",
@@ -491,7 +491,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Breastplate_of_Brimstone",
-        "imageFile": "images/Artifact_Breastplate_of_Brimstone.gif"
+        "imageFile": "images/artifacts/Artifact_Breastplate_of_Brimstone.gif"
       },
       {
         "name": "Royal Armor of Nix",
@@ -507,7 +507,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Royal_Armor_of_Nix",
-        "imageFile": "images/Artifact_Royal_Armor_of_Nix.gif"
+        "imageFile": "images/artifacts/Artifact_Royal_Armor_of_Nix.gif"
       },
       {
         "name": "Armor of Wonder",
@@ -526,7 +526,7 @@
         ],
         "combo": "Part of Angelic Alliance",
         "url": "https://heroes.thelazy.net/index.php/Armor_of_Wonder",
-        "imageFile": "images/Artifact_Armor_of_Wonder.gif"
+        "imageFile": "images/artifacts/Artifact_Armor_of_Wonder.gif"
       },
       {
         "name": "Plate of Dying Light",
@@ -542,7 +542,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Plate_of_Dying_Light",
-        "imageFile": "images/Artifact_Plate_of_Dying_Light.gif"
+        "imageFile": "images/artifacts/Artifact_Plate_of_Dying_Light.gif"
       },
       {
         "name": "Dragon Scale Armor",
@@ -559,7 +559,7 @@
         ],
         "combo": "Part of Power of the Dragon Father",
         "url": "https://heroes.thelazy.net/index.php/Dragon_Scale_Armor",
-        "imageFile": "images/Artifact_Dragon_Scale_Armor.gif"
+        "imageFile": "images/artifacts/Artifact_Dragon_Scale_Armor.gif"
       },
       {
         "name": "Titan's Cuirass",
@@ -576,7 +576,7 @@
         ],
         "combo": "Part of Titan's Thunder",
         "url": "https://heroes.thelazy.net/index.php/Titan%27s_Cuirass",
-        "imageFile": "images/Artifact_Titan's_Cuirass.gif"
+        "imageFile": "images/artifacts/Artifact_Titan's_Cuirass.gif"
       },
       {
         "name": "Armor of the Damned",
@@ -599,7 +599,7 @@
         ],
         "combo": "Torso/Weapon/Shield/Helmet",
         "url": "https://heroes.thelazy.net/index.php/Armor_of_the_Damned",
-        "imageFile": "images/Artifact_Armor_of_the_Damned.gif"
+        "imageFile": "images/artifacts/Artifact_Armor_of_the_Damned.gif"
       },
       {
         "name": "Power of the Dragon Father",
@@ -626,7 +626,7 @@
         ],
         "combo": "Torso/All non-miscellaneous slots",
         "url": "https://heroes.thelazy.net/index.php/Power_of_the_Dragon_Father",
-        "imageFile": "images/Artifact_Power_of_the_Dragon_Father.gif"
+        "imageFile": "images/artifacts/Artifact_Power_of_the_Dragon_Father.gif"
       },
       {
         "name": "Helm of the Alabaster Unicorn",
@@ -642,7 +642,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Helm_of_the_Alabaster_Unicorn",
-        "imageFile": "images/Artifact_Helm_of_the_Alabaster_Unicorn.gif"
+        "imageFile": "images/artifacts/Artifact_Helm_of_the_Alabaster_Unicorn.gif"
       },
       {
         "name": "Skull Helmet",
@@ -658,7 +658,7 @@
         ],
         "combo": "Part of Armor of the Damned",
         "url": "https://heroes.thelazy.net/index.php/Skull_Helmet",
-        "imageFile": "images/Artifact_Skull_Helmet.gif"
+        "imageFile": "images/artifacts/Artifact_Skull_Helmet.gif"
       },
       {
         "name": "Helm of Chaos",
@@ -674,7 +674,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Helm_of_Chaos",
-        "imageFile": "images/Artifact_Helm_of_Chaos.gif"
+        "imageFile": "images/artifacts/Artifact_Helm_of_Chaos.gif"
       },
       {
         "name": "Crown of the Supreme Magi",
@@ -690,7 +690,7 @@
         ],
         "combo": "Part of Ironfist of the Ogre",
         "url": "https://heroes.thelazy.net/index.php/Crown_of_the_Supreme_Magi",
-        "imageFile": "images/Artifact_Crown_of_the_Supreme_Magi.gif"
+        "imageFile": "images/artifacts/Artifact_Crown_of_the_Supreme_Magi.gif"
       },
       {
         "name": "Hellstorm Helmet",
@@ -706,7 +706,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Hellstorm_Helmet",
-        "imageFile": "images/Artifact_Hellstorm_Helmet.gif"
+        "imageFile": "images/artifacts/Artifact_Hellstorm_Helmet.gif"
       },
       {
         "name": "Crown of the Five Seas",
@@ -722,7 +722,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Crown_of_the_Five_Seas",
-        "imageFile": "images/Artifact_Crown_of_the_Five_Seas.gif"
+        "imageFile": "images/artifacts/Artifact_Crown_of_the_Five_Seas.gif"
       },
       {
         "name": "Crown of Dragontooth",
@@ -739,7 +739,7 @@
         ],
         "combo": "Part of Power of the Dragon Father",
         "url": "https://heroes.thelazy.net/index.php/Crown_of_Dragontooth",
-        "imageFile": "images/Artifact_Crown_of_Dragontooth.gif"
+        "imageFile": "images/artifacts/Artifact_Crown_of_Dragontooth.gif"
       },
       {
         "name": "Thunder Helmet",
@@ -756,7 +756,7 @@
         ],
         "combo": "Part of Titan's Thunder",
         "url": "https://heroes.thelazy.net/index.php/Thunder_Helmet",
-        "imageFile": "images/Artifact_Thunder_Helmet.gif"
+        "imageFile": "images/artifacts/Artifact_Thunder_Helmet.gif"
       },
       {
         "name": "Sea Captain's Hat",
@@ -784,7 +784,7 @@
         ],
         "combo": "Part of Admiral's Hat",
         "url": "https://heroes.thelazy.net/index.php/Sea_Captain%27s_Hat",
-        "imageFile": "images/Artifact_Sea_Captain's_Hat.gif"
+        "imageFile": "images/artifacts/Artifact_Sea_Captain's_Hat.gif"
       },
       {
         "name": "Helm of Heavenly Enlightenment",
@@ -803,7 +803,7 @@
         ],
         "combo": "Part of Angelic Alliance",
         "url": "https://heroes.thelazy.net/index.php/Helm_of_Heavenly_Enlightenment",
-        "imageFile": "images/Artifact_Helm_of_Heavenly_Enlightenment.gif"
+        "imageFile": "images/artifacts/Artifact_Helm_of_Heavenly_Enlightenment.gif"
       },
       {
         "name": "Spellbinder's Hat",
@@ -819,7 +819,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Spellbinder%27s_Hat",
-        "imageFile": "images/Artifact_Spellbinder's_Hat.gif"
+        "imageFile": "images/artifacts/Artifact_Spellbinder's_Hat.gif"
       },
       {
         "name": "Admiral's Hat",
@@ -855,7 +855,7 @@
         ],
         "combo": "Helmet/Necklace",
         "url": "https://heroes.thelazy.net/index.php/Admiral%27s_Hat",
-        "imageFile": "images/Artifact_Admiral's_Hat.gif"
+        "imageFile": "images/artifacts/Artifact_Admiral's_Hat.gif"
       },
       {
         "name": "Dragonbone Greaves",
@@ -872,7 +872,7 @@
         ],
         "combo": "Part of Power of the Dragon Father",
         "url": "https://heroes.thelazy.net/index.php/Dragonbone_Greaves",
-        "imageFile": "images/Artifact_Dragonbone_Greaves.gif"
+        "imageFile": "images/artifacts/Artifact_Dragonbone_Greaves.gif"
       },
       {
         "name": "Sandals of the Saint",
@@ -891,7 +891,7 @@
         ],
         "combo": "Part of Angelic Alliance",
         "url": "https://heroes.thelazy.net/index.php/Sandals_of_the_Saint",
-        "imageFile": "images/Artifact_Sandals_of_the_Saint.gif"
+        "imageFile": "images/artifacts/Artifact_Sandals_of_the_Saint.gif"
       },
       {
         "name": "Boots of Speed",
@@ -907,7 +907,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Boots_of_Speed",
-        "imageFile": "images/Artifact_Boots_of_Speed.gif"
+        "imageFile": "images/artifacts/Artifact_Boots_of_Speed.gif"
       },
       {
         "name": "Wayfarer's Boots",
@@ -923,7 +923,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Wayfarer%27s_Boots",
-        "imageFile": "images/Artifact_Wayfarer's_Boots.gif"
+        "imageFile": "images/artifacts/Artifact_Wayfarer's_Boots.gif"
       },
       {
         "name": "Dead Man's Boots",
@@ -939,7 +939,7 @@
         ],
         "combo": "Part of Cloak of the Undead King",
         "url": "https://heroes.thelazy.net/index.php/Dead_Man%27s_Boots",
-        "imageFile": "images/Artifact_Dead_Man's_Boots.gif"
+        "imageFile": "images/artifacts/Artifact_Dead_Man's_Boots.gif"
       },
       {
         "name": "Boots of Polarity",
@@ -955,7 +955,7 @@
         ],
         "combo": "Part of Pendant of Reflection",
         "url": "https://heroes.thelazy.net/index.php/Boots_of_Polarity",
-        "imageFile": "images/Artifact_Boots_of_Polarity.gif"
+        "imageFile": "images/artifacts/Artifact_Boots_of_Polarity.gif"
       },
       {
         "name": "Boots of Levitation",
@@ -971,7 +971,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Boots_of_Levitation",
-        "imageFile": "images/Artifact_Boots_of_Levitation.gif"
+        "imageFile": "images/artifacts/Artifact_Boots_of_Levitation.gif"
       },
       {
         "name": "Dragon Wing Tabard",
@@ -988,7 +988,7 @@
         ],
         "combo": "Part of Power of the Dragon Father",
         "url": "https://heroes.thelazy.net/index.php/Dragon_Wing_Tabard",
-        "imageFile": "images/Artifact_Dragon_Wing_Tabard.gif"
+        "imageFile": "images/artifacts/Artifact_Dragon_Wing_Tabard.gif"
       },
       {
         "name": "Cape of Conjuring",
@@ -1004,7 +1004,7 @@
         ],
         "combo": "Part of Ring of the Magi",
         "url": "https://heroes.thelazy.net/index.php/Cape_of_Conjuring",
-        "imageFile": "images/Artifact_Cape_of_Conjuring.gif"
+        "imageFile": "images/artifacts/Artifact_Cape_of_Conjuring.gif"
       },
       {
         "name": "Vampire's Cowl",
@@ -1020,7 +1020,7 @@
         ],
         "combo": "Part of Cloak of the Undead King",
         "url": "https://heroes.thelazy.net/index.php/Vampire%27s_Cowl",
-        "imageFile": "images/Artifact_Vampire's_Cowl.gif"
+        "imageFile": "images/artifacts/Artifact_Vampire's_Cowl.gif"
       },
       {
         "name": "Surcoat of Counterpoise",
@@ -1036,7 +1036,7 @@
         ],
         "combo": "Part of Pendant of Reflection",
         "url": "https://heroes.thelazy.net/index.php/Surcoat_of_Counterpoise",
-        "imageFile": "images/Artifact_Surcoat_of_Counterpoise.gif"
+        "imageFile": "images/artifacts/Artifact_Surcoat_of_Counterpoise.gif"
       },
       {
         "name": "Ambassador's Sash",
@@ -1052,7 +1052,7 @@
         ],
         "combo": "Part of Diplomat's Cloak",
         "url": "https://heroes.thelazy.net/index.php/Ambassador%27s_Sash",
-        "imageFile": "images/Artifact_Ambassador's_Sash.gif"
+        "imageFile": "images/artifacts/Artifact_Ambassador's_Sash.gif"
       },
       {
         "name": "Everflowing Crystal Cloak",
@@ -1068,7 +1068,7 @@
         ],
         "combo": "Part of Cornucopia",
         "url": "https://heroes.thelazy.net/index.php/Everflowing_Crystal_Cloak",
-        "imageFile": "images/Artifact_Everflowing_Crystal_Cloak.gif"
+        "imageFile": "images/artifacts/Artifact_Everflowing_Crystal_Cloak.gif"
       },
       {
         "name": "Recanter's Cloak",
@@ -1084,7 +1084,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Recanter%27s_Cloak",
-        "imageFile": "images/Artifact_Recanter's_Cloak.gif"
+        "imageFile": "images/artifacts/Artifact_Recanter's_Cloak.gif"
       },
       {
         "name": "Cape of Velocity",
@@ -1100,7 +1100,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Cape_of_Velocity",
-        "imageFile": "images/Artifact_Cape_of_Velocity.gif"
+        "imageFile": "images/artifacts/Artifact_Cape_of_Velocity.gif"
       },
       {
         "name": "Cape of Silence",
@@ -1116,7 +1116,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Cape_of_Silence",
-        "imageFile": "images/Artifact_Cape_of_Silence.gif"
+        "imageFile": "images/artifacts/Artifact_Cape_of_Silence.gif"
       },
       {
         "name": "Angel Wings",
@@ -1132,7 +1132,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Angel_Wings",
-        "imageFile": "images/Artifact_Angel_Wings.gif"
+        "imageFile": "images/artifacts/Artifact_Angel_Wings.gif"
       },
       {
         "name": "Cloak of the Undead King",
@@ -1152,7 +1152,7 @@
         ],
         "combo": "Cape/Necklace/Feet",
         "url": "https://heroes.thelazy.net/index.php/Cloak_of_the_Undead_King",
-        "imageFile": "images/Artifact_Cloak_of_the_Undead_King.gif"
+        "imageFile": "images/artifacts/Artifact_Cloak_of_the_Undead_King.gif"
       },
       {
         "name": "Diplomat's Cloak",
@@ -1176,7 +1176,7 @@
         ],
         "combo": "Cape/Necklace/Ring",
         "url": "https://heroes.thelazy.net/index.php/Diplomat%27s_Cloak",
-        "imageFile": "images/Artifact_Diplomat's_Cloak.gif"
+        "imageFile": "images/artifacts/Artifact_Diplomat's_Cloak.gif"
       },
       {
         "name": "Necklace of Dragonteeth",
@@ -1193,7 +1193,7 @@
         ],
         "combo": "Part of Power of the Dragon Father",
         "url": "https://heroes.thelazy.net/index.php/Necklace_of_Dragonteeth",
-        "imageFile": "images/Artifact_Necklace_of_Dragonteeth.gif"
+        "imageFile": "images/artifacts/Artifact_Necklace_of_Dragonteeth.gif"
       },
       {
         "name": "Celestial Necklace of Bliss",
@@ -1212,7 +1212,7 @@
         ],
         "combo": "Part of Angelic Alliance",
         "url": "https://heroes.thelazy.net/index.php/Celestial_Necklace_of_Bliss",
-        "imageFile": "images/Artifact_Celestial_Necklace_of_Bliss.gif"
+        "imageFile": "images/artifacts/Artifact_Celestial_Necklace_of_Bliss.gif"
       },
       {
         "name": "Collar of Conjuring",
@@ -1228,7 +1228,7 @@
         ],
         "combo": "Part of Ring of the Magi",
         "url": "https://heroes.thelazy.net/index.php/Collar_of_Conjuring",
-        "imageFile": "images/Artifact_Collar_of_Conjuring.gif"
+        "imageFile": "images/artifacts/Artifact_Collar_of_Conjuring.gif"
       },
       {
         "name": "Pendant of Dispassion",
@@ -1244,7 +1244,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Pendant_of_Dispassion",
-        "imageFile": "images/Artifact_Pendant_of_Dispassion.gif"
+        "imageFile": "images/artifacts/Artifact_Pendant_of_Dispassion.gif"
       },
       {
         "name": "Pendant of Free Will",
@@ -1260,7 +1260,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Pendant_of_Free_Will",
-        "imageFile": "images/Artifact_Pendant_of_Free_Will.gif"
+        "imageFile": "images/artifacts/Artifact_Pendant_of_Free_Will.gif"
       },
       {
         "name": "Pendant of Holiness",
@@ -1276,7 +1276,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Pendant_of_Holiness",
-        "imageFile": "images/Artifact_Pendant_of_Holiness.gif"
+        "imageFile": "images/artifacts/Artifact_Pendant_of_Holiness.gif"
       },
       {
         "name": "Amulet of the Undertaker",
@@ -1292,7 +1292,7 @@
         ],
         "combo": "Part of Cloak of the Undead King",
         "url": "https://heroes.thelazy.net/index.php/Amulet_of_the_Undertaker",
-        "imageFile": "images/Artifact_Amulet_of_the_Undertaker.gif"
+        "imageFile": "images/artifacts/Artifact_Amulet_of_the_Undertaker.gif"
       },
       {
         "name": "Pendant of Life",
@@ -1308,7 +1308,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Pendant_of_Life",
-        "imageFile": "images/Artifact_Pendant_of_Life.gif"
+        "imageFile": "images/artifacts/Artifact_Pendant_of_Life.gif"
       },
       {
         "name": "Pendant of Death",
@@ -1324,7 +1324,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Pendant_of_Death",
-        "imageFile": "images/Artifact_Pendant_of_Death.gif"
+        "imageFile": "images/artifacts/Artifact_Pendant_of_Death.gif"
       },
       {
         "name": "Pendant of Total Recall",
@@ -1340,7 +1340,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Pendant_of_Total_Recall",
-        "imageFile": "images/Artifact_Pendant_of_Total_Recall.gif"
+        "imageFile": "images/artifacts/Artifact_Pendant_of_Total_Recall.gif"
       },
       {
         "name": "Garniture of Interference",
@@ -1356,7 +1356,7 @@
         ],
         "combo": "Part of Pendant of Reflection",
         "url": "https://heroes.thelazy.net/index.php/Garniture_of_Interference",
-        "imageFile": "images/Artifact_Garniture_of_Interference.gif"
+        "imageFile": "images/artifacts/Artifact_Garniture_of_Interference.gif"
       },
       {
         "name": "Pendant of Second Sight",
@@ -1372,7 +1372,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Pendant_of_Second_Sight",
-        "imageFile": "images/Artifact_Pendant_of_Second_Sight.gif"
+        "imageFile": "images/artifacts/Artifact_Pendant_of_Second_Sight.gif"
       },
       {
         "name": "Pendant of Negativity",
@@ -1392,7 +1392,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Pendant_of_Negativity",
-        "imageFile": "images/Artifact_Pendant_of_Negativity.gif"
+        "imageFile": "images/artifacts/Artifact_Pendant_of_Negativity.gif"
       },
       {
         "name": "Statesman's Medal",
@@ -1408,7 +1408,7 @@
         ],
         "combo": "Part of Diplomat's Cloak",
         "url": "https://heroes.thelazy.net/index.php/Statesman%27s_Medal",
-        "imageFile": "images/Artifact_Statesman's_Medal.gif"
+        "imageFile": "images/artifacts/Artifact_Statesman's_Medal.gif"
       },
       {
         "name": "Necklace of Swiftness",
@@ -1424,7 +1424,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Necklace_of_Swiftness",
-        "imageFile": "images/Artifact_Necklace_of_Swiftness.gif"
+        "imageFile": "images/artifacts/Artifact_Necklace_of_Swiftness.gif"
       },
       {
         "name": "Pendant of Courage",
@@ -1440,7 +1440,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Pendant_of_Courage",
-        "imageFile": "images/Artifact_Pendant_of_Courage.gif"
+        "imageFile": "images/artifacts/Artifact_Pendant_of_Courage.gif"
       },
       {
         "name": "Pendant of Downfall",
@@ -1456,7 +1456,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Pendant_of_Downfall",
-        "imageFile": "images/Artifact_Pendant_of_Downfall.gif"
+        "imageFile": "images/artifacts/Artifact_Pendant_of_Downfall.gif"
       },
       {
         "name": "Necklace of Ocean Guidance",
@@ -1472,7 +1472,7 @@
         ],
         "combo": "Part of Admiral's Hat",
         "url": "https://heroes.thelazy.net/index.php/Necklace_of_Ocean_Guidance",
-        "imageFile": "images/Artifact_Necklace_of_Ocean_Guidance.gif"
+        "imageFile": "images/artifacts/Artifact_Necklace_of_Ocean_Guidance.gif"
       },
       {
         "name": "Pendant of Reflection",
@@ -1488,7 +1488,7 @@
         ],
         "combo": "Necklace/Cape/Feet",
         "url": "https://heroes.thelazy.net/index.php/Pendant_of_Reflection",
-        "imageFile": "images/Artifact_Pendant_of_Reflection.gif"
+        "imageFile": "images/artifacts/Artifact_Pendant_of_Reflection.gif"
       },
       {
         "name": "Still Eye of the Dragon",
@@ -1504,7 +1504,7 @@
         ],
         "combo": "Part of Power of the Dragon Father",
         "url": "https://heroes.thelazy.net/index.php/Still_Eye_of_the_Dragon",
-        "imageFile": "images/Artifact_Still_Eye_of_the_Dragon.gif"
+        "imageFile": "images/artifacts/Artifact_Still_Eye_of_the_Dragon.gif"
       },
       {
         "name": "Quiet Eye of the Dragon",
@@ -1521,7 +1521,7 @@
         ],
         "combo": "Part of Power of the Dragon Father",
         "url": "https://heroes.thelazy.net/index.php/Quiet_Eye_of_the_Dragon",
-        "imageFile": "images/Artifact_Quiet_Eye_of_the_Dragon.gif"
+        "imageFile": "images/artifacts/Artifact_Quiet_Eye_of_the_Dragon.gif"
       },
       {
         "name": "Ring of Conjuring",
@@ -1537,7 +1537,7 @@
         ],
         "combo": "Part of Ring of the Magi",
         "url": "https://heroes.thelazy.net/index.php/Ring_of_Conjuring",
-        "imageFile": "images/Artifact_Ring_of_Conjuring.gif"
+        "imageFile": "images/artifacts/Artifact_Ring_of_Conjuring.gif"
       },
       {
         "name": "Ring of Suppression",
@@ -1553,7 +1553,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Ring_of_Suppression",
-        "imageFile": "images/Artifact_Ring_of_Suppression.gif"
+        "imageFile": "images/artifacts/Artifact_Ring_of_Suppression.gif"
       },
       {
         "name": "Equestrian's Gloves",
@@ -1569,7 +1569,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Equestrian%27s_Gloves",
-        "imageFile": "images/Artifact_Equestrian's_Gloves.gif"
+        "imageFile": "images/artifacts/Artifact_Equestrian's_Gloves.gif"
       },
       {
         "name": "Seal of Sunset",
@@ -1585,7 +1585,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Seal_of_Sunset",
-        "imageFile": "images/Artifact_Seal_of_Sunset.gif"
+        "imageFile": "images/artifacts/Artifact_Seal_of_Sunset.gif"
       },
       {
         "name": "Diplomat's Ring",
@@ -1601,7 +1601,7 @@
         ],
         "combo": "Part of Diplomat's Cloak",
         "url": "https://heroes.thelazy.net/index.php/Diplomat%27s_Ring",
-        "imageFile": "images/Artifact_Diplomat's_Ring.gif"
+        "imageFile": "images/artifacts/Artifact_Diplomat's_Ring.gif"
       },
       {
         "name": "Ring of the Wayfarer",
@@ -1617,7 +1617,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Ring_of_the_Wayfarer",
-        "imageFile": "images/Artifact_Ring_of_the_Wayfarer.gif"
+        "imageFile": "images/artifacts/Artifact_Ring_of_the_Wayfarer.gif"
       },
       {
         "name": "Ring of Vitality",
@@ -1633,7 +1633,7 @@
         ],
         "combo": "Part of Elixir of Life",
         "url": "https://heroes.thelazy.net/index.php/Ring_of_Vitality",
-        "imageFile": "images/Artifact_Ring_of_Vitality.gif"
+        "imageFile": "images/artifacts/Artifact_Ring_of_Vitality.gif"
       },
       {
         "name": "Ring of Life",
@@ -1649,7 +1649,7 @@
         ],
         "combo": "Part of Elixir of Life",
         "url": "https://heroes.thelazy.net/index.php/Ring_of_Life",
-        "imageFile": "images/Artifact_Ring_of_Life.gif"
+        "imageFile": "images/artifacts/Artifact_Ring_of_Life.gif"
       },
       {
         "name": "Ring of Infinite Gems",
@@ -1665,7 +1665,7 @@
         ],
         "combo": "Part of Cornucopia",
         "url": "https://heroes.thelazy.net/index.php/Ring_of_Infinite_Gems",
-        "imageFile": "images/Artifact_Ring_of_Infinite_Gems.gif"
+        "imageFile": "images/artifacts/Artifact_Ring_of_Infinite_Gems.gif"
       },
       {
         "name": "Eversmoking Ring of Sulfur",
@@ -1681,7 +1681,7 @@
         ],
         "combo": "Part of Cornucopia",
         "url": "https://heroes.thelazy.net/index.php/Eversmoking_Ring_of_Sulfur",
-        "imageFile": "images/Artifact_Eversmoking_Ring_of_Sulfur.gif"
+        "imageFile": "images/artifacts/Artifact_Eversmoking_Ring_of_Sulfur.gif"
       },
       {
         "name": "Ring of Oblivion",
@@ -1697,7 +1697,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Ring_of_Oblivion",
-        "imageFile": "images/Artifact_Ring_of_Oblivion.gif"
+        "imageFile": "images/artifacts/Artifact_Ring_of_Oblivion.gif"
       },
       {
         "name": "Ring of the Magi",
@@ -1713,7 +1713,7 @@
         ],
         "combo": "Ring/Necklace/Cape",
         "url": "https://heroes.thelazy.net/index.php/Ring_of_the_Magi",
-        "imageFile": "images/Artifact_Ring_of_the_Magi.gif"
+        "imageFile": "images/artifacts/Artifact_Ring_of_the_Magi.gif"
       },
       {
         "name": "Charm of Eclipse",
@@ -1729,7 +1729,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Charm_of_Eclipse",
-        "imageFile": "images/Artifact_Charm_of_Eclipse.gif"
+        "imageFile": "images/artifacts/Artifact_Charm_of_Eclipse.gif"
       },
       {
         "name": "Charm of Mana",
@@ -1745,7 +1745,7 @@
         ],
         "combo": "Part of Wizard's Well",
         "url": "https://heroes.thelazy.net/index.php/Charm_of_Mana",
-        "imageFile": "images/Artifact_Charm_of_Mana.gif"
+        "imageFile": "images/artifacts/Artifact_Charm_of_Mana.gif"
       },
       {
         "name": "Talisman of Mana",
@@ -1761,7 +1761,7 @@
         ],
         "combo": "Part of Wizard's Well",
         "url": "https://heroes.thelazy.net/index.php/Talisman_of_Mana",
-        "imageFile": "images/Artifact_Talisman_of_Mana.gif"
+        "imageFile": "images/artifacts/Artifact_Talisman_of_Mana.gif"
       },
       {
         "name": "Mystic Orb of Mana",
@@ -1777,7 +1777,7 @@
         ],
         "combo": "Part of Wizard's Well",
         "url": "https://heroes.thelazy.net/index.php/Mystic_Orb_of_Mana",
-        "imageFile": "images/Artifact_Mystic_Orb_of_Mana.gif"
+        "imageFile": "images/artifacts/Artifact_Mystic_Orb_of_Mana.gif"
       },
       {
         "name": "Wizard's Well",
@@ -1793,7 +1793,7 @@
         ],
         "combo": "Misc/Misc/Misc",
         "url": "https://heroes.thelazy.net/index.php/Wizard%27s_Well",
-        "imageFile": "images/Artifact_Wizard's_Well.gif"
+        "imageFile": "images/artifacts/Artifact_Wizard's_Well.gif"
       },
       {
         "name": "Orb of Silt",
@@ -1809,7 +1809,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Orb_of_Silt",
-        "imageFile": "images/Artifact_Orb_of_Silt.gif"
+        "imageFile": "images/artifacts/Artifact_Orb_of_Silt.gif"
       },
       {
         "name": "Orb of the Firmament",
@@ -1825,7 +1825,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Orb_of_the_Firmament",
-        "imageFile": "images/Artifact_Orb_of_the_Firmament.gif"
+        "imageFile": "images/artifacts/Artifact_Orb_of_the_Firmament.gif"
       },
       {
         "name": "Orb of Driving Rain",
@@ -1841,7 +1841,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Orb_of_Driving_Rain",
-        "imageFile": "images/Artifact_Orb_of_Driving_Rain.gif"
+        "imageFile": "images/artifacts/Artifact_Orb_of_Driving_Rain.gif"
       },
       {
         "name": "Orb of Tempestuous Fire",
@@ -1857,7 +1857,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Orb_of_Tempestuous_Fire",
-        "imageFile": "images/Artifact_Orb_of_Tempestuous_Fire.gif"
+        "imageFile": "images/artifacts/Artifact_Orb_of_Tempestuous_Fire.gif"
       },
       {
         "name": "Tome of Earth",
@@ -1873,7 +1873,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Tome_of_Earth",
-        "imageFile": "images/Artifact_Tome_of_Earth_Magic.gif"
+        "imageFile": "images/artifacts/Artifact_Tome_of_Earth_Magic.gif"
       },
       {
         "name": "Tome of Air",
@@ -1889,7 +1889,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Tome_of_Air",
-        "imageFile": "images/Artifact_Tome_of_Air_Magic.gif"
+        "imageFile": "images/artifacts/Artifact_Tome_of_Air_Magic.gif"
       },
       {
         "name": "Tome of Water",
@@ -1905,7 +1905,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Tome_of_Water",
-        "imageFile": "images/Artifact_Tome_of_Water_Magic.gif"
+        "imageFile": "images/artifacts/Artifact_Tome_of_Water_Magic.gif"
       },
       {
         "name": "Tome of Fire",
@@ -1921,7 +1921,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Tome_of_Fire",
-        "imageFile": "images/Artifact_Tome_of_Fire_Magic.gif"
+        "imageFile": "images/artifacts/Artifact_Tome_of_Fire_Magic.gif"
       },
       {
         "name": "Sphere of Permanence",
@@ -1937,7 +1937,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Sphere_of_Permanence",
-        "imageFile": "images/Artifact_Sphere_of_Permanence.gif"
+        "imageFile": "images/artifacts/Artifact_Sphere_of_Permanence.gif"
       },
       {
         "name": "Orb of Inhibition",
@@ -1953,7 +1953,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Orb_of_Inhibition",
-        "imageFile": "images/Artifact_Orb_of_Inhibition.gif"
+        "imageFile": "images/artifacts/Artifact_Orb_of_Inhibition.gif"
       },
       {
         "name": "Orb of Vulnerability",
@@ -1969,7 +1969,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Orb_of_Vulnerability",
-        "imageFile": "images/Artifact_Orb_of_Vulnerability.gif"
+        "imageFile": "images/artifacts/Artifact_Orb_of_Vulnerability.gif"
       },
       {
         "name": "Bird of Perception",
@@ -1985,7 +1985,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Bird_of_Perception",
-        "imageFile": "images/Artifact_Bird_of_Perception.gif"
+        "imageFile": "images/artifacts/Artifact_Bird_of_Perception.gif"
       },
       {
         "name": "Stoic Watchman",
@@ -2001,7 +2001,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Stoic_Watchman",
-        "imageFile": "images/Artifact_Stoic_Watchman.gif"
+        "imageFile": "images/artifacts/Artifact_Stoic_Watchman.gif"
       },
       {
         "name": "Emblem of Cognizance",
@@ -2017,7 +2017,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Emblem_of_Cognizance",
-        "imageFile": "images/Artifact_Emblem_of_Cognizance.gif"
+        "imageFile": "images/artifacts/Artifact_Emblem_of_Cognizance.gif"
       },
       {
         "name": "Clover of Fortune",
@@ -2033,7 +2033,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Clover_of_Fortune",
-        "imageFile": "images/Artifact_Clover_of_Fortune.gif"
+        "imageFile": "images/artifacts/Artifact_Clover_of_Fortune.gif"
       },
       {
         "name": "Ladybird of Luck",
@@ -2049,7 +2049,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Ladybird_of_Luck",
-        "imageFile": "images/Artifact_Ladybird_of_Luck.gif"
+        "imageFile": "images/artifacts/Artifact_Ladybird_of_Luck.gif"
       },
       {
         "name": "Cards of Prophecy",
@@ -2065,7 +2065,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Cards_of_Prophecy",
-        "imageFile": "images/Artifact_Cards_of_Prophecy.gif"
+        "imageFile": "images/artifacts/Artifact_Cards_of_Prophecy.gif"
       },
       {
         "name": "Hourglass of the Evil Hour",
@@ -2081,7 +2081,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Hourglass_of_the_Evil_Hour",
-        "imageFile": "images/Artifact_Hourglass_of_the_Evil_Hour.gif"
+        "imageFile": "images/artifacts/Artifact_Hourglass_of_the_Evil_Hour.gif"
       },
       {
         "name": "Runes of Imminency",
@@ -2097,7 +2097,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Runes_of_Imminency",
-        "imageFile": "images/Artifact_Runes_of_Imminency.gif"
+        "imageFile": "images/artifacts/Artifact_Runes_of_Imminency.gif"
       },
       {
         "name": "Demon's Horseshoe",
@@ -2113,7 +2113,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Demon%27s_Horseshoe",
-        "imageFile": "images/Artifact_Demon's_Horseshoe.gif"
+        "imageFile": "images/artifacts/Artifact_Demon's_Horseshoe.gif"
       },
       {
         "name": "Shaman's Puppet",
@@ -2129,7 +2129,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Shaman%27s_Puppet",
-        "imageFile": "images/Artifact_Shaman's_Puppet.gif"
+        "imageFile": "images/artifacts/Artifact_Shaman's_Puppet.gif"
       },
       {
         "name": "Glyph of Gallantry",
@@ -2145,7 +2145,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Glyph_of_Gallantry",
-        "imageFile": "images/Artifact_Glyph_of_Gallantry.gif"
+        "imageFile": "images/artifacts/Artifact_Glyph_of_Gallantry.gif"
       },
       {
         "name": "Crest of Valor",
@@ -2161,7 +2161,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Crest_of_Valor",
-        "imageFile": "images/Artifact_Crest_of_Valor.gif"
+        "imageFile": "images/artifacts/Artifact_Crest_of_Valor.gif"
       },
       {
         "name": "Badge of Courage",
@@ -2181,7 +2181,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Badge_of_Courage",
-        "imageFile": "images/Artifact_Badge_of_Courage.gif"
+        "imageFile": "images/artifacts/Artifact_Badge_of_Courage.gif"
       },
       {
         "name": "Spirit of Oppression",
@@ -2197,7 +2197,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Spirit_of_Oppression",
-        "imageFile": "images/Artifact_Spirit_of_Oppression.gif"
+        "imageFile": "images/artifacts/Artifact_Spirit_of_Oppression.gif"
       },
       {
         "name": "Hideous Mask",
@@ -2213,7 +2213,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Hideous_Mask",
-        "imageFile": "images/Artifact_Hideous_Mask.gif"
+        "imageFile": "images/artifacts/Artifact_Hideous_Mask.gif"
       },
       {
         "name": "Spyglass",
@@ -2229,7 +2229,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Spyglass",
-        "imageFile": "images/Artifact_Spyglass.gif"
+        "imageFile": "images/artifacts/Artifact_Spyglass.gif"
       },
       {
         "name": "Speculum",
@@ -2245,7 +2245,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Speculum",
-        "imageFile": "images/Artifact_Speculum.gif"
+        "imageFile": "images/artifacts/Artifact_Speculum.gif"
       },
       {
         "name": "Golden Bow",
@@ -2261,7 +2261,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Golden_Bow",
-        "imageFile": "images/Artifact_Golden_Bow.gif"
+        "imageFile": "images/artifacts/Artifact_Golden_Bow.gif"
       },
       {
         "name": "Bow of Elven Cherrywood",
@@ -2277,7 +2277,7 @@
         ],
         "combo": "Part of Bow of the Sharpshooter",
         "url": "https://heroes.thelazy.net/index.php/Bow_of_Elven_Cherrywood",
-        "imageFile": "images/Artifact_Bow_of_Elven_Cherrywood.gif"
+        "imageFile": "images/artifacts/Artifact_Bow_of_Elven_Cherrywood.gif"
       },
       {
         "name": "Bowstring of the Unicorn's Mane",
@@ -2293,7 +2293,7 @@
         ],
         "combo": "Part of Bow of the Sharpshooter",
         "url": "https://heroes.thelazy.net/index.php/Bowstring_of_the_Unicorn%27s_Mane",
-        "imageFile": "images/Artifact_Bowstring_of_the_Unicorn's_Mane.gif"
+        "imageFile": "images/artifacts/Artifact_Bowstring_of_the_Unicorn's_Mane.gif"
       },
       {
         "name": "Angel Feather Arrows",
@@ -2309,7 +2309,7 @@
         ],
         "combo": "Part of Bow of the Sharpshooter",
         "url": "https://heroes.thelazy.net/index.php/Angel_Feather_Arrows",
-        "imageFile": "images/Artifact_Angel_Feather_Arrows.gif"
+        "imageFile": "images/artifacts/Artifact_Angel_Feather_Arrows.gif"
       },
       {
         "name": "Bow of the Sharpshooter",
@@ -2333,7 +2333,7 @@
         ],
         "combo": "Misc/Misc/Misc",
         "url": "https://heroes.thelazy.net/index.php/Bow_of_the_Sharpshooter",
-        "imageFile": "images/Artifact_Bow_of_the_Sharpshooter.gif"
+        "imageFile": "images/artifacts/Artifact_Bow_of_the_Sharpshooter.gif"
       },
       {
         "name": "Vial of Lifeblood",
@@ -2349,7 +2349,7 @@
         ],
         "combo": "Part of Elixir of Life",
         "url": "https://heroes.thelazy.net/index.php/Vial_of_Lifeblood",
-        "imageFile": "images/Artifact_Vial_of_Lifeblood.gif"
+        "imageFile": "images/artifacts/Artifact_Vial_of_Lifeblood.gif"
       },
       {
         "name": "Elixir of Life",
@@ -2373,7 +2373,7 @@
         ],
         "combo": "Misc/Ring/Ring",
         "url": "https://heroes.thelazy.net/index.php/Elixir_of_Life",
-        "imageFile": "images/Artifact_Elixir_of_Life.gif"
+        "imageFile": "images/artifacts/Artifact_Elixir_of_Life.gif"
       },
       {
         "name": "Endless Purse of Gold",
@@ -2389,7 +2389,7 @@
         ],
         "combo": "Part of Golden Goose",
         "url": "https://heroes.thelazy.net/index.php/Endless_Purse_of_Gold",
-        "imageFile": "images/Artifact_Endless_Purse_of_Gold.gif"
+        "imageFile": "images/artifacts/Artifact_Endless_Purse_of_Gold.gif"
       },
       {
         "name": "Endless Bag of Gold",
@@ -2405,7 +2405,7 @@
         ],
         "combo": "Part of Golden Goose",
         "url": "https://heroes.thelazy.net/index.php/Endless_Bag_of_Gold",
-        "imageFile": "images/Artifact_Endless_Bag_of_Gold.gif"
+        "imageFile": "images/artifacts/Artifact_Endless_Bag_of_Gold.gif"
       },
       {
         "name": "Endless Sack of Gold",
@@ -2421,7 +2421,7 @@
         ],
         "combo": "Part of Golden Goose",
         "url": "https://heroes.thelazy.net/index.php/Endless_Sack_of_Gold",
-        "imageFile": "images/Artifact_Endless_Sack_of_Gold.gif"
+        "imageFile": "images/artifacts/Artifact_Endless_Sack_of_Gold.gif"
       },
       {
         "name": "Golden Goose",
@@ -2437,7 +2437,7 @@
         ],
         "combo": "Misc/Misc/Misc",
         "url": "https://heroes.thelazy.net/index.php/Golden_Goose",
-        "imageFile": "images/Artifact_Golden_Goose.gif"
+        "imageFile": "images/artifacts/Artifact_Golden_Goose.gif"
       },
       {
         "name": "Inexhaustible Cart of Lumber",
@@ -2453,7 +2453,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Inexhaustible_Cart_of_Lumber",
-        "imageFile": "images/Artifact_Inexhaustible_Cart_of_Lumber.gif"
+        "imageFile": "images/artifacts/Artifact_Inexhaustible_Cart_of_Lumber.gif"
       },
       {
         "name": "Inexhaustible Cart of Ore",
@@ -2469,7 +2469,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Inexhaustible_Cart_of_Ore",
-        "imageFile": "images/Artifact_Inexhaustible_Cart_of_Ore.gif"
+        "imageFile": "images/artifacts/Artifact_Inexhaustible_Cart_of_Ore.gif"
       },
       {
         "name": "Everpouring Vial of Mercury",
@@ -2485,7 +2485,7 @@
         ],
         "combo": "Part of Cornucopia",
         "url": "https://heroes.thelazy.net/index.php/Everpouring_Vial_of_Mercury",
-        "imageFile": "images/Artifact_Everpouring_Vial_of_Mercury.gif"
+        "imageFile": "images/artifacts/Artifact_Everpouring_Vial_of_Mercury.gif"
       },
       {
         "name": "Cornucopia",
@@ -2501,7 +2501,7 @@
         ],
         "combo": "Misc/Cape/Ring/Ring",
         "url": "https://heroes.thelazy.net/index.php/Cornucopia",
-        "imageFile": "images/Artifact_Cornucopia.gif"
+        "imageFile": "images/artifacts/Artifact_Cornucopia.gif"
       },
       {
         "name": "Legs of Legion",
@@ -2517,7 +2517,7 @@
         ],
         "combo": "Part of Statue of Legion",
         "url": "https://heroes.thelazy.net/index.php/Legs_of_Legion",
-        "imageFile": "images/Artifact_Legs_of_Legion.gif"
+        "imageFile": "images/artifacts/Artifact_Legs_of_Legion.gif"
       },
       {
         "name": "Loins of Legion",
@@ -2533,7 +2533,7 @@
         ],
         "combo": "Part of Statue of Legion",
         "url": "https://heroes.thelazy.net/index.php/Loins_of_Legion",
-        "imageFile": "images/Artifact_Loins_of_Legion.gif"
+        "imageFile": "images/artifacts/Artifact_Loins_of_Legion.gif"
       },
       {
         "name": "Torso of Legion",
@@ -2549,7 +2549,7 @@
         ],
         "combo": "Part of Statue of Legion",
         "url": "https://heroes.thelazy.net/index.php/Torso_of_Legion",
-        "imageFile": "images/Artifact_Torso_of_Legion.gif"
+        "imageFile": "images/artifacts/Artifact_Torso_of_Legion.gif"
       },
       {
         "name": "Arms of Legion",
@@ -2565,7 +2565,7 @@
         ],
         "combo": "Part of Statue of Legion",
         "url": "https://heroes.thelazy.net/index.php/Arms_of_Legion",
-        "imageFile": "images/Artifact_Arms_of_Legion.gif"
+        "imageFile": "images/artifacts/Artifact_Arms_of_Legion.gif"
       },
       {
         "name": "Head of Legion",
@@ -2581,7 +2581,7 @@
         ],
         "combo": "Part of Statue of Legion",
         "url": "https://heroes.thelazy.net/index.php/Head_of_Legion",
-        "imageFile": "images/Artifact_Head_of_Legion.gif"
+        "imageFile": "images/artifacts/Artifact_Head_of_Legion.gif"
       },
       {
         "name": "Statue of Legion",
@@ -2601,7 +2601,7 @@
         ],
         "combo": "Misc/Misc/Misc/Misc/Misc",
         "url": "https://heroes.thelazy.net/index.php/Statue_of_Legion",
-        "imageFile": "images/Artifact_Statue_of_Legion.gif"
+        "imageFile": "images/artifacts/Artifact_Statue_of_Legion.gif"
       },
       {
         "name": "Shackles of War",
@@ -2617,7 +2617,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Shackles_of_War",
-        "imageFile": "images/Artifact_Shackles_of_War.gif"
+        "imageFile": "images/artifacts/Artifact_Shackles_of_War.gif"
       },
       {
         "name": "Vial of Dragon Blood",
@@ -2638,7 +2638,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Vial_of_Dragon_Blood",
-        "imageFile": "images/Artifact_Vial_of_Dragon_Blood.gif"
+        "imageFile": "images/artifacts/Artifact_Vial_of_Dragon_Blood.gif"
       },
       {
         "name": "Sleepkeeper",
@@ -2654,7 +2654,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Sleepkeeper",
-        "imageFile": "images/Artifact_Sleepkeeper.gif"
+        "imageFile": "images/artifacts/Artifact_Sleepkeeper.gif"
       },
       {
         "name": "Horn of the Abyss",
@@ -2670,7 +2670,7 @@
         ],
         "combo": "",
         "url": "https://heroes.thelazy.net/index.php/Horn_of_the_Abyss_(artifact)",
-        "imageFile": "images/Artifact_Horn_of_the_Abyss.gif"
+        "imageFile": "images/artifacts/Artifact_Horn_of_the_Abyss.gif"
       }
     ]
   }

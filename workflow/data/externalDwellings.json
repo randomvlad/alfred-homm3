@@ -1,0 +1,1634 @@
+{
+  "externalDwellings": {
+    "generatedOn": "2026-12-16T21:58:03+00:00",
+    "count": 106,
+    "items": [
+      {
+        "name": "Guardhouse",
+        "guardedBy": "",
+        "town": "Castle",
+        "units": [
+          {
+            "name": "Pikeman",
+            "level": 1,
+            "cost": "Free",
+            "growth": 14
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Guardhouse",
+        "imageFile": "images/externalDwellings/Guardhouse-dwelling.webp"
+      },
+      {
+        "name": "Archers' Tower",
+        "guardedBy": "",
+        "town": "Castle",
+        "units": [
+          {
+            "name": "Archer",
+            "level": 2,
+            "cost": "100 gold",
+            "growth": 9
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Archers%27_Tower",
+        "imageFile": "images/externalDwellings/Archers'_Tower-dwelling.webp"
+      },
+      {
+        "name": "Griffin Tower",
+        "guardedBy": "",
+        "town": "Castle",
+        "units": [
+          {
+            "name": "Griffin",
+            "level": 3,
+            "cost": "200 gold",
+            "growth": 7
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Griffin_Tower",
+        "imageFile": "images/externalDwellings/Griffin_Tower-dwelling.webp"
+      },
+      {
+        "name": "Barracks",
+        "guardedBy": "",
+        "town": "Castle",
+        "units": [
+          {
+            "name": "Swordsman",
+            "level": 4,
+            "cost": "300 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Barracks",
+        "imageFile": "images/externalDwellings/Barracks-dwelling.webp"
+      },
+      {
+        "name": "Monastery",
+        "guardedBy": "Monk x 9",
+        "town": "Castle",
+        "units": [
+          {
+            "name": "Monk",
+            "level": 5,
+            "cost": "400 gold",
+            "growth": 3
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Monastery",
+        "imageFile": "images/externalDwellings/Monastery-dwelling.webp"
+      },
+      {
+        "name": "Training Grounds",
+        "guardedBy": "Cavalier x 6",
+        "town": "Castle",
+        "units": [
+          {
+            "name": "Cavalier",
+            "level": 6,
+            "cost": "1000 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Training_Grounds",
+        "imageFile": "images/externalDwellings/Training_Grounds-dwelling.webp"
+      },
+      {
+        "name": "Portal of Glory",
+        "guardedBy": "Angel x 3",
+        "town": "Castle",
+        "units": [
+          {
+            "name": "Angel",
+            "level": 7,
+            "cost": "3000 gold, 1 gem",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Portal_of_Glory",
+        "imageFile": "images/externalDwellings/Portal_of_Glory-dwelling.webp"
+      },
+      {
+        "name": "Centaur Stables",
+        "guardedBy": "",
+        "town": "Rampart",
+        "units": [
+          {
+            "name": "Centaur",
+            "level": 1,
+            "cost": "Free",
+            "growth": 14
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Centaur_Stables",
+        "imageFile": "images/externalDwellings/Centaur_Stables-dwelling.webp"
+      },
+      {
+        "name": "Dwarf Cottage",
+        "guardedBy": "",
+        "town": "Rampart",
+        "units": [
+          {
+            "name": "Dwarf",
+            "level": 2,
+            "cost": "120 gold",
+            "growth": 8
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Dwarf_Cottage",
+        "imageFile": "images/externalDwellings/Dwarf_Cottage-dwelling.webp"
+      },
+      {
+        "name": "Homestead",
+        "guardedBy": "",
+        "town": "Rampart",
+        "units": [
+          {
+            "name": "Wood Elf",
+            "level": 3,
+            "cost": "200 gold",
+            "growth": 7
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Homestead",
+        "imageFile": "images/externalDwellings/Homestead-dwelling.webp"
+      },
+      {
+        "name": "Enchanted Spring",
+        "guardedBy": "",
+        "town": "Rampart",
+        "units": [
+          {
+            "name": "Pegasus",
+            "level": 4,
+            "cost": "250 gold",
+            "growth": 5
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Enchanted_Spring",
+        "imageFile": "images/externalDwellings/Enchanted_Spring-dwelling.webp"
+      },
+      {
+        "name": "Dendroid Arches",
+        "guardedBy": "Dendroid Guard x 9",
+        "town": "Rampart",
+        "units": [
+          {
+            "name": "Dendroid Guard",
+            "level": 5,
+            "cost": "350 gold",
+            "growth": 3
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Dendroid_Arches",
+        "imageFile": "images/externalDwellings/Dendroid_Arches-dwelling.webp"
+      },
+      {
+        "name": "Unicorn Glade",
+        "guardedBy": "Unicorn x 6",
+        "town": "Rampart",
+        "units": [
+          {
+            "name": "Unicorn",
+            "level": 6,
+            "cost": "850 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Unicorn_Glade",
+        "imageFile": "images/externalDwellings/Unicorn_Glade-dwelling.webp"
+      },
+      {
+        "name": "Dragon Cliffs",
+        "guardedBy": "Green Dragon x 3",
+        "town": "Rampart",
+        "units": [
+          {
+            "name": "Green Dragon",
+            "level": 7,
+            "cost": "2400 gold, 1 crystal",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Dragon_Cliffs",
+        "imageFile": "images/externalDwellings/Dragon_Cliffs-dwelling.webp"
+      },
+      {
+        "name": "Workshop",
+        "guardedBy": "",
+        "town": "Tower",
+        "units": [
+          {
+            "name": "Gremlin",
+            "level": 1,
+            "cost": "Free",
+            "growth": 16
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Workshop",
+        "imageFile": "images/externalDwellings/Workshop-dwelling.webp"
+      },
+      {
+        "name": "Parapet",
+        "guardedBy": "",
+        "town": "Tower",
+        "units": [
+          {
+            "name": "Stone Gargoyle",
+            "level": 2,
+            "cost": "130 gold",
+            "growth": 9
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Parapet",
+        "imageFile": "images/externalDwellings/Parapet-dwelling.webp"
+      },
+      {
+        "name": "Mage Tower",
+        "guardedBy": "",
+        "town": "Tower",
+        "units": [
+          {
+            "name": "Mage",
+            "level": 4,
+            "cost": "350 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Mage_Tower",
+        "imageFile": "images/externalDwellings/Mage_Tower-dwelling.webp"
+      },
+      {
+        "name": "Altar of Wishes",
+        "guardedBy": "Genie x 9",
+        "town": "Tower",
+        "units": [
+          {
+            "name": "Genie",
+            "level": 5,
+            "cost": "550 gold",
+            "growth": 3
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Altar_of_Wishes",
+        "imageFile": "images/externalDwellings/Altar_of_Wishes-dwelling.webp"
+      },
+      {
+        "name": "Golden Pavilion",
+        "guardedBy": "Naga x 6",
+        "town": "Tower",
+        "units": [
+          {
+            "name": "Naga",
+            "level": 6,
+            "cost": "1100 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Golden_Pavilion",
+        "imageFile": "images/externalDwellings/Golden_Pavilion-dwelling.webp"
+      },
+      {
+        "name": "Cloud Temple",
+        "guardedBy": "Giant x 3",
+        "town": "Tower",
+        "units": [
+          {
+            "name": "Giant",
+            "level": 7,
+            "cost": "2000 gold, 1 gem",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Cloud_Temple",
+        "imageFile": "images/externalDwellings/Cloud_Temple-dwelling.webp"
+      },
+      {
+        "name": "Imp Crucible",
+        "guardedBy": "",
+        "town": "Inferno",
+        "units": [
+          {
+            "name": "Imp",
+            "level": 1,
+            "cost": "Free",
+            "growth": 15
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Imp_Crucible",
+        "imageFile": "images/externalDwellings/Imp_Crucible-dwelling.webp"
+      },
+      {
+        "name": "Hall of Sins",
+        "guardedBy": "",
+        "town": "Inferno",
+        "units": [
+          {
+            "name": "Gog",
+            "level": 2,
+            "cost": "125 gold",
+            "growth": 8
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Hall_of_Sins",
+        "imageFile": "images/externalDwellings/Hall_of_Sins-dwelling.webp"
+      },
+      {
+        "name": "Kennels",
+        "guardedBy": "",
+        "town": "Inferno",
+        "units": [
+          {
+            "name": "Hell Hound",
+            "level": 3,
+            "cost": "200 gold",
+            "growth": 5
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Kennels",
+        "imageFile": "images/externalDwellings/Kennels-dwelling.webp"
+      },
+      {
+        "name": "Demon Gate",
+        "guardedBy": "",
+        "town": "Inferno",
+        "units": [
+          {
+            "name": "Demon",
+            "level": 4,
+            "cost": "250 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Demon_Gate",
+        "imageFile": "images/externalDwellings/Demon_Gate-dwelling.webp"
+      },
+      {
+        "name": "Hell Hole",
+        "guardedBy": "Pit Fiend x 9",
+        "town": "Inferno",
+        "units": [
+          {
+            "name": "Pit Fiend",
+            "level": 5,
+            "cost": "500 gold",
+            "growth": 3
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Hell_Hole",
+        "imageFile": "images/externalDwellings/Hell_Hole-dwelling.webp"
+      },
+      {
+        "name": "Fire Lake",
+        "guardedBy": "Efreeti x 6",
+        "town": "Inferno",
+        "units": [
+          {
+            "name": "Efreeti",
+            "level": 6,
+            "cost": "900 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Fire_Lake",
+        "imageFile": "images/externalDwellings/Fire_Lake-dwelling.webp"
+      },
+      {
+        "name": "Forsaken Palace",
+        "guardedBy": "Devil x 3",
+        "town": "Inferno",
+        "units": [
+          {
+            "name": "Devil",
+            "level": 7,
+            "cost": "2700 gold, 1 mercury",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Forsaken_Palace",
+        "imageFile": "images/externalDwellings/Forsaken_Palace-dwelling.webp"
+      },
+      {
+        "name": "Cursed Temple",
+        "guardedBy": "",
+        "town": "Necropolis",
+        "units": [
+          {
+            "name": "Skeleton",
+            "level": 1,
+            "cost": "Free",
+            "growth": 12
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Cursed_Temple",
+        "imageFile": "images/externalDwellings/Cursed_Temple-dwelling.webp"
+      },
+      {
+        "name": "Graveyard",
+        "guardedBy": "",
+        "town": "Necropolis",
+        "units": [
+          {
+            "name": "Walking Dead",
+            "level": 2,
+            "cost": "100 gold",
+            "growth": 8
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Graveyard",
+        "imageFile": "images/externalDwellings/Graveyard-dwelling.webp"
+      },
+      {
+        "name": "Tomb of Souls",
+        "guardedBy": "",
+        "town": "Necropolis",
+        "units": [
+          {
+            "name": "Wight",
+            "level": 3,
+            "cost": "200 gold",
+            "growth": 7
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Tomb_of_Souls",
+        "imageFile": "images/externalDwellings/Tomb_of_Souls-dwelling.webp"
+      },
+      {
+        "name": "Estate",
+        "guardedBy": "",
+        "town": "Necropolis",
+        "units": [
+          {
+            "name": "Vampire",
+            "level": 4,
+            "cost": "360 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Estate",
+        "imageFile": "images/externalDwellings/Estate-dwelling.webp"
+      },
+      {
+        "name": "Mausoleum",
+        "guardedBy": "Lich x 9",
+        "town": "Necropolis",
+        "units": [
+          {
+            "name": "Lich",
+            "level": 5,
+            "cost": "550 gold",
+            "growth": 3
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Mausoleum",
+        "imageFile": "images/externalDwellings/Mausoleum-dwelling.webp"
+      },
+      {
+        "name": "Hall of Darkness",
+        "guardedBy": "Black Knight x 6",
+        "town": "Necropolis",
+        "units": [
+          {
+            "name": "Black Knight",
+            "level": 6,
+            "cost": "1200 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Hall_of_Darkness",
+        "imageFile": "images/externalDwellings/Hall_of_Darkness-dwelling.webp"
+      },
+      {
+        "name": "Dragon Vault",
+        "guardedBy": "Bone Dragon x 3",
+        "town": "Necropolis",
+        "units": [
+          {
+            "name": "Bone Dragon",
+            "level": 7,
+            "cost": "1800 gold",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Dragon_Vault",
+        "imageFile": "images/externalDwellings/Dragon_Vault-dwelling.webp"
+      },
+      {
+        "name": "Warren",
+        "guardedBy": "",
+        "town": "Dungeon",
+        "units": [
+          {
+            "name": "Troglodyte",
+            "level": 1,
+            "cost": "Free",
+            "growth": 14
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Warren",
+        "imageFile": "images/externalDwellings/Warren-dwelling.webp"
+      },
+      {
+        "name": "Harpy Loft",
+        "guardedBy": "",
+        "town": "Dungeon",
+        "units": [
+          {
+            "name": "Harpy",
+            "level": 2,
+            "cost": "130 gold",
+            "growth": 8
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Harpy_Loft",
+        "imageFile": "images/externalDwellings/Harpy_Loft-dwelling.webp"
+      },
+      {
+        "name": "Pillar of Eyes",
+        "guardedBy": "",
+        "town": "Dungeon",
+        "units": [
+          {
+            "name": "Beholder",
+            "level": 3,
+            "cost": "250 gold",
+            "growth": 7
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Pillar_of_Eyes",
+        "imageFile": "images/externalDwellings/Pillar_of_Eyes-dwelling_(HotA).webp"
+      },
+      {
+        "name": "Chapel of Stilled Voices",
+        "guardedBy": "",
+        "town": "Dungeon",
+        "units": [
+          {
+            "name": "Medusa",
+            "level": 4,
+            "cost": "300 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Chapel_of_Stilled_Voices",
+        "imageFile": "images/externalDwellings/Chapel_of_Stilled_Voices-dwelling.webp"
+      },
+      {
+        "name": "Labyrinth",
+        "guardedBy": "Minotaur x 9",
+        "town": "Dungeon",
+        "units": [
+          {
+            "name": "Minotaur",
+            "level": 5,
+            "cost": "500 gold",
+            "growth": 3
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Labyrinth",
+        "imageFile": "images/externalDwellings/Labyrinth-dwelling.webp"
+      },
+      {
+        "name": "Manticore Lair",
+        "guardedBy": "Manticore x 6",
+        "town": "Dungeon",
+        "units": [
+          {
+            "name": "Manticore",
+            "level": 6,
+            "cost": "850 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Manticore_Lair",
+        "imageFile": "images/externalDwellings/Manticore_Lair-dwelling.webp"
+      },
+      {
+        "name": "Dragon Cave",
+        "guardedBy": "Red Dragon x 3",
+        "town": "Dungeon",
+        "units": [
+          {
+            "name": "Red Dragon",
+            "level": 7,
+            "cost": "2500 gold, 1 sulfur",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Dragon_Cave",
+        "imageFile": "images/externalDwellings/Dragon_Cave-dwelling_(HotA).webp"
+      },
+      {
+        "name": "Goblin Barracks",
+        "guardedBy": "",
+        "town": "Stronghold",
+        "units": [
+          {
+            "name": "Goblin",
+            "level": 1,
+            "cost": "Free",
+            "growth": 15
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Goblin_Barracks",
+        "imageFile": "images/externalDwellings/Goblin_Barracks-dwelling.webp"
+      },
+      {
+        "name": "Wolf Pen",
+        "guardedBy": "",
+        "town": "Stronghold",
+        "units": [
+          {
+            "name": "Wolf Rider",
+            "level": 2,
+            "cost": "100 gold",
+            "growth": 9
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Wolf_Pen",
+        "imageFile": "images/externalDwellings/Wolf_Pen-dwelling.webp"
+      },
+      {
+        "name": "Orc Tower",
+        "guardedBy": "",
+        "town": "Stronghold",
+        "units": [
+          {
+            "name": "Orc",
+            "level": 3,
+            "cost": "150 gold",
+            "growth": 7
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Orc_Tower",
+        "imageFile": "images/externalDwellings/Orc_Tower-dwelling.webp"
+      },
+      {
+        "name": "Ogre Fort",
+        "guardedBy": "",
+        "town": "Stronghold",
+        "units": [
+          {
+            "name": "Ogre",
+            "level": 4,
+            "cost": "300 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ogre_Fort",
+        "imageFile": "images/externalDwellings/Ogre_Fort-dwelling.webp"
+      },
+      {
+        "name": "Cliff Nest",
+        "guardedBy": "Roc x 9",
+        "town": "Stronghold",
+        "units": [
+          {
+            "name": "Roc",
+            "level": 5,
+            "cost": "600 gold",
+            "growth": 3
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Cliff_Nest",
+        "imageFile": "images/externalDwellings/Cliff_Nest-dwelling.webp"
+      },
+      {
+        "name": "Cyclops Cave",
+        "guardedBy": "Cyclops x 6",
+        "town": "Stronghold",
+        "units": [
+          {
+            "name": "Cyclops",
+            "level": 6,
+            "cost": "750 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Cyclops_Cave",
+        "imageFile": "images/externalDwellings/Cyclops_Cave-dwelling.webp"
+      },
+      {
+        "name": "Behemoth Crag",
+        "guardedBy": "Behemoth x 3",
+        "town": "Stronghold",
+        "units": [
+          {
+            "name": "Behemoth",
+            "level": 7,
+            "cost": "1500 gold",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Behemoth_Crag",
+        "imageFile": "images/externalDwellings/Behemoth_Crag-dwelling.webp"
+      },
+      {
+        "name": "Gnoll Hut",
+        "guardedBy": "",
+        "town": "Fortress",
+        "units": [
+          {
+            "name": "Gnoll",
+            "level": 1,
+            "cost": "Free",
+            "growth": 12
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Gnoll_Hut",
+        "imageFile": "images/externalDwellings/Gnoll_Hut-dwelling.webp"
+      },
+      {
+        "name": "Lizard Den",
+        "guardedBy": "",
+        "town": "Fortress",
+        "units": [
+          {
+            "name": "Lizardman",
+            "level": 2,
+            "cost": "110 gold",
+            "growth": 9
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Lizard_Den",
+        "imageFile": "images/externalDwellings/Lizard_Den-dwelling.webp"
+      },
+      {
+        "name": "Serpent Fly Hive",
+        "guardedBy": "",
+        "town": "Fortress",
+        "units": [
+          {
+            "name": "Serpent Fly",
+            "level": 3,
+            "cost": "220 gold",
+            "growth": 8
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Serpent_Fly_Hive",
+        "imageFile": "images/externalDwellings/Serpent_Fly_Hive-dwelling.webp"
+      },
+      {
+        "name": "Basilisk Pit",
+        "guardedBy": "",
+        "town": "Fortress",
+        "units": [
+          {
+            "name": "Basilisk",
+            "level": 4,
+            "cost": "325 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Basilisk_Pit",
+        "imageFile": "images/externalDwellings/Basilisk_Pit-dwelling.webp"
+      },
+      {
+        "name": "Gorgon Lair",
+        "guardedBy": "Gorgon x 9",
+        "town": "Fortress",
+        "units": [
+          {
+            "name": "Gorgon",
+            "level": 5,
+            "cost": "525 gold",
+            "growth": 3
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Gorgon_Lair",
+        "imageFile": "images/externalDwellings/Gorgon_Lair-dwelling.webp"
+      },
+      {
+        "name": "Wyvern Nest",
+        "guardedBy": "Wyvern x 6",
+        "town": "Fortress",
+        "units": [
+          {
+            "name": "Wyvern",
+            "level": 6,
+            "cost": "800 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Wyvern_Nest",
+        "imageFile": "images/externalDwellings/Wyvern_Nest-dwelling.webp"
+      },
+      {
+        "name": "Hydra Pond",
+        "guardedBy": "Hydra x 3",
+        "town": "Fortress",
+        "units": [
+          {
+            "name": "Hydra",
+            "level": 7,
+            "cost": "2200 gold",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Hydra_Pond",
+        "imageFile": "images/externalDwellings/Hydra_Pond-dwelling_(HotA).webp"
+      },
+      {
+        "name": "Magic Lantern",
+        "guardedBy": "",
+        "town": "Conflux",
+        "units": [
+          {
+            "name": "Pixie",
+            "level": 1,
+            "cost": "Free",
+            "growth": 20
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Magic_Lantern",
+        "imageFile": "images/externalDwellings/Magic_Lantern-dwelling.webp"
+      },
+      {
+        "name": "Altar of Air",
+        "guardedBy": "",
+        "town": "Conflux",
+        "units": [
+          {
+            "name": "Air Elemental",
+            "level": 2,
+            "cost": "250 gold",
+            "growth": 6
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Altar_of_Air",
+        "imageFile": "images/externalDwellings/Altar_of_Air-dwelling.webp"
+      },
+      {
+        "name": "Air Elemental Conflux",
+        "guardedBy": "",
+        "town": "Conflux",
+        "units": [
+          {
+            "name": "Air Elemental",
+            "level": 2,
+            "cost": "250 gold",
+            "growth": 6
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Air_Elemental_Conflux",
+        "imageFile": "images/externalDwellings/Air_Elemental_Conflux-dwelling_(HotA).webp"
+      },
+      {
+        "name": "Altar of Water",
+        "guardedBy": "",
+        "town": "Conflux",
+        "units": [
+          {
+            "name": "Water Elemental",
+            "level": 3,
+            "cost": "300 gold",
+            "growth": 6
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Altar_of_Water",
+        "imageFile": "images/externalDwellings/Altar_of_Water-dwelling.webp"
+      },
+      {
+        "name": "Water Elemental Conflux",
+        "guardedBy": "",
+        "town": "Conflux",
+        "units": [
+          {
+            "name": "Water Elemental",
+            "level": 3,
+            "cost": "300 gold",
+            "growth": 6
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Water_Elemental_Conflux",
+        "imageFile": "images/externalDwellings/Water_Elemental_Conflux-dwelling_(HotA).webp"
+      },
+      {
+        "name": "Altar of Fire",
+        "guardedBy": "",
+        "town": "Conflux",
+        "units": [
+          {
+            "name": "Fire Elemental",
+            "level": 4,
+            "cost": "350 gold",
+            "growth": 5
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Altar_of_Fire",
+        "imageFile": "images/externalDwellings/Altar_of_Fire-dwelling.webp"
+      },
+      {
+        "name": "Fire Elemental Conflux",
+        "guardedBy": "",
+        "town": "Conflux",
+        "units": [
+          {
+            "name": "Fire Elemental",
+            "level": 4,
+            "cost": "350 gold",
+            "growth": 5
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Fire_Elemental_Conflux",
+        "imageFile": "images/externalDwellings/Fire_Elemental_Conflux-dwelling_(HotA).webp"
+      },
+      {
+        "name": "Altar of Earth",
+        "guardedBy": "Earth Elemental x 12",
+        "town": "Conflux",
+        "units": [
+          {
+            "name": "Earth Elemental",
+            "level": 5,
+            "cost": "400 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Altar_of_Earth",
+        "imageFile": "images/externalDwellings/Altar_of_Earth-dwelling.webp"
+      },
+      {
+        "name": "Earth Elemental Conflux",
+        "guardedBy": "Earth Elemental x 12",
+        "town": "Conflux",
+        "units": [
+          {
+            "name": "Earth Elemental",
+            "level": 5,
+            "cost": "400 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Earth_Elemental_Conflux",
+        "imageFile": "images/externalDwellings/Earth_Elemental_Conflux-dwelling_(HotA).webp"
+      },
+      {
+        "name": "Elemental Conflux",
+        "guardedBy": "Earth Elemental x 12",
+        "town": "Conflux",
+        "units": [
+          {
+            "name": "Air Elemental",
+            "level": 2,
+            "cost": "250 gold",
+            "growth": 6
+          },
+          {
+            "name": "Water Elemental",
+            "level": 3,
+            "cost": "300 gold",
+            "growth": 6
+          },
+          {
+            "name": "Fire Elemental",
+            "level": 4,
+            "cost": "350 gold",
+            "growth": 5
+          },
+          {
+            "name": "Earth Elemental",
+            "level": 5,
+            "cost": "400 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Elemental_Conflux",
+        "imageFile": "images/externalDwellings/Elemental_Conflux-dwelling_(HotA).webp"
+      },
+      {
+        "name": "Altar of Thought",
+        "guardedBy": "Psychic Elemental x 6",
+        "town": "Conflux",
+        "units": [
+          {
+            "name": "Psychic Elemental",
+            "level": 6,
+            "cost": "950 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Altar_of_Thought",
+        "imageFile": "images/externalDwellings/Altar_of_Thought-dwelling_(HotA).webp"
+      },
+      {
+        "name": "Pyre",
+        "guardedBy": "Firebird x 3",
+        "town": "Conflux",
+        "units": [
+          {
+            "name": "Firebird",
+            "level": 7,
+            "cost": "2000 gold",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Pyre_(dwelling)",
+        "imageFile": "images/externalDwellings/Pyre-dwelling.webp"
+      },
+      {
+        "name": "Nymph Waterfall",
+        "guardedBy": "",
+        "town": "Cove",
+        "units": [
+          {
+            "name": "Nymph",
+            "level": 1,
+            "cost": "Free",
+            "growth": 16
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Nymph_Waterfall",
+        "imageFile": "images/externalDwellings/Nymph_Waterfall-dwelling.webp"
+      },
+      {
+        "name": "Shack",
+        "guardedBy": "",
+        "town": "Cove",
+        "units": [
+          {
+            "name": "Crew Mate",
+            "level": 2,
+            "cost": "110 gold",
+            "growth": 9
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Shack",
+        "imageFile": "images/externalDwellings/Shack-dwelling.webp"
+      },
+      {
+        "name": "Frigate",
+        "guardedBy": "",
+        "town": "Cove",
+        "units": [
+          {
+            "name": "Pirate",
+            "level": 3,
+            "cost": "225 gold",
+            "growth": 7
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Frigate",
+        "imageFile": "images/externalDwellings/Frigate-dwelling.webp"
+      },
+      {
+        "name": "Nest",
+        "guardedBy": "",
+        "town": "Cove",
+        "units": [
+          {
+            "name": "Stormbird",
+            "level": 4,
+            "cost": "275 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Nest",
+        "imageFile": "images/externalDwellings/Nest-dwelling.webp"
+      },
+      {
+        "name": "Tower of the Seas",
+        "guardedBy": "Sea Witch x 9",
+        "town": "Cove",
+        "units": [
+          {
+            "name": "Sea Witch",
+            "level": 5,
+            "cost": "515 gold",
+            "growth": 3
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Tower_of_the_Seas",
+        "imageFile": "images/externalDwellings/Tower_of_the_Seas-dwelling.webp"
+      },
+      {
+        "name": "Nix Fort",
+        "guardedBy": "Nix x 6",
+        "town": "Cove",
+        "units": [
+          {
+            "name": "Nix",
+            "level": 6,
+            "cost": "1000 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Nix_Fort",
+        "imageFile": "images/externalDwellings/Nix_Fort2-dwelling.webp"
+      },
+      {
+        "name": "Maelstrom",
+        "guardedBy": "Sea Serpent x 3",
+        "town": "Cove",
+        "units": [
+          {
+            "name": "Sea Serpent",
+            "level": 7,
+            "cost": "2200 gold, 1 sulfur",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Maelstrom",
+        "imageFile": "images/externalDwellings/Maelstrom-dwelling.webp"
+      },
+      {
+        "name": "Halfling Adobe",
+        "guardedBy": "",
+        "town": "Factory",
+        "units": [
+          {
+            "name": "Halfling",
+            "level": 1,
+            "cost": "Free",
+            "growth": 15
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Halfling_Adobe",
+        "imageFile": "images/externalDwellings/Halfling_Adobe-dwelling.png"
+      },
+      {
+        "name": "Foundry",
+        "guardedBy": "",
+        "town": "Factory",
+        "units": [
+          {
+            "name": "Mechanic",
+            "level": 2,
+            "cost": "140 gold",
+            "growth": 8
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Foundry",
+        "imageFile": "images/externalDwellings/Foundry-dwelling.webp"
+      },
+      {
+        "name": "Ranch",
+        "guardedBy": "",
+        "town": "Factory",
+        "units": [
+          {
+            "name": "Armadillo",
+            "level": 3,
+            "cost": "200 gold",
+            "growth": 6
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ranch",
+        "imageFile": "images/externalDwellings/Ranch-dwelling.webp"
+      },
+      {
+        "name": "Manufactory",
+        "guardedBy": "",
+        "town": "Factory",
+        "units": [
+          {
+            "name": "Automaton",
+            "level": 4,
+            "cost": "350 gold",
+            "growth": 5
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Manufactory",
+        "imageFile": "images/externalDwellings/Manufactory-dwelling.webp"
+      },
+      {
+        "name": "Catacombs",
+        "guardedBy": "Sandworm x 9",
+        "town": "Factory",
+        "units": [
+          {
+            "name": "Sandworm",
+            "level": 5,
+            "cost": "575 gold",
+            "growth": 3
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Catacombs",
+        "imageFile": "images/externalDwellings/Catacombs-dwelling.webp"
+      },
+      {
+        "name": "Watchtower",
+        "guardedBy": "Gunslinger x 6",
+        "town": "Factory",
+        "units": [
+          {
+            "name": "Gunslinger",
+            "level": 6,
+            "cost": "800 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Watchtower",
+        "imageFile": "images/externalDwellings/Watchtower-dwelling.png"
+      },
+      {
+        "name": "Serpentarium",
+        "guardedBy": "Couatl x 3",
+        "town": "Factory",
+        "units": [
+          {
+            "name": "Couatl",
+            "level": 7,
+            "cost": "2000 gold",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Serpentarium",
+        "imageFile": "images/externalDwellings/Serpentarium-dwelling.png"
+      },
+      {
+        "name": "Gantry",
+        "guardedBy": "Dreadnought x 3",
+        "town": "Factory",
+        "units": [
+          {
+            "name": "Dreadnought",
+            "level": 7,
+            "cost": "2200 gold, 1 crystal",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Gantry",
+        "imageFile": "images/externalDwellings/Gantry-dwelling.png"
+      },
+      {
+        "name": "Colliery",
+        "guardedBy": "",
+        "town": "Bulwark",
+        "units": [
+          {
+            "name": "Kobold",
+            "level": 1,
+            "cost": "Free",
+            "growth": 15
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Colliery",
+        "imageFile": "images/externalDwellings/Colliery-dwelling.webp"
+      },
+      {
+        "name": "Frigid Spur",
+        "guardedBy": "",
+        "town": "Bulwark",
+        "units": [
+          {
+            "name": "Mountain Ram",
+            "level": 2,
+            "cost": "135 gold",
+            "growth": 9
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Frigid_Spur",
+        "imageFile": "images/externalDwellings/Frigid_Spur-dwelling.webp"
+      },
+      {
+        "name": "Hall of the Bold",
+        "guardedBy": "",
+        "town": "Bulwark",
+        "units": [
+          {
+            "name": "Snow Elf",
+            "level": 3,
+            "cost": "230 gold",
+            "growth": 7
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Hall_of_the_Bold",
+        "imageFile": "images/externalDwellings/Hall_of_the_Bold-dwelling.webp"
+      },
+      {
+        "name": "Mountain Embassy",
+        "guardedBy": "",
+        "town": "Bulwark",
+        "units": [
+          {
+            "name": "Yeti",
+            "level": 4,
+            "cost": "325 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Mountain_Embassy",
+        "imageFile": "images/externalDwellings/Mountain_Embassy-dwelling.webp"
+      },
+      {
+        "name": "Shaman Fane",
+        "guardedBy": "Shaman x 9",
+        "town": "Bulwark",
+        "units": [
+          {
+            "name": "Shaman",
+            "level": 5,
+            "cost": "450 gold",
+            "growth": 3
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Shaman_Fane",
+        "imageFile": "images/externalDwellings/Shaman_Fane-dwelling.webp"
+      },
+      {
+        "name": "Mammoth Stalls",
+        "guardedBy": "Mammoth x 6",
+        "town": "Bulwark",
+        "units": [
+          {
+            "name": "Mammoth",
+            "level": 6,
+            "cost": "850 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Mammoth_Stalls",
+        "imageFile": "images/externalDwellings/Mammoth_Stalls-dwelling.webp"
+      },
+      {
+        "name": "Frosthome",
+        "guardedBy": "Jotunn x 3",
+        "town": "Bulwark",
+        "units": [
+          {
+            "name": "Jotunn",
+            "level": 7,
+            "cost": "2000 gold",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Frosthome",
+        "imageFile": "images/externalDwellings/Frosthome-dwelling.webp"
+      },
+      {
+        "name": "Hovel",
+        "guardedBy": "",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Peasant",
+            "level": 1,
+            "cost": "Free",
+            "growth": 25
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Hovel",
+        "imageFile": "images/externalDwellings/Hovel-dwelling.webp"
+      },
+      {
+        "name": "Thatched Hut",
+        "guardedBy": "",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Halfling",
+            "level": 1,
+            "cost": "Free",
+            "growth": 15
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Thatched_Hut",
+        "imageFile": "images/externalDwellings/Thatched_Hut-dwelling.webp"
+      },
+      {
+        "name": "Rogue Cavern",
+        "guardedBy": "",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Rogue",
+            "level": 2,
+            "cost": "100 gold",
+            "growth": 8
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Rogue_Cavern",
+        "imageFile": "images/externalDwellings/Rogue_Cavern-dwelling.webp"
+      },
+      {
+        "name": "Alehouse",
+        "guardedBy": "",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Leprechaun",
+            "level": 2,
+            "cost": "100 gold",
+            "growth": 9
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Alehouse",
+        "imageFile": "images/externalDwellings/Alehouse-dwelling.webp"
+      },
+      {
+        "name": "Boar Glen",
+        "guardedBy": "",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Boar",
+            "level": 2,
+            "cost": "150 gold",
+            "growth": 8
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Boar_Glen",
+        "imageFile": "images/externalDwellings/Boar_Glen-dwelling.webp"
+      },
+      {
+        "name": "Nomad Tent",
+        "guardedBy": "",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Nomad",
+            "level": 3,
+            "cost": "200 gold",
+            "growth": 7
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Nomad_Tent",
+        "imageFile": "images/externalDwellings/Nomad_Tent-dwelling.webp"
+      },
+      {
+        "name": "Tomb of Curses",
+        "guardedBy": "",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Mummy",
+            "level": 3,
+            "cost": "300 gold",
+            "growth": 7
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Tomb_of_Curses",
+        "imageFile": "images/externalDwellings/Tomb_of_Curses-dwelling.webp"
+      },
+      {
+        "name": "Wineyard",
+        "guardedBy": "",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Satyr",
+            "level": 4,
+            "cost": "300 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Wineyard",
+        "imageFile": "images/externalDwellings/Wineyard-dwelling.webp"
+      },
+      {
+        "name": "Treetop Tower",
+        "guardedBy": "",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Sharpshooter",
+            "level": 4,
+            "cost": "400 gold",
+            "growth": 4
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Treetop_Tower",
+        "imageFile": "images/externalDwellings/Treetop_Tower-dwelling.webp"
+      },
+      {
+        "name": "Troll Bridge",
+        "guardedBy": "Troll x 9",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Troll",
+            "level": 5,
+            "cost": "500 gold",
+            "growth": 3
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Troll_Bridge",
+        "imageFile": "images/externalDwellings/Troll_Bridge-dwelling.webp"
+      },
+      {
+        "name": "Ziggurat",
+        "guardedBy": "Fangarm x 9",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Fangarm",
+            "level": 5,
+            "cost": "600 gold",
+            "growth": 3
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ziggurat",
+        "imageFile": "images/externalDwellings/Ziggurat-dwelling.webp"
+      },
+      {
+        "name": "Enchanter's Hollow",
+        "guardedBy": "Enchanter x 6",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Enchanter",
+            "level": 6,
+            "cost": "750 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Enchanter%27s_Hollow",
+        "imageFile": "images/externalDwellings/Enchanter's_Hollow-dwelling.webp"
+      },
+      {
+        "name": "Magic Forest",
+        "guardedBy": "Faerie Dragon x 3",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Faerie Dragon",
+            "level": 7,
+            "cost": "10000 gold, 8 gems",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Magic_Forest",
+        "imageFile": "images/externalDwellings/Magic_Forest-dwelling.webp"
+      },
+      {
+        "name": "Sulfurous Lair",
+        "guardedBy": "Rust Dragon x 3",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Rust Dragon",
+            "level": 7,
+            "cost": "15000 gold, 14 sulfur",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Sulfurous_Lair",
+        "imageFile": "images/externalDwellings/Sulfurous_Lair-dwelling.webp"
+      },
+      {
+        "name": "Crystal Cave",
+        "guardedBy": "Crystal Dragon x 3",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Crystal Dragon",
+            "level": 7,
+            "cost": "20000 gold, 10 crystal",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Crystal_Cave",
+        "imageFile": "images/externalDwellings/Crystal_Cavern-dwelling.webp"
+      },
+      {
+        "name": "Frozen Cliffs",
+        "guardedBy": "Azure Dragon x 3",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Azure Dragon",
+            "level": 7,
+            "cost": "30000 gold, 20 mercury",
+            "growth": 1
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Frozen_Cliffs",
+        "imageFile": "images/externalDwellings/Frozen_Cliffs-dwelling.webp"
+      },
+      {
+        "name": "Golem Factory",
+        "guardedBy": "Gold Golem x 9, Diamond Golem x 6",
+        "town": "Neutral",
+        "units": [
+          {
+            "name": "Stone Golem",
+            "level": 3,
+            "cost": "150 gold",
+            "growth": 6
+          },
+          {
+            "name": "Iron Golem",
+            "level": 3,
+            "cost": "200 gold",
+            "growth": 6
+          },
+          {
+            "name": "Gold Golem",
+            "level": 5,
+            "cost": "500 gold",
+            "growth": 3
+          },
+          {
+            "name": "Diamond Golem",
+            "level": 6,
+            "cost": "750 gold",
+            "growth": 2
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Golem_Factory",
+        "imageFile": "images/externalDwellings/Golem_Factory-dwelling.webp"
+      }
+    ]
+  }
+}
