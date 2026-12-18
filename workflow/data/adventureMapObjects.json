@@ -1,7 +1,7 @@
 {
   "adventureMapObjects": {
-    "generatedOn": "2026-12-18T00:23:36+00:00",
-    "count": 180,
+    "generatedOn": "2026-12-18T08:02:05+00:00",
+    "count": 179,
     "items": [
       {
         "name": "Abandoned Mine",
@@ -23,9 +23,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Airship.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Airship_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Airship Yard",
@@ -95,9 +93,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Ancient_Lamp.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Ancient_Lamp_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Anti-magic Garrison",
@@ -122,18 +118,6 @@
         ],
         "visitingSchemeImageFiles": [
           "images/adventureMapObjects/Arena_(vs).png"
-        ]
-      },
-      {
-        "name": "Artifact",
-        "environment": "Land",
-        "description": "Can be collected by a hero and equipped for various bonuses.",
-        "url": "https://heroes.thelazy.net/index.php/Artifact",
-        "imageFiles": [
-          "images/adventureMapObjects/Armor_of_Wonder_artifact.webp"
-        ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Artifact_(vs).png"
         ]
       },
       {
@@ -168,9 +152,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Black_Tower_3in1.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Black_Tower_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Boat",
@@ -180,12 +162,10 @@
         "imageFiles": [
           "images/adventureMapObjects/Boat_Summon-Necropolis-Conflux.webp",
           "images/adventureMapObjects/Boat_Summon-Necropolis-Conflux_Move_Down-Right.webp",
-          "images/adventureMapObjects/Boat_Shipyard-Castle.webp",
-          "images/adventureMapObjects/Boat_Shipyard-Castle_Move_Down-Right.webp",
-          "images/adventureMapObjects/Boat_Fortress.webp",
-          "images/adventureMapObjects/Boat_Fortress_Move_Down-Right.webp",
           "images/adventureMapObjects/Boat_Castle_(HotA).webp",
+          "images/adventureMapObjects/Boat_Shipyard-Castle_Move_Down-Right.webp",
           "images/adventureMapObjects/Boat_Fortress_(HotA).webp",
+          "images/adventureMapObjects/Boat_Fortress_Move_Down-Right.webp",
           "images/adventureMapObjects/Boat_Shipyard_(HotA).webp",
           "images/adventureMapObjects/Boat_Shipyard_(HotA)_Move_Down-Right.webp",
           "images/adventureMapObjects/Boat_Conflux_(HotA).webp",
@@ -227,9 +207,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Border_Guard_(8in1).webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Border_Guard_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Border Guard",
@@ -239,9 +217,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Border_Guard_(water)_8in1.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Border_Guard_(water)_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Buoy",
@@ -251,9 +227,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Buoy.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Buoy_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Campfire",
@@ -263,9 +237,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Campfire.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Campfire_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Cannon Yard",
@@ -373,7 +345,6 @@
         "description": "A creature bank guarded by:\n30% : Skeleton x30, Walking Dead x20 for 1500 Gold\n30% : Skeleton x25, Walking Dead x20, Wight x5 for 2000 Gold\n30% : Skeleton x20, Walking Dead x20, Wight x10, Vampire x5 for 2500 Gold, Treasure Artifact\n10% : Skeleton x20, Walking Dead x20, Wight x10, Vampire x10 for 5000 Gold, Treasure Artifact\nWhen visited after the guards have been defeated decreases the hero's morale by 1 for the next battle.",
         "url": "https://heroes.thelazy.net/index.php/Crypt",
         "imageFiles": [
-          "images/adventureMapObjects/Crypt.webp",
           "images/adventureMapObjects/Crypt_3in1.webp"
         ],
         "visitingSchemeImageFiles": [
@@ -448,9 +419,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Dragon_Fly_Hive.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Dragon_Fly_Hive_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Dragon Utopia",
@@ -496,9 +465,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Eye_of_the_Magi.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Eye_of_the_Magi_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Faerie Ring",
@@ -520,9 +487,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Flotsam.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Flotsam_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Fountain of Fortune",
@@ -532,9 +497,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Fountain_of_Fortune.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Fountain_of_Fortune_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Fountain of Youth",
@@ -580,9 +543,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Garden_of_Revelation.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Garden_of_Revelation_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Garrison",
@@ -590,12 +551,9 @@
         "description": "Can withhold up to seven different stacks of creatures. Garrisons can be aligned both horizontally or vertically.",
         "url": "https://heroes.thelazy.net/index.php/Garrison",
         "imageFiles": [
-          "images/adventureMapObjects/Garrison_(horizontal).webp",
           "images/adventureMapObjects/Garrison_4in1_(HotA).webp"
         ],
         "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Garrison_(horizontal)_(vs).png",
-          "images/adventureMapObjects/Garrison_(vertical)_(vs).png",
           "images/adventureMapObjects/Garrison2_(vs).png",
           "images/adventureMapObjects/Garrison2_(v)_(vs).png"
         ]
@@ -618,9 +576,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Gazebo.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Gazebo_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Gem Pond",
@@ -654,9 +610,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Grave.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Grave_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Griffin Conservatory",
@@ -712,9 +666,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Hut_of_the_Magi.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Hut_of_the_Magi_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Idol of Fortune",
@@ -724,9 +676,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Idol_of_Fortune.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Idol_of_Fortune_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Imp Cache",
@@ -760,9 +710,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Jetsam.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Jetsam_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Junkman",
@@ -808,9 +756,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Learning_Stone.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Learning_Stone_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Library of Enlightenment",
@@ -832,9 +778,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Lighthouse.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Lighthouse_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Magic Spring",
@@ -856,9 +800,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Magic_Well.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Magic_Well_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Mansion",
@@ -927,7 +869,6 @@
           "images/adventureMapObjects/Mermaids.webp"
         ],
         "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Mermaids_(vs).png",
           "images/adventureMapObjects/Mermaids_(HotA)_(vs).png"
         ]
       },
@@ -949,15 +890,9 @@
         "description": "Teleports a hero to the exit monolith of the same type.",
         "url": "https://heroes.thelazy.net/index.php/Monolith_One_Way_Entrance",
         "imageFiles": [
-          "images/adventureMapObjects/Monolith_One_Way_Entrance1.webp",
-          "images/adventureMapObjects/Monolith_One_Way_Entrance5.webp",
           "images/adventureMapObjects/Chartreuse_Monolith_One_Way_Entrance.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Monolith_One_Way_(vs).png",
-          "images/adventureMapObjects/Monolith_One_Way_2_(vs).png",
-          "images/adventureMapObjects/Monolith_One_Way_Entrance_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Monolith One Way Exit",
@@ -965,15 +900,9 @@
         "description": "Can be occupied by a hero to prevent a teleport of another hero of the same color to this exit.",
         "url": "https://heroes.thelazy.net/index.php/Monolith_One_Way_Exit",
         "imageFiles": [
-          "images/adventureMapObjects/Monolith_One_Way_Exit1.webp",
-          "images/adventureMapObjects/Monolith_One_Way_Exit5.webp",
           "images/adventureMapObjects/Chartreuse_Monolith_One_Way_Exit.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Monolith_One_Way_(vs).png",
-          "images/adventureMapObjects/Monolith_One_Way_2_(vs).png",
-          "images/adventureMapObjects/Monolith_One_Way_Entrance_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Monolith Two Way",
@@ -981,15 +910,9 @@
         "description": "Teleports a hero to the monolith of the same type. Can be occupied by a hero to prevent a teleport of another hero of the same color to this monolith.",
         "url": "https://heroes.thelazy.net/index.php/Monolith_Two_Way",
         "imageFiles": [
-          "images/adventureMapObjects/Monolith_Two_Way1.webp",
-          "images/adventureMapObjects/Monolith_Two_Way5.webp",
           "images/adventureMapObjects/Turquoise_Two_Way_Monolith.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Monolith_Two_Way_(vs).png",
-          "images/adventureMapObjects/Monolith_Two_Way_2_(vs).png",
-          "images/adventureMapObjects/Two_Way_Monolith_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Mystical Garden",
@@ -1021,11 +944,9 @@
         "description": "Gives a visiting hero +800 movement points until the end of the day and +1 to morale for the next battle. Can be revisited after a battle at the same day.\nNever guarded and can not be a part of an object group on random maps.",
         "url": "https://heroes.thelazy.net/index.php/Oasis",
         "imageFiles": [
-          "images/adventureMapObjects/Oasis.webp",
           "images/adventureMapObjects/Oasis_(HotA).webp"
         ],
         "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Oasis_(vs).png",
           "images/adventureMapObjects/Oasis_(HotA)_(vs).png"
         ]
       },
@@ -1035,12 +956,9 @@
         "description": "Opens a part of a puzzle map when visited.",
         "url": "https://heroes.thelazy.net/index.php/Obelisk",
         "imageFiles": [
-          "images/adventureMapObjects/Obelisk_(8in1).webp",
           "images/adventureMapObjects/Obelisk_10in1_(HotA).webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Obelisk_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Observation Tower",
@@ -1074,9 +992,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Ocean_Bottle.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Ocean_Bottle_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Ore Pit",
@@ -1124,9 +1040,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Pandora's_Box.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Pandora's_Box_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Pandora's Box",
@@ -1136,9 +1050,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Pandora's_Box_(water).webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Pandora's_Box_(water)_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Pillar of Fire",
@@ -1148,9 +1060,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Pillar_of_Fire.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Pillar_of_Fire_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Pirate Cavern",
@@ -1191,7 +1101,7 @@
       {
         "name": "Portal Two Way",
         "environment": "Land",
-        "description": "Teleports a hero to the Portal of the same type. Can be occupied by a hero to prevent a teleport of another hero of the same color to this Portal.\nHas a special appearance for water terrain.",
+        "description": "Teleports a hero to the Portal of the same type. Can be occupied by a hero to prevent a teleport of another hero of the same color to this Portal.",
         "url": "https://heroes.thelazy.net/index.php/Portal_Two_Way",
         "imageFiles": [
           "images/adventureMapObjects/Violet_Two_Way_Portal.webp"
@@ -1203,7 +1113,7 @@
       {
         "name": "Portal Two Way",
         "environment": "Water",
-        "description": "Teleports a hero to the Portal of the same type. Can be occupied by a hero to prevent a teleport of another hero of the same color to this Portal.\nHas a special appearance for water terrain.",
+        "description": "Teleports a hero to the Portal of the same type. Can be occupied by a hero to prevent a teleport of another hero of the same color to this Portal.",
         "url": "https://heroes.thelazy.net/index.php/Portal_Two_Way",
         "imageFiles": [
           "images/adventureMapObjects/Red_Two_Way_Sea_Portal.webp"
@@ -1264,9 +1174,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Quest_Guard.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Quest_Guard_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Quest Guard",
@@ -1298,9 +1206,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Red_Tower.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Red_Tower_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Redwood Observatory",
@@ -1310,9 +1216,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Redwood_Observatory.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Redwood_Observatory_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Refugee Camp",
@@ -1320,7 +1224,6 @@
         "description": "Once per week, serves as a random dwelling where almost any creature in the game can be recruited at base creature growth and resource cost. It is not possible to find Sharpshooters, Enchanters, Azure Dragons, Crystal Dragons, Rust Dragons or Faerie Dragons in here.",
         "url": "https://heroes.thelazy.net/index.php/Refugee_Camp",
         "imageFiles": [
-          "images/adventureMapObjects/Refugee_Camp.webp",
           "images/adventureMapObjects/Refugee_Camp_(HotA).webp"
         ],
         "visitingSchemeImageFiles": [
@@ -1441,9 +1344,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Scholar.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Scholar_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "School of Magic",
@@ -1453,9 +1354,7 @@
         "imageFiles": [
           "images/adventureMapObjects/School_of_Magic.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/School_of_Magic_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "School of Magic",
@@ -1489,9 +1388,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Sea_Barrel.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Sea_Barrel_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Sea Chest",
@@ -1499,13 +1396,9 @@
         "description": "A water object which can give:\n20% : nothing\n70% : 1500 Gold\n10% : 1000 Gold and Treasure Artifact\nDisappears after being visited.",
         "url": "https://heroes.thelazy.net/index.php/Sea_Chest",
         "imageFiles": [
-          "images/adventureMapObjects/Sea_Chest.webp",
           "images/adventureMapObjects/Sea_Chest_(HotA).webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Sea_Chest_(vs).png",
-          "images/adventureMapObjects/Sea_Chest_(HotA)_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Seafaring Academy",
@@ -1525,15 +1418,9 @@
         "description": "Can give various types of rewards for various types of quests fulfilled. On a randomly generated PvP maps Treasure Artifact will be requested for the exchange of gold, troops or experience. The quest item and the reward can be set by the mapmaker.",
         "url": "https://heroes.thelazy.net/index.php/Seer%27s_Hut",
         "imageFiles": [
-          "images/adventureMapObjects/Seer's_Hut_2.webp",
-          "images/adventureMapObjects/Seer's_Hut_3.webp",
-          "images/adventureMapObjects/Seer's_Hut_1.webp",
           "images/adventureMapObjects/Seer's_Hut_6in1_(HotA).webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Seer's_Hut_(vs).png",
-          "images/adventureMapObjects/Seer's_Hut_5_(HotA)_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Seer's Hut",
@@ -1555,9 +1442,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Shipwreck_Survivor.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Shipwreck_Survivor_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Shipwreck",
@@ -1593,9 +1478,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Shrine_of_Magic_Incantation.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Shrine_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Shrine of Magic Incantation",
@@ -1605,9 +1488,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Shrine_of_Magic_Incantation_(water).webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Shrine_(water)_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Shrine of Magic Gesture",
@@ -1615,12 +1496,9 @@
         "description": "Allows heroes to learn a 2nd level spell if they have a spell book.",
         "url": "https://heroes.thelazy.net/index.php/Shrine_of_Magic_Gesture",
         "imageFiles": [
-          "images/adventureMapObjects/Shrine_of_Magic_Gesture.webp",
           "images/adventureMapObjects/Shrine_of_Magic_Gesture_(HotA).webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Shrine2_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Shrine of Magic Gesture",
@@ -1630,9 +1508,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Shrine_of_Magic_Gesture_(water).webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Shrine_(water)_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Shrine of Magic Mystery",
@@ -1642,9 +1518,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Shrine_of_Magic_Mystery.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Shrine3_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Shrine of Magic Mystery",
@@ -1654,9 +1528,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Shrine_of_Magic_Mystery_(water).webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Shrine_(water)_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Shrine of Magic Thought",
@@ -1664,12 +1536,9 @@
         "description": "Allows heroes to learn a 3rd level spell if they have a spell book and basic wisdom.",
         "url": "https://heroes.thelazy.net/index.php/Shrine_of_Magic_Thought",
         "imageFiles": [
-          "images/adventureMapObjects/Shrine_of_Magic_Thought.webp",
           "images/adventureMapObjects/Shrine_of_Magic_Thought_(HotA).webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Shrine3_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Shrine of Magic Thought",
@@ -1679,9 +1548,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Shrine_of_Magic_Thought_(water).webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Shrine_(water)_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Sign",
@@ -1691,9 +1558,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Sign.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Sign_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Sirens",
@@ -1727,9 +1592,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Spell_Scroll_artifact.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Spell_Scroll_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Spit",
@@ -1763,9 +1626,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Star_Axis.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Star_Axis_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Subterranean Gate",
@@ -1773,7 +1634,6 @@
         "description": "Teleports a hero to the nearest Subterranean Gate at the opposite layer. New appearances for a snow terrain and underworld layer were added in Horn of the Abyss.",
         "url": "https://heroes.thelazy.net/index.php/Subterranean_Gate",
         "imageFiles": [
-          "images/adventureMapObjects/Subterranean_Gate.webp",
           "images/adventureMapObjects/Subterranean_Gate_3in1_(HotA).webp"
         ],
         "visitingSchemeImageFiles": [
@@ -1882,11 +1742,9 @@
         "description": "An essential structure for the game, where a hero can find lots of ways to spend the time, money and resources.",
         "url": "https://heroes.thelazy.net/index.php/Town",
         "imageFiles": [
-          "images/adventureMapObjects/Towns_(9in1).webp",
           "images/adventureMapObjects/Towns_(11in1)_(HotA).webp"
         ],
         "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Town_(vs).png",
           "images/adventureMapObjects/Town_(HotA)_(vs).png"
         ]
       },
@@ -1932,9 +1790,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Treasure_Chest.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Treasure_Chest_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Tree of Knowledge",
@@ -1942,12 +1798,9 @@
         "description": "Increases the visiting hero's experience right to the next level once per game either for free, for 2000 Gold or for 10 Gem. (The free level-up cannot be rejected).",
         "url": "https://heroes.thelazy.net/index.php/Tree_of_Knowledge",
         "imageFiles": [
-          "images/adventureMapObjects/Tree_of_Knowledge.webp",
           "images/adventureMapObjects/Tree_of_Knowledge_(HotA).webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Tree_of_Knowledge_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "University",
@@ -1969,9 +1822,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Vial_of_Mana.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Vial_of_Mana_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Wagon",
@@ -1993,7 +1844,6 @@
         "description": "Enables visiting hero to buy:\nAmmo Cart for 1000 Gold,\nBallista for 1500 Gold\nFirst Aid Tent for 750 Gold.",
         "url": "https://heroes.thelazy.net/index.php/War_Machine_Factory",
         "imageFiles": [
-          "images/adventureMapObjects/War_Machine_Factory.webp",
           "images/adventureMapObjects/War_Machine_Factory_(HotA).webp"
         ],
         "visitingSchemeImageFiles": [
@@ -2140,9 +1990,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Watering_Place.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Watering_Place_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Whirlpool",
@@ -2164,9 +2012,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Windmill.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Windmill_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Witch Hut",
@@ -2176,9 +2022,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Witch_Hut.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Witch_Hut_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       },
       {
         "name": "Wolf Raider Picket",
@@ -2188,9 +2032,7 @@
         "imageFiles": [
           "images/adventureMapObjects/Wolf_Raider_Picket.webp"
         ],
-        "visitingSchemeImageFiles": [
-          "images/adventureMapObjects/Wolf_Raider_Picket_(vs).png"
-        ]
+        "visitingSchemeImageFiles": []
       }
     ]
   }

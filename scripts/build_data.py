@@ -60,17 +60,21 @@ def format_cost(cost):
     return re.sub(r"\d+", lambda m: f"{int(m[0]):,}", cost)
 
 
-def make_row(item, match_terms, details):
+def data_image(name, image_file):
+    """Return the path of a data image as the files in homm3.alfredui see it."""
+    if not (DATA_DIR / image_file).is_file():
+        raise ValueError(f"{name}: missing image {DATA_DIR / image_file}")
+    return f"../data/{image_file}"
+
+
+def make_row(item, match_terms, details, image_file=None):
     name = item["name"]
-    image = DATA_DIR / item["imageFile"]
-    if not image.is_file():
-        raise ValueError(f"{name}: missing image {image}")
+    image_src = data_image(name, image_file or item["imageFile"])
 
     match = " ".join(filter(None, [name, *match_terms]))
     if "'" in match:  # let "centaurs" find "Centaur's"
         match += " " + " ".join(w.replace("'", "") for w in match.split() if "'" in w)
 
-    image_src = f"../data/{item['imageFile']}"
     return {
         "image.image": {"type": "file", "src": image_src},
         "imageSrc": image_src,
@@ -131,6 +135,23 @@ def dwelling_row(item):
     return make_row(item, [item["town"], "dwelling", *unit_words], details)
 
 
+def map_object_row(item):
+    name = item["name"]
+    if not item["imageFiles"]:
+        raise ValueError(f"{name}: no image")
+    # Visiting schemes are images in the markdown, one per paragraph.
+    schemes = [f"![]({data_image(name, f)})" for f in item["visitingSchemeImageFiles"]]
+    details = "\n\n".join(
+        [
+            # The source breaks lines with "\n", which markdown would join into one line.
+            lines(*plain(name, item["description"]).splitlines()),
+            f"**Environment:** {plain(name, item['environment'])}",
+            *schemes,
+        ]
+    )
+    return make_row(item, [item["environment"]], details, item["imageFiles"][0])
+
+
 def load_items(file_name, key):
     return json.loads((DATA_DIR / file_name).read_text())[key]["items"]
 
@@ -138,6 +159,7 @@ def load_items(file_name, key):
 def main():
     artifacts = load_items("artifacts.json", "artifacts")
     dwellings = load_items("externalDwellings.json", "externalDwellings")
+    map_objects = load_items("adventureMapObjects.json", "adventureMapObjects")
 
     parts_by_set = {}
     for item in artifacts:
@@ -149,12 +171,14 @@ def main():
 
     rows = [artifact_row(item, parts_by_set) for item in artifacts]
     rows += [dwelling_row(item) for item in dwellings]
+    rows += [map_object_row(item) for item in map_objects]
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(
         "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n"
     )
     print(
-        f"Wrote {len(artifacts)} artifacts and {len(dwellings)} external dwellings"
+        f"Wrote {len(artifacts)} artifacts, {len(dwellings)} external dwellings"
+        f" and {len(map_objects)} adventure map objects"
         f" to {OUTPUT.relative_to(ROOT)}"
     )
 
