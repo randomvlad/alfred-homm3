@@ -1,0 +1,2197 @@
+{
+  "adventureMapObjects": {
+    "generatedOn": "2026-12-18T00:23:36+00:00",
+    "count": 180,
+    "items": [
+      {
+        "name": "Abandoned Mine",
+        "environment": "Land",
+        "description": "Guarded by 100-245 Troglodytes. After being released works as a random mine (except Sawmill). Up to 7 stacks of units can be left inside of it. Combat taking place in Abandoned Mine will always use subterranean terrain with all native terrain bonuses.",
+        "url": "https://heroes.thelazy.net/index.php/Abandoned_Mine",
+        "imageFiles": [
+          "images/adventureMapObjects/Abandoned_Mine_9in1.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Abandoned_Mine_(vs).png"
+        ]
+      },
+      {
+        "name": "Airship",
+        "environment": "Land",
+        "description": "Enables a hero fly over obstacles and water.",
+        "url": "https://heroes.thelazy.net/index.php/Airship",
+        "imageFiles": [
+          "images/adventureMapObjects/Airship.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Airship_(vs).png"
+        ]
+      },
+      {
+        "name": "Airship Yard",
+        "environment": "Land",
+        "description": "Allows players to build airships for the price of 5000 Gold and 20 Wood. Once flagged, can be used by just clicking.",
+        "url": "https://heroes.thelazy.net/index.php/Airship_Yard",
+        "imageFiles": [
+          "images/adventureMapObjects/Airship_Yard.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Airship_Yard_(vs).png"
+        ]
+      },
+      {
+        "name": "Alchemist's Lab",
+        "environment": "Land",
+        "description": "Produces +1 Mercury per day for a player when flagged. Up to 7 stacks of units can be left inside of it.",
+        "url": "https://heroes.thelazy.net/index.php/Alchemist%27s_Lab",
+        "imageFiles": [
+          "images/adventureMapObjects/Alchemist's_Lab.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Alchemist's_Lab_(vs).png"
+        ]
+      },
+      {
+        "name": "Altar of Mana",
+        "environment": "Water",
+        "description": "Water object where heroes may sacrifice creatures for spell points, up to 4x the normal cap. Each sacrificed creature gives (AI value)/80 mana points.\nNever guarded and can not be a part of an object group on random maps.",
+        "url": "https://heroes.thelazy.net/index.php/Altar_of_Mana",
+        "imageFiles": [
+          "images/adventureMapObjects/Altar_of_Mana.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Altar_of_Mana_(vs).png"
+        ]
+      },
+      {
+        "name": "Altar of Sacrifice",
+        "environment": "Land",
+        "description": "Allows hero to sacrifice artifacts and/or creatures for experience. Good alignment heroes can sacrifice only artifacts, evil alignment heroes only creatures and neutral heroes can sacrifice both.",
+        "url": "https://heroes.thelazy.net/index.php/Altar_of_Sacrifice",
+        "imageFiles": [
+          "images/adventureMapObjects/Altar_of_Sacrifice.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Altar_of_Sacrifice_(vs).png"
+        ]
+      },
+      {
+        "name": "Ancient Altar",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n100% : Haspid x25 for a Horn of the Abyss",
+        "url": "https://heroes.thelazy.net/index.php/Ancient_Altar",
+        "imageFiles": [
+          "images/adventureMapObjects/Ancient_Altar.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Ancient_Altar_(vs).png"
+        ]
+      },
+      {
+        "name": "Ancient Lamp",
+        "environment": "Land",
+        "description": "Allows to recruit 4-7 Master Genies. Disappears after all the units are bought.\nDoes not appear on random maps unless it is enabled in the template settings.",
+        "url": "https://heroes.thelazy.net/index.php/Ancient_Lamp",
+        "imageFiles": [
+          "images/adventureMapObjects/Ancient_Lamp.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Ancient_Lamp_(vs).png"
+        ]
+      },
+      {
+        "name": "Anti-magic Garrison",
+        "environment": "Land",
+        "description": "Can withhold up to seven different stacks of creatures. The garrison prevents all spellcasting during combat and in the visiting square. Anti-Magic Garrisons can be aligned both horizontally or vertically.",
+        "url": "https://heroes.thelazy.net/index.php/Anti-magic_Garrison",
+        "imageFiles": [
+          "images/adventureMapObjects/Anti-Magic_Garrison_(horizontal).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Garrison_(horizontal)_(vs).png",
+          "images/adventureMapObjects/Garrison_(vertical)_(vs).png"
+        ]
+      },
+      {
+        "name": "Arena",
+        "environment": "Land",
+        "description": "When visited, offers once for every hero to increase either their attack or defense skill by 2.",
+        "url": "https://heroes.thelazy.net/index.php/Arena",
+        "imageFiles": [
+          "images/adventureMapObjects/Arena.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Arena_(vs).png"
+        ]
+      },
+      {
+        "name": "Artifact",
+        "environment": "Land",
+        "description": "Can be collected by a hero and equipped for various bonuses.",
+        "url": "https://heroes.thelazy.net/index.php/Artifact",
+        "imageFiles": [
+          "images/adventureMapObjects/Armor_of_Wonder_artifact.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Artifact_(vs).png"
+        ]
+      },
+      {
+        "name": "Beholders' Sanctuary",
+        "environment": "Water",
+        "description": "A water creature bank guarded by:\n30% : Beholder x50 for 3000 Gold, Minor Artifact\n30% : Beholder x75 for 5000 Gold, Minor Artifact\n30% : Beholder x100 for 6000 Gold, Major Artifact\n10% : Beholder x150 for 9000 Gold, Major Artifact\n50% probability for 1/5 of the guards to be Evil Eyes.",
+        "url": "https://heroes.thelazy.net/index.php/Beholders%27_Sanctuary",
+        "imageFiles": [
+          "images/adventureMapObjects/Beholders'_Sanctuary.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Beholders'_Sanctuary_(vs).png"
+        ]
+      },
+      {
+        "name": "Black Market",
+        "environment": "Land",
+        "description": "Enables visiting hero to buy artifacts for 2.5x the basic price. Each Black Market generates a random set of 3x Treasure Artifact, 3x Minor Artifact and 1x Major Artifact. Once for a game.",
+        "url": "https://heroes.thelazy.net/index.php/Black_Market",
+        "imageFiles": [
+          "images/adventureMapObjects/Black_Market.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Black_Market_(vs).png"
+        ]
+      },
+      {
+        "name": "Black Tower",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Green Dragon x1 for 2000 Gold, Minor Artifact\n30% : Red Dragon x1 for 2250 Gold, Minor Artifact\n30% : Gold Dragon x1 for 3500 Gold, Minor Artifact\n10% : Black Dragon x1 for 3750 Gold, Minor Artifact",
+        "url": "https://heroes.thelazy.net/index.php/Black_Tower",
+        "imageFiles": [
+          "images/adventureMapObjects/Black_Tower_3in1.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Black_Tower_(vs).png"
+        ]
+      },
+      {
+        "name": "Boat",
+        "environment": "Water",
+        "description": "Enables a hero to move over water tiles.",
+        "url": "https://heroes.thelazy.net/index.php/Boat",
+        "imageFiles": [
+          "images/adventureMapObjects/Boat_Summon-Necropolis-Conflux.webp",
+          "images/adventureMapObjects/Boat_Summon-Necropolis-Conflux_Move_Down-Right.webp",
+          "images/adventureMapObjects/Boat_Shipyard-Castle.webp",
+          "images/adventureMapObjects/Boat_Shipyard-Castle_Move_Down-Right.webp",
+          "images/adventureMapObjects/Boat_Fortress.webp",
+          "images/adventureMapObjects/Boat_Fortress_Move_Down-Right.webp",
+          "images/adventureMapObjects/Boat_Castle_(HotA).webp",
+          "images/adventureMapObjects/Boat_Fortress_(HotA).webp",
+          "images/adventureMapObjects/Boat_Shipyard_(HotA).webp",
+          "images/adventureMapObjects/Boat_Shipyard_(HotA)_Move_Down-Right.webp",
+          "images/adventureMapObjects/Boat_Conflux_(HotA).webp",
+          "images/adventureMapObjects/Boat_Conflux_(HotA)_Move_Down-Right.webp",
+          "images/adventureMapObjects/Boat_Cove.webp",
+          "images/adventureMapObjects/Boat_Cove_Move_Down-Right.webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Border Gate",
+        "environment": "Land",
+        "description": "Cannot be passed unless one of the player's heroes have visited a Keymaster's Tent with the associated color.",
+        "url": "https://heroes.thelazy.net/index.php/Border_Gate",
+        "imageFiles": [
+          "images/adventureMapObjects/Border_Gate_(8in1).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Border_Gate_(vs).png"
+        ]
+      },
+      {
+        "name": "Border Gate",
+        "environment": "Water",
+        "description": "Cannot be passed unless one of the player's heroes have visited a Keymaster's Tent with the associated color.",
+        "url": "https://heroes.thelazy.net/index.php/Border_Gate",
+        "imageFiles": [
+          "images/adventureMapObjects/Border_Gate_8in1_water.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Border_Gate_(water)_(vs).png"
+        ]
+      },
+      {
+        "name": "Border Guard",
+        "environment": "Land",
+        "description": "Cannot be passed unless one of the player's heroes have visited a Keymaster's Tent with the associated color. Disappears after being visited when this condition is fulfilled.",
+        "url": "https://heroes.thelazy.net/index.php/Border_Guard",
+        "imageFiles": [
+          "images/adventureMapObjects/Border_Guard_(8in1).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Border_Guard_(vs).png"
+        ]
+      },
+      {
+        "name": "Border Guard",
+        "environment": "Water",
+        "description": "Cannot be passed unless one of the player's heroes have visited a Keymaster's Tent with the associated color. Disappears after being visited when this condition is fulfilled.",
+        "url": "https://heroes.thelazy.net/index.php/Border_Guard",
+        "imageFiles": [
+          "images/adventureMapObjects/Border_Guard_(water)_8in1.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Border_Guard_(water)_(vs).png"
+        ]
+      },
+      {
+        "name": "Buoy",
+        "environment": "Water",
+        "description": "Gives the visiting hero +1 morale for the next battle.",
+        "url": "https://heroes.thelazy.net/index.php/Buoy",
+        "imageFiles": [
+          "images/adventureMapObjects/Buoy.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Buoy_(vs).png"
+        ]
+      },
+      {
+        "name": "Campfire",
+        "environment": "Land",
+        "description": "Gives the player between 400–600 Gold and 4–6 other resources. Disappears after the visit.",
+        "url": "https://heroes.thelazy.net/index.php/Campfire",
+        "imageFiles": [
+          "images/adventureMapObjects/Campfire.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Campfire_(vs).png"
+        ]
+      },
+      {
+        "name": "Cannon Yard",
+        "environment": "Land",
+        "description": "Allows to buy a Cannon for 3000 Gold.",
+        "url": "https://heroes.thelazy.net/index.php/Cannon_Yard",
+        "imageFiles": [
+          "images/adventureMapObjects/Cannon_Yard.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Cannon_Yard_(vs).png"
+        ]
+      },
+      {
+        "name": "Cartographer",
+        "environment": "Land",
+        "description": "Reveal all the land tiles for a cost of 10,000 Gold.",
+        "url": "https://heroes.thelazy.net/index.php/Cartographer",
+        "imageFiles": [
+          "images/adventureMapObjects/Cartographer.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Cartographer_(vs).png"
+        ]
+      },
+      {
+        "name": "Cartographer",
+        "environment": "Water",
+        "description": "Reveal all the water tiles for a cost of 10,000 Gold.",
+        "url": "https://heroes.thelazy.net/index.php/Cartographer",
+        "imageFiles": [
+          "images/adventureMapObjects/Cartographer_(water).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Cartographer_(water)_(HotA)_(vs).png"
+        ]
+      },
+      {
+        "name": "Cartographer",
+        "environment": "Subterranean",
+        "description": "Reveal all the subterranean tiles for a cost of 10,000 Gold.",
+        "url": "https://heroes.thelazy.net/index.php/Cartographer",
+        "imageFiles": [
+          "images/adventureMapObjects/Cartographer_(subterranean).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Cartographer_(subterranean)_(vs).png"
+        ]
+      },
+      {
+        "name": "Churchyard",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n100% : Zombie x90 for 2500 Gold, Minor Artifact\nVisiting a previously plundered Churchyard inflicts a -1 penalty to morale.",
+        "url": "https://heroes.thelazy.net/index.php/Churchyard",
+        "imageFiles": [
+          "images/adventureMapObjects/Churchyard_3in1.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Churchyard_(vs).png"
+        ]
+      },
+      {
+        "name": "Colosseum of the Magi",
+        "environment": "Land",
+        "description": "When visited, offers once for every hero to increase either their spell power or knowledge by 2.",
+        "url": "https://heroes.thelazy.net/index.php/Colosseum_of_the_Magi",
+        "imageFiles": [
+          "images/adventureMapObjects/Colosseum_of_the_Magi.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Colosseum_of_the_Magi_(vs).png"
+        ]
+      },
+      {
+        "name": "Corpse",
+        "environment": "Land",
+        "description": "Gives the first visiting hero:\n80% : nothing\n20% : Treasure Artifact or Minor Artifact",
+        "url": "https://heroes.thelazy.net/index.php/Corpse",
+        "imageFiles": [
+          "images/adventureMapObjects/Corpse.webp",
+          "images/adventureMapObjects/Corpse2_(sand).webp",
+          "images/adventureMapObjects/Corpse3_(sand).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Corpse_(vs).png",
+          "images/adventureMapObjects/Corpse2_(sand)_(vs).png",
+          "images/adventureMapObjects/Corpse3_(sand)_(vs).png"
+        ]
+      },
+      {
+        "name": "Cover of Darkness",
+        "environment": "Land",
+        "description": "Creates a 20 tiles-radius shroud for non-allied players when visited.",
+        "url": "https://heroes.thelazy.net/index.php/Cover_of_Darkness_(Adventure_Map)",
+        "imageFiles": [
+          "images/adventureMapObjects/Cover_of_Darkness.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Cover_of_Darkness_(vs).png"
+        ]
+      },
+      {
+        "name": "Crypt",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Skeleton x30, Walking Dead x20 for 1500 Gold\n30% : Skeleton x25, Walking Dead x20, Wight x5 for 2000 Gold\n30% : Skeleton x20, Walking Dead x20, Wight x10, Vampire x5 for 2500 Gold, Treasure Artifact\n10% : Skeleton x20, Walking Dead x20, Wight x10, Vampire x10 for 5000 Gold, Treasure Artifact\nWhen visited after the guards have been defeated decreases the hero's morale by 1 for the next battle.",
+        "url": "https://heroes.thelazy.net/index.php/Crypt",
+        "imageFiles": [
+          "images/adventureMapObjects/Crypt.webp",
+          "images/adventureMapObjects/Crypt_3in1.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Crypt_(vs).png"
+        ]
+      },
+      {
+        "name": "Crystal Cavern",
+        "environment": "Land",
+        "description": "Produces +1 Crystal per day for a player when flagged. Up to 7 stacks of units can be left inside of it. Combat taking place in it will always use subterranean terrain with all native terrain bonuses.",
+        "url": "https://heroes.thelazy.net/index.php/Crystal_Cavern",
+        "imageFiles": [
+          "images/adventureMapObjects/Crystal_Cavern.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Crystal_Cavern_(vs).png"
+        ]
+      },
+      {
+        "name": "Cyclops Stockpile",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Cyclops x20 for x4 of all resources except Gold\n30% : Cyclops x30 for x6 of all resources except Gold\n30% : Cyclops x40 for x8 of all resources except Gold\n10% : Cyclops x50 for x10 of all resources except Gold\n50% probability for 1/5 of the guards to be Cyclops Kings.",
+        "url": "https://heroes.thelazy.net/index.php/Cyclops_Stockpile",
+        "imageFiles": [
+          "images/adventureMapObjects/Cyclops_Stockpile.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Cyclops_Stockpile_(vs).png"
+        ]
+      },
+      {
+        "name": "Den of Thieves",
+        "environment": "Land",
+        "description": "Shows full information on the relative strength of all the players (equivalent to 5 towns with a tavern).",
+        "url": "https://heroes.thelazy.net/index.php/Den_of_Thieves",
+        "imageFiles": [
+          "images/adventureMapObjects/Den_of_Thieves.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Den_of_Thieves_(vs).png"
+        ]
+      },
+      {
+        "name": "Derelict Ship",
+        "environment": "Water",
+        "description": "A creature bank guarded by:\n30% : Water Elemental x20 for 3000 Gold\n30% : Water Elemental x30 for 3000 Gold, Treasure Artifact\n30% : Water Elemental x40 for 4000 Gold, Treasure Artifact\n10% : Water Elemental x60 for 6000 Gold, Minor Artifact\nWhen visited after the guards have been defeated decreases the hero's morale by 1 for the next battle.",
+        "url": "https://heroes.thelazy.net/index.php/Derelict_Ship",
+        "imageFiles": [
+          "images/adventureMapObjects/Derelict_Ship.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Derelict_Ship_(vs).png"
+        ]
+      },
+      {
+        "name": "Derrick",
+        "environment": "Land",
+        "description": "Gives a visiting hero 500 Gold at the first week of the first month and 1000 Gold at the rest of the game once per week.",
+        "url": "https://heroes.thelazy.net/index.php/Derrick",
+        "imageFiles": [
+          "images/adventureMapObjects/Derrick.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Derrick_(vs).png"
+        ]
+      },
+      {
+        "name": "Dragon Fly Hive",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Dragon Fly x30 for Wyvern x4\n30% : Dragon Fly x45 for Wyvern x6\n30% : Dragon Fly x60 for Wyvern x8\n10% : Dragon Fly x90 for Wyvern x12",
+        "url": "https://heroes.thelazy.net/index.php/Dragon_Fly_Hive",
+        "imageFiles": [
+          "images/adventureMapObjects/Dragon_Fly_Hive.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Dragon_Fly_Hive_(vs).png"
+        ]
+      },
+      {
+        "name": "Dragon Utopia",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Green Dragon x8, Red Dragon x5, Gold Dragon x2, Black Dragon x1 for 20000 Gold, 1x Treasure Artifact, 1x Minor Artifact, 1x Major Artifact and 1x Relic Artifact\n30% : Green Dragon x8, Red Dragon x6, Gold Dragon x3, Black Dragon x2 for 30000 Gold, 1x Minor Artifact, 1x Major Artifact and 2x Relic Artifact\n30% : Green Dragon x8, Red Dragon x6, Gold Dragon x4, Black Dragon x3 for 40000 Gold, 1x Major Artifact and 3x Relic Artifact\n10% : Green Dragon x8, Red Dragon x7, Gold Dragon x6, Black Dragon x5 for 50000 Gold and 4x Relic Artifact",
+        "url": "https://heroes.thelazy.net/index.php/Dragon_Utopia",
+        "imageFiles": [
+          "images/adventureMapObjects/Dragon_Utopia.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Dragon_Utopia_(vs).png"
+        ]
+      },
+      {
+        "name": "Dwarven Treasury",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Dwarf x50 for 2500 Gold and 2 Crystal\n30% : Dwarf x75 for 4000 Gold and 3 Crystal\n30% : Dwarf x100 for 5000 Gold and 5 Crystal\n10% : Dwarf x150 for 7500 Gold and 10 Crystal\n50% probability for 1/5 of the guards to be Battle Dwarves.",
+        "url": "https://heroes.thelazy.net/index.php/Dwarven_Treasury",
+        "imageFiles": [
+          "images/adventureMapObjects/Dwarven_Treasury.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Dwarven_Treasury_(vs).png"
+        ]
+      },
+      {
+        "name": "Experimental Shop",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Steel Golem x25 for Giant x1\n30% : Steel Golem x50 for Giant x2\n30% : Steel Golem x75 for Giant x3\n10% : Steel Golem x100 for Giant x4",
+        "url": "https://heroes.thelazy.net/index.php/Experimental_Shop",
+        "imageFiles": [
+          "images/adventureMapObjects/Experimental_Shop_2in1.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Experimental_Shop_(vs).png"
+        ]
+      },
+      {
+        "name": "Eye of the Magi",
+        "environment": "Land",
+        "description": "Illuminates shrouded areas for players whose heroes visit a Hut of the Magi (unless there are not any heroes standing at the Eye of the Magi's placing tile).",
+        "url": "https://heroes.thelazy.net/index.php/Eye_of_the_Magi",
+        "imageFiles": [
+          "images/adventureMapObjects/Eye_of_the_Magi.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Eye_of_the_Magi_(vs).png"
+        ]
+      },
+      {
+        "name": "Faerie Ring",
+        "environment": "Land",
+        "description": "Gives a visiting hero +1 to luck for the next battle.",
+        "url": "https://heroes.thelazy.net/index.php/Faerie_Ring",
+        "imageFiles": [
+          "images/adventureMapObjects/Faerie_Ring.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Faerie_Ring_(vs).png"
+        ]
+      },
+      {
+        "name": "Flotsam",
+        "environment": "Water",
+        "description": "An ocean object which can provide:\n25% : nothing\n25% : 5 Wood\n25% : 5 Wood and 200 Gold\n25% : 10 Wood and 500 Gold\nDisappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Flotsam",
+        "imageFiles": [
+          "images/adventureMapObjects/Flotsam.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Flotsam_(vs).png"
+        ]
+      },
+      {
+        "name": "Fountain of Fortune",
+        "environment": "Land",
+        "description": "Gives a random amount (from -1 to +3) of luck for the visiting hero until next battle. The effect changes randomly in the first day of every week.",
+        "url": "https://heroes.thelazy.net/index.php/Fountain_of_Fortune_(adventure_map)",
+        "imageFiles": [
+          "images/adventureMapObjects/Fountain_of_Fortune.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Fountain_of_Fortune_(vs).png"
+        ]
+      },
+      {
+        "name": "Fountain of Youth",
+        "environment": "Land",
+        "description": "Gives visiting heroes +400 movement points until the end of the day, and +1 to morale for the next battle.",
+        "url": "https://heroes.thelazy.net/index.php/Fountain_of_Youth",
+        "imageFiles": [
+          "images/adventureMapObjects/Fountain_of_Youth.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Fountain_of_Youth_(vs).png"
+        ]
+      },
+      {
+        "name": "Fountain of Youth",
+        "environment": "Water",
+        "description": "Gives visiting heroes +400 movement points until the end of the day, and +1 to morale for the next battle.",
+        "url": "https://heroes.thelazy.net/index.php/Fountain_of_Youth",
+        "imageFiles": [
+          "images/adventureMapObjects/Fountain_of_Youth_(water).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Fountain_of_Youth_(water)_(vs).png"
+        ]
+      },
+      {
+        "name": "Freelancer's Guild",
+        "environment": "Land",
+        "description": "External analog of a Stronghold town's building. Visiting hero is able to sell creatures for resources here for the 70% of their cost (equivalent to 5 towns with marketplaces). Only the price of the creature in gold is taken into account, wood and ore have values of 250 gold per piece, magic resources have a value of 500 gold per piece (both rounded down).",
+        "url": "https://heroes.thelazy.net/index.php/Freelancer%27s_Guild",
+        "imageFiles": [
+          "images/adventureMapObjects/Freelancer's_Guild.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Freelancer's_Guild_(vs).png"
+        ]
+      },
+      {
+        "name": "Garden of Revelation",
+        "environment": "Land",
+        "description": "Gives a visiting hero +1 to knowledge skill upon his first visit.",
+        "url": "https://heroes.thelazy.net/index.php/Garden_of_Revelation",
+        "imageFiles": [
+          "images/adventureMapObjects/Garden_of_Revelation.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Garden_of_Revelation_(vs).png"
+        ]
+      },
+      {
+        "name": "Garrison",
+        "environment": "Land",
+        "description": "Can withhold up to seven different stacks of creatures. Garrisons can be aligned both horizontally or vertically.",
+        "url": "https://heroes.thelazy.net/index.php/Garrison",
+        "imageFiles": [
+          "images/adventureMapObjects/Garrison_(horizontal).webp",
+          "images/adventureMapObjects/Garrison_4in1_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Garrison_(horizontal)_(vs).png",
+          "images/adventureMapObjects/Garrison_(vertical)_(vs).png",
+          "images/adventureMapObjects/Garrison2_(vs).png",
+          "images/adventureMapObjects/Garrison2_(v)_(vs).png"
+        ]
+      },
+      {
+        "name": "Garrison",
+        "environment": "Water",
+        "description": "Can withhold up to seven different stacks of creatures. Garrisons can be aligned both horizontally or vertically.",
+        "url": "https://heroes.thelazy.net/index.php/Garrison",
+        "imageFiles": [
+          "images/adventureMapObjects/Garrison_water.webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Gazebo",
+        "environment": "Land",
+        "description": "A visiting hero receives 2000 experience for 1000 Gold.",
+        "url": "https://heroes.thelazy.net/index.php/Gazebo",
+        "imageFiles": [
+          "images/adventureMapObjects/Gazebo.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Gazebo_(vs).png"
+        ]
+      },
+      {
+        "name": "Gem Pond",
+        "environment": "Land",
+        "description": "Produces +1 Gem per day for a player when flagged. Up to 7 stacks of units can be left inside of it.",
+        "url": "https://heroes.thelazy.net/index.php/Gem_Pond",
+        "imageFiles": [
+          "images/adventureMapObjects/Gem_Pond.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Gem_Pond_(vs).png"
+        ]
+      },
+      {
+        "name": "Gold Mine",
+        "environment": "Land",
+        "description": "Produces +1000 Gold per day for a player when flagged. Up to 7 stacks of units can be left inside of it. Combat taking place in it will always use subterranean terrain with all native terrain bonuses.",
+        "url": "https://heroes.thelazy.net/index.php/Gold_Mine",
+        "imageFiles": [
+          "images/adventureMapObjects/Gold_Mine.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Gold_Mine_(vs).png"
+        ]
+      },
+      {
+        "name": "Grave",
+        "environment": "Land",
+        "description": "When dug up, it yields 500-1000-1500-2000...5000 Gold, a random Treasure Artifact or Minor Artifact, and gives -3 to morale until the next battle. Turns into a hole after being dug up.",
+        "url": "https://heroes.thelazy.net/index.php/Grave",
+        "imageFiles": [
+          "images/adventureMapObjects/Grave.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Grave_(vs).png"
+        ]
+      },
+      {
+        "name": "Griffin Conservatory",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Griffin x50 for Angel x1\n30% : Griffin x100 for Angel x2\n30% : Griffin x150 for Angel x3\n10% : Griffin x200 for Angel x4\n50% probability for 1/5 of the guards to be Royal Griffins.",
+        "url": "https://heroes.thelazy.net/index.php/Griffin_Conservatory",
+        "imageFiles": [
+          "images/adventureMapObjects/Griffin_Conservatory.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Griffin_Conservatory_(vs).png"
+        ]
+      },
+      {
+        "name": "Hermit's Shack",
+        "environment": "Land",
+        "description": "Improves a random secondary skill of the visiting hero.",
+        "url": "https://heroes.thelazy.net/index.php/Hermit%27s_Shack",
+        "imageFiles": [
+          "images/adventureMapObjects/Hermit's_Shack.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Hermit's_Shack_(vs).png"
+        ]
+      },
+      {
+        "name": "Hero Camp",
+        "environment": "Land",
+        "description": "A \"loot\" object that will reward you with a random hero. Disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Hero_Camp",
+        "imageFiles": [
+          "images/adventureMapObjects/Hero_Camp.webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Hill Fort",
+        "environment": "Land",
+        "description": "Allows a hero to upgrade creatures of 1-5 levels for the double price. (The old Hill Fort is not generated on random maps by default anymore).",
+        "url": "https://heroes.thelazy.net/index.php/Hill_Fort_(New)",
+        "imageFiles": [
+          "images/adventureMapObjects/Hill_Fort_(HotA)_10in1.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/New_Hill_Fort_(vs).png"
+        ]
+      },
+      {
+        "name": "Hut of the Magi",
+        "environment": "Land",
+        "description": "Reveals an area with the radius of 10 tiles around all \"Eye of the Magi\" objects on the adventure map.",
+        "url": "https://heroes.thelazy.net/index.php/Hut_of_the_Magi",
+        "imageFiles": [
+          "images/adventureMapObjects/Hut_of_the_Magi.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Hut_of_the_Magi_(vs).png"
+        ]
+      },
+      {
+        "name": "Idol of Fortune",
+        "environment": "Land",
+        "description": "Gives +1 to morale on even days and +1 to luck on odd days. On day seven it gives +1 to both.",
+        "url": "https://heroes.thelazy.net/index.php/Idol_of_Fortune",
+        "imageFiles": [
+          "images/adventureMapObjects/Idol_of_Fortune.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Idol_of_Fortune_(vs).png"
+        ]
+      },
+      {
+        "name": "Imp Cache",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Imp x100 for 1000 Gold and 2 Mercury;\n30% : Imp x150 for 1500 Gold and 3 Mercury;\n30% : Imp x200 for 2000 Gold and 4 Mercury;\n10% : Imp x300 for 3000 Gold and 6 Mercury.\n50% probability for 1/5 of the guards to be Familiars.",
+        "url": "https://heroes.thelazy.net/index.php/Imp_Cache",
+        "imageFiles": [
+          "images/adventureMapObjects/Imp_Cache.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Imp_Cache_(vs).png"
+        ]
+      },
+      {
+        "name": "Ivory Tower",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Arch Mage x35 for Enchanter x3\n30% : Arch Mage x50 for Enchanter x6\n30% : Arch Mage x65 for Enchanter x9\n10% : Arch Mage x80 for Enchanter x12\nDoes not appear on random maps unless it is enabled in the template settings.",
+        "url": "https://heroes.thelazy.net/index.php/Ivory_Tower",
+        "imageFiles": [
+          "images/adventureMapObjects/Ivory_Tower_2in1.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Ivory_Tower_(sand)_(vs).png"
+        ]
+      },
+      {
+        "name": "Jetsam",
+        "environment": "Water",
+        "description": "Water object which gives:\n25% : nothing\n25% : 5 Ore\n25% : 5 Ore and 200 Gold\n25% : 10 Ore and 500 Gold\nDisappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Jetsam",
+        "imageFiles": [
+          "images/adventureMapObjects/Jetsam.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Jetsam_(vs).png"
+        ]
+      },
+      {
+        "name": "Junkman",
+        "environment": "Land",
+        "description": "Allows selling artifacts at the efficiency of 7 marketplaces (i.e. for the half of base cost). Does not accept Spell Scrolls.",
+        "url": "https://heroes.thelazy.net/index.php/Junkman",
+        "imageFiles": [
+          "images/adventureMapObjects/Junkman.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Junkman_(vs).png"
+        ]
+      },
+      {
+        "name": "Keymaster's Tent",
+        "environment": "Land",
+        "description": "Allows after being visited by player's heroes to pass through Border Guards and Border Gates with associated colors.",
+        "url": "https://heroes.thelazy.net/index.php/Keymaster%27s_Tent",
+        "imageFiles": [
+          "images/adventureMapObjects/Keymaster's_Tent_(8in1).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Keymaster's_Tent_(vs).png"
+        ]
+      },
+      {
+        "name": "Lean To",
+        "environment": "Land",
+        "description": "Gives the first visiting hero 1–5 units of resources other than gold.",
+        "url": "https://heroes.thelazy.net/index.php/Lean_To",
+        "imageFiles": [
+          "images/adventureMapObjects/Lean_To.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Lean_To_(vs).png"
+        ]
+      },
+      {
+        "name": "Learning Stone",
+        "environment": "Land",
+        "description": "Gives visiting heroes +1000 experience upon their first visit.",
+        "url": "https://heroes.thelazy.net/index.php/Learning_Stone",
+        "imageFiles": [
+          "images/adventureMapObjects/Learning_Stone.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Learning_Stone_(vs).png"
+        ]
+      },
+      {
+        "name": "Library of Enlightenment",
+        "environment": "Land",
+        "description": "Increases all four primary skills of visiting heroes by +2 if they have reached level 10 (8/6/4 with Basic/Advanced/Expert Diplomacy secondary skill.",
+        "url": "https://heroes.thelazy.net/index.php/Library_of_Enlightenment",
+        "imageFiles": [
+          "images/adventureMapObjects/Library_of_Enlightenment.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Library_of_Enlightenment_(vs).png"
+        ]
+      },
+      {
+        "name": "Lighthouse",
+        "environment": "Land",
+        "description": "A flaggable adventure map object that increases daily movement on water by 500 movement points per each flagged Lighthouse for all allied heroes.",
+        "url": "https://heroes.thelazy.net/index.php/Lighthouse",
+        "imageFiles": [
+          "images/adventureMapObjects/Lighthouse.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Lighthouse_(vs).png"
+        ]
+      },
+      {
+        "name": "Magic Spring",
+        "environment": "Land",
+        "description": "Doubles the maximum spell points of a visiting hero and revives them to the new maximum value. Has two independent active tiles, each one of them only works once a week.\nNever guarded and can not be a part of an object group on random maps.",
+        "url": "https://heroes.thelazy.net/index.php/Magic_Spring",
+        "imageFiles": [
+          "images/adventureMapObjects/Magic_Spring.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Magic_Spring_(vs).png"
+        ]
+      },
+      {
+        "name": "Magic Well",
+        "environment": "Land",
+        "description": "A hero can restore 100% of mana reserves here once per turn.",
+        "url": "https://heroes.thelazy.net/index.php/Magic_Well",
+        "imageFiles": [
+          "images/adventureMapObjects/Magic_Well.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Magic_Well_(vs).png"
+        ]
+      },
+      {
+        "name": "Mansion",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Vampire Lord x40 for 2500 Gold, Mercury Sulfur Crystal Gem x 2 and Major Artifact\n30% : Vampire Lord x60 for 5000 Gold, Mercury Sulfur Crystal Gem x 3 and Major Artifact\n30% : Vampire Lord x80 for 7500 Gold, Mercury Sulfur Crystal Gem x 4 and Major Artifact\n10% : Vampire Lord x100 for 10000 Gold, Mercury Sulfur Crystal Gem x 5 and Major Artifact",
+        "url": "https://heroes.thelazy.net/index.php/Mansion",
+        "imageFiles": [
+          "images/adventureMapObjects/Mansion.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Mansion_(vs).png"
+        ]
+      },
+      {
+        "name": "Market of Time",
+        "environment": "Land",
+        "description": "Can be found on some of the maps made with the early version of The Restoration of Erathia. It appears to have no function.",
+        "url": "https://heroes.thelazy.net/index.php/Market_of_Time",
+        "imageFiles": [
+          "images/adventureMapObjects/Market_of_Time.webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Marletto Tower",
+        "environment": "Land",
+        "description": "Gives all visiting heroes +1 to defense skill upon their first visit.",
+        "url": "https://heroes.thelazy.net/index.php/Marletto_Tower",
+        "imageFiles": [
+          "images/adventureMapObjects/Marletto_Tower.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Marletto_Tower_(vs).png"
+        ]
+      },
+      {
+        "name": "Medusa Stores",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Medusa x20 for 2000 Gold and 5 Sulfur\n30% : Medusa x30 for 3000 Gold and 6 Sulfur\n30% : Medusa x40 for 4000 Gold and 8 Sulfur\n10% : Medusa x50 for 5000 Gold and 10 Sulfur\n50% probability for 1/5 of the guards to be Medusa Queens.",
+        "url": "https://heroes.thelazy.net/index.php/Medusa_Stores",
+        "imageFiles": [
+          "images/adventureMapObjects/Medusa_Stores.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Medusa_Stores_(vs).png"
+        ]
+      },
+      {
+        "name": "Mercenary Camp",
+        "environment": "Land",
+        "description": "Gives all visiting heroes +1 to attack skill upon their first visit.",
+        "url": "https://heroes.thelazy.net/index.php/Mercenary_Camp",
+        "imageFiles": [
+          "images/adventureMapObjects/Mercenary_Camp.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Mercenary_Camp_(vs).png"
+        ]
+      },
+      {
+        "name": "Mermaids",
+        "environment": "Water",
+        "description": "Give +1 luck for the next battle.",
+        "url": "https://heroes.thelazy.net/index.php/Mermaids",
+        "imageFiles": [
+          "images/adventureMapObjects/Mermaids.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Mermaids_(vs).png",
+          "images/adventureMapObjects/Mermaids_(HotA)_(vs).png"
+        ]
+      },
+      {
+        "name": "Mineral Spring",
+        "environment": "Land",
+        "description": "A hero receives +1 luck for the next battle and +600 movement points until the end of the day.",
+        "url": "https://heroes.thelazy.net/index.php/Mineral_Spring",
+        "imageFiles": [
+          "images/adventureMapObjects/Mineral_Spring.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Mineral_Spring_(vs).png"
+        ]
+      },
+      {
+        "name": "Monolith One Way Entrance",
+        "environment": "Land",
+        "description": "Teleports a hero to the exit monolith of the same type.",
+        "url": "https://heroes.thelazy.net/index.php/Monolith_One_Way_Entrance",
+        "imageFiles": [
+          "images/adventureMapObjects/Monolith_One_Way_Entrance1.webp",
+          "images/adventureMapObjects/Monolith_One_Way_Entrance5.webp",
+          "images/adventureMapObjects/Chartreuse_Monolith_One_Way_Entrance.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Monolith_One_Way_(vs).png",
+          "images/adventureMapObjects/Monolith_One_Way_2_(vs).png",
+          "images/adventureMapObjects/Monolith_One_Way_Entrance_(vs).png"
+        ]
+      },
+      {
+        "name": "Monolith One Way Exit",
+        "environment": "Land",
+        "description": "Can be occupied by a hero to prevent a teleport of another hero of the same color to this exit.",
+        "url": "https://heroes.thelazy.net/index.php/Monolith_One_Way_Exit",
+        "imageFiles": [
+          "images/adventureMapObjects/Monolith_One_Way_Exit1.webp",
+          "images/adventureMapObjects/Monolith_One_Way_Exit5.webp",
+          "images/adventureMapObjects/Chartreuse_Monolith_One_Way_Exit.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Monolith_One_Way_(vs).png",
+          "images/adventureMapObjects/Monolith_One_Way_2_(vs).png",
+          "images/adventureMapObjects/Monolith_One_Way_Entrance_(vs).png"
+        ]
+      },
+      {
+        "name": "Monolith Two Way",
+        "environment": "Land",
+        "description": "Teleports a hero to the monolith of the same type. Can be occupied by a hero to prevent a teleport of another hero of the same color to this monolith.",
+        "url": "https://heroes.thelazy.net/index.php/Monolith_Two_Way",
+        "imageFiles": [
+          "images/adventureMapObjects/Monolith_Two_Way1.webp",
+          "images/adventureMapObjects/Monolith_Two_Way5.webp",
+          "images/adventureMapObjects/Turquoise_Two_Way_Monolith.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Monolith_Two_Way_(vs).png",
+          "images/adventureMapObjects/Monolith_Two_Way_2_(vs).png",
+          "images/adventureMapObjects/Two_Way_Monolith_(vs).png"
+        ]
+      },
+      {
+        "name": "Mystical Garden",
+        "environment": "Land",
+        "description": "Brings 500 Gold or 5 Gem to a visiting hero once a week.",
+        "url": "https://heroes.thelazy.net/index.php/Mystical_Garden",
+        "imageFiles": [
+          "images/adventureMapObjects/Mystical_Garden.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Mystical_Garden_(vs).png"
+        ]
+      },
+      {
+        "name": "Naga Bank",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Naga x10 for 4000 Gold and 8 Gem\n30% : Naga x15 for 6000 Gold and 12 Gem\n30% : Naga x20 for 8000 Gold and 16 Gem\n10% : Naga x30 for 12000 Gold and 24 Gem\n50% probability for 1/5 of the guards to be Naga Queens.",
+        "url": "https://heroes.thelazy.net/index.php/Naga_Bank",
+        "imageFiles": [
+          "images/adventureMapObjects/Naga_Bank.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Naga_Bank_(vs).png"
+        ]
+      },
+      {
+        "name": "Oasis",
+        "environment": "Land",
+        "description": "Gives a visiting hero +800 movement points until the end of the day and +1 to morale for the next battle. Can be revisited after a battle at the same day.\nNever guarded and can not be a part of an object group on random maps.",
+        "url": "https://heroes.thelazy.net/index.php/Oasis",
+        "imageFiles": [
+          "images/adventureMapObjects/Oasis.webp",
+          "images/adventureMapObjects/Oasis_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Oasis_(vs).png",
+          "images/adventureMapObjects/Oasis_(HotA)_(vs).png"
+        ]
+      },
+      {
+        "name": "Obelisk",
+        "environment": "Land",
+        "description": "Opens a part of a puzzle map when visited.",
+        "url": "https://heroes.thelazy.net/index.php/Obelisk",
+        "imageFiles": [
+          "images/adventureMapObjects/Obelisk_(8in1).webp",
+          "images/adventureMapObjects/Obelisk_10in1_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Obelisk_(vs).png"
+        ]
+      },
+      {
+        "name": "Observation Tower",
+        "environment": "Water",
+        "description": "Water object which immediately reveals terrain within a 20-square radius around the hero.",
+        "url": "https://heroes.thelazy.net/index.php/Observation_Tower",
+        "imageFiles": [
+          "images/adventureMapObjects/Observation_Tower.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Observation_Tower_(vs).png"
+        ]
+      },
+      {
+        "name": "Observatory",
+        "environment": "Water",
+        "description": "Water object which gives each visiting hero +2 scouting radius until the end of the week.",
+        "url": "https://heroes.thelazy.net/index.php/Observatory",
+        "imageFiles": [
+          "images/adventureMapObjects/Observatory.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Observatory_(vs).png"
+        ]
+      },
+      {
+        "name": "Ocean Bottle",
+        "environment": "Water",
+        "description": "Contains some text - random or made by mapmaker. Disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Ocean_Bottle",
+        "imageFiles": [
+          "images/adventureMapObjects/Ocean_Bottle.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Ocean_Bottle_(vs).png"
+        ]
+      },
+      {
+        "name": "Ore Pit",
+        "environment": "Land",
+        "description": "Produces +2 Ore per day for a player when flagged. Up to 7 stacks of units can be left inside of it.",
+        "url": "https://heroes.thelazy.net/index.php/Ore_Pit",
+        "imageFiles": [
+          "images/adventureMapObjects/Ore_Pit.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Ore_Pit_(vs).png"
+        ]
+      },
+      {
+        "name": "Prison",
+        "environment": "Land",
+        "description": "A \"loot\" object that will reward you with a random hero of 1/5/10/20/30 level or a hero set by map-maker. Disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Prison",
+        "imageFiles": [
+          "images/adventureMapObjects/Prison.webp",
+          "images/adventureMapObjects/Prison2.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Prison_(vs).png",
+          "images/adventureMapObjects/Prison2_(vs).png"
+        ]
+      },
+      {
+        "name": "Prison",
+        "environment": "Water",
+        "description": "A \"loot\" object that will reward you with a random hero of 1/5/10/20/30 level or a hero set by map-maker. Disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Prison",
+        "imageFiles": [
+          "images/adventureMapObjects/Prison_(water).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Prison_(water)_(vs).png"
+        ]
+      },
+      {
+        "name": "Pandora's Box",
+        "environment": "Land",
+        "description": "Various effect. Disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Pandora%27s_Box",
+        "imageFiles": [
+          "images/adventureMapObjects/Pandora's_Box.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Pandora's_Box_(vs).png"
+        ]
+      },
+      {
+        "name": "Pandora's Box",
+        "environment": "Water",
+        "description": "Various effect. Disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Pandora%27s_Box",
+        "imageFiles": [
+          "images/adventureMapObjects/Pandora's_Box_(water).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Pandora's_Box_(water)_(vs).png"
+        ]
+      },
+      {
+        "name": "Pillar of Fire",
+        "environment": "Land",
+        "description": "Immediately reveals terrain within a 20-square radius around the hero.",
+        "url": "https://heroes.thelazy.net/index.php/Pillar_of_Fire",
+        "imageFiles": [
+          "images/adventureMapObjects/Pillar_of_Fire.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Pillar_of_Fire_(vs).png"
+        ]
+      },
+      {
+        "name": "Pirate Cavern",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Pirate x20, Corsair x20 for Sea Serpent x1\n30% : Pirate x40, Corsair x40 for Sea Serpent x2\n30% : Pirate x60, Corsair x60 for Sea Serpent x3\n10% : Pirate x80, Corsair x80 for Sea Serpent x4\n50% probability for half of Pirates to be Corsairs.\nDoes not appear on random maps unless it is enabled in the template settings.",
+        "url": "https://heroes.thelazy.net/index.php/Pirate_Cavern",
+        "imageFiles": [
+          "images/adventureMapObjects/Pirate_Cavern.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Pirate_Cavern_(vs).png"
+        ]
+      },
+      {
+        "name": "Portal One Way Entrance",
+        "environment": "Land",
+        "description": "Teleports a hero to the exit Portal of the same type.",
+        "url": "https://heroes.thelazy.net/index.php/Portal_One_Way_Entrance",
+        "imageFiles": [
+          "images/adventureMapObjects/Monolith_One_Way_Entrance8_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Portal_One_Way_Entrance_(vs).png"
+        ]
+      },
+      {
+        "name": "Portal One Way Exit",
+        "environment": "Land",
+        "description": "Can be occupied by a hero to prevent a teleport of another hero of the same color to this exit.",
+        "url": "https://heroes.thelazy.net/index.php/Portal_One_Way_Exit",
+        "imageFiles": [
+          "images/adventureMapObjects/Monolith_One_Way_Exit8_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Portal_One_Way_Exit_(vs).png"
+        ]
+      },
+      {
+        "name": "Portal Two Way",
+        "environment": "Land",
+        "description": "Teleports a hero to the Portal of the same type. Can be occupied by a hero to prevent a teleport of another hero of the same color to this Portal.\nHas a special appearance for water terrain.",
+        "url": "https://heroes.thelazy.net/index.php/Portal_Two_Way",
+        "imageFiles": [
+          "images/adventureMapObjects/Violet_Two_Way_Portal.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Two_Way_Portal_(vs).png"
+        ]
+      },
+      {
+        "name": "Portal Two Way",
+        "environment": "Water",
+        "description": "Teleports a hero to the Portal of the same type. Can be occupied by a hero to prevent a teleport of another hero of the same color to this Portal.\nHas a special appearance for water terrain.",
+        "url": "https://heroes.thelazy.net/index.php/Portal_Two_Way",
+        "imageFiles": [
+          "images/adventureMapObjects/Red_Two_Way_Sea_Portal.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Red_Two_Way_Sea_Portal_(vs).png"
+        ]
+      },
+      {
+        "name": "Prospector",
+        "environment": "Land",
+        "description": "Gives a visiting hero 500 gold or 5 sulfur once a week.",
+        "url": "https://heroes.thelazy.net/index.php/Prospector",
+        "imageFiles": [
+          "images/adventureMapObjects/Prospector.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Prospector_(vs).png"
+        ]
+      },
+      {
+        "name": "Pyramid",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n100%: Diamond Golem x20, Gold Golem x40 for a random level 5 spell\nNote: If hero does not possess expert wisdom skill, the spell will not be learned.\nVisiting an empty pyramid decreases hero's luck by -2.",
+        "url": "https://heroes.thelazy.net/index.php/Pyramid",
+        "imageFiles": [
+          "images/adventureMapObjects/Pyramid.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Pyramid_(vs).png"
+        ]
+      },
+      {
+        "name": "Quest Gate",
+        "environment": "Land",
+        "description": "Does not allow a hero to pass, unless the requirements of the quest are fulfilled.",
+        "url": "https://heroes.thelazy.net/index.php/Quest_Gate",
+        "imageFiles": [
+          "images/adventureMapObjects/Quest_Gate.webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Quest Gate",
+        "environment": "Water",
+        "description": "Does not allow a hero to pass, unless the requirements of the quest are fulfilled.",
+        "url": "https://heroes.thelazy.net/index.php/Quest_Gate",
+        "imageFiles": [
+          "images/adventureMapObjects/Quest_Gate_(water).webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Quest Guard",
+        "environment": "Land",
+        "description": "Does not allow a hero to pass, unless the requirements of the quest are fulfilled. Disappears after being visited when this condition is fulfilled.",
+        "url": "https://heroes.thelazy.net/index.php/Quest_Guard",
+        "imageFiles": [
+          "images/adventureMapObjects/Quest_Guard.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Quest_Guard_(vs).png"
+        ]
+      },
+      {
+        "name": "Quest Guard",
+        "environment": "Water",
+        "description": "Does not allow a hero to pass, unless the requirements of the quest are fulfilled. Disappears after being visited when this condition is fulfilled.",
+        "url": "https://heroes.thelazy.net/index.php/Quest_Guard",
+        "imageFiles": [
+          "images/adventureMapObjects/Quest_Guard_(water).webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Rally Flag",
+        "environment": "Land",
+        "description": "Gives a visiting heroes +400 movement points until the end of the day and +1 to luck and morale for the next battle.",
+        "url": "https://heroes.thelazy.net/index.php/Rally_Flag",
+        "imageFiles": [
+          "images/adventureMapObjects/Rally_Flag.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Rally_Flag_(vs).png"
+        ]
+      },
+      {
+        "name": "Red Tower",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Fire Elemental x35 for Firebird x1\n30% : Fire Elemental x70 for Firebird x2\n30% : Fire Elemental x105 for Firebird x3\n10% : Fire Elemental x140 for Firebird x4\n50% probability for 1/5 of the guards to be Energy Elementals.",
+        "url": "https://heroes.thelazy.net/index.php/Red_Tower",
+        "imageFiles": [
+          "images/adventureMapObjects/Red_Tower.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Red_Tower_(vs).png"
+        ]
+      },
+      {
+        "name": "Redwood Observatory",
+        "environment": "Land",
+        "description": "Immediately reveals terrain within a 20-square radius around the hero.",
+        "url": "https://heroes.thelazy.net/index.php/Redwood_Observatory",
+        "imageFiles": [
+          "images/adventureMapObjects/Redwood_Observatory.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Redwood_Observatory_(vs).png"
+        ]
+      },
+      {
+        "name": "Refugee Camp",
+        "environment": "Land",
+        "description": "Once per week, serves as a random dwelling where almost any creature in the game can be recruited at base creature growth and resource cost. It is not possible to find Sharpshooters, Enchanters, Azure Dragons, Crystal Dragons, Rust Dragons or Faerie Dragons in here.",
+        "url": "https://heroes.thelazy.net/index.php/Refugee_Camp",
+        "imageFiles": [
+          "images/adventureMapObjects/Refugee_Camp.webp",
+          "images/adventureMapObjects/Refugee_Camp_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Refugee_Camp_(vs).png"
+        ]
+      },
+      {
+        "name": "Resource Wood",
+        "environment": "Land",
+        "description": "Gives 5-10 Wood. Disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Resources",
+        "imageFiles": [
+          "images/adventureMapObjects/Resource_wood.webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Resource Ore",
+        "environment": "Land",
+        "description": "Gives 5-10 Ore. Disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Resources",
+        "imageFiles": [
+          "images/adventureMapObjects/Resource_ore.webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Resource Sulfur",
+        "environment": "Land",
+        "description": "Gives 3-6 Sulfur. Disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Resources",
+        "imageFiles": [
+          "images/adventureMapObjects/Resource_sulfur.webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Resource Mercury",
+        "environment": "Land",
+        "description": "Gives 3-6 Mercury. Disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Resources",
+        "imageFiles": [
+          "images/adventureMapObjects/Resource_mercury.webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Resource Crystal",
+        "environment": "Land",
+        "description": "Gives 3-6 Crystal. Disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Resources",
+        "imageFiles": [
+          "images/adventureMapObjects/Resource_crystal.webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Resource Gem",
+        "environment": "Land",
+        "description": "Gives 3-6 Gem. Disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Resources",
+        "imageFiles": [
+          "images/adventureMapObjects/Resource_gem.webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Resource Gold",
+        "environment": "Land",
+        "description": "Gives 500-1000 Gold. Disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Resources",
+        "imageFiles": [
+          "images/adventureMapObjects/Resource_gold.webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Ruins",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Skeleton x20, Wight x3, Wraith x3, Skeleton Warrior x10, Power Lich x1 for 1000 Gold.\n30% : Skeleton x30, Wight x5, Wraith x5, Skeleton Warrior x10, Power Lich x1 for 2000 Gold.\n30% : Skeleton x40, Wight x7, Wraith x7, Skeleton Warrior x20, Power Lich x2 for 3000 Gold.\n10% : Skeleton x50, Wight x9, Wraith x9, Skeleton Warrior x20, Power Lich x3 for 4000 Gold.\nShroud is removed from all tiles within 12 tiles from Ruins. If Ruins are already visited, shroud is removed anyway.",
+        "url": "https://heroes.thelazy.net/index.php/Ruins",
+        "imageFiles": [
+          "images/adventureMapObjects/Ruins.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Ruins_(vs).png"
+        ]
+      },
+      {
+        "name": "Sanctuary",
+        "environment": "Land",
+        "description": "A visiting hero cannot be attacked by enemies (but can interact with allied heroes).",
+        "url": "https://heroes.thelazy.net/index.php/Sanctuary",
+        "imageFiles": [
+          "images/adventureMapObjects/Sanctuary.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Sanctuary_(vs).png"
+        ]
+      },
+      {
+        "name": "Sawmill",
+        "environment": "Land",
+        "description": "Produces +2 Wood per day for a player when flagged. Up to 7 stacks of units can be left inside of it.",
+        "url": "https://heroes.thelazy.net/index.php/Sawmill",
+        "imageFiles": [
+          "images/adventureMapObjects/Sawmill.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Sawmill_(vs).png"
+        ]
+      },
+      {
+        "name": "Scholar",
+        "environment": "Land",
+        "description": "Can teach a hero a random spell of any level or a secondary skill without any class limitations. If the hero already has this secondary skill, it will be upgraded to the next level. If the hero has no spell book, doesn't have high enough level of wisdom for a spell, already has an expert level of offered secondary skill or has no free skill slots, they instead receive +1 to a random primary skill. Spell or skill can be set by the mapmaker. Offered secondary skills can be rejected. Scholar disappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Scholar_(Adventure_Map)",
+        "imageFiles": [
+          "images/adventureMapObjects/Scholar.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Scholar_(vs).png"
+        ]
+      },
+      {
+        "name": "School of Magic",
+        "environment": "Land",
+        "description": "A hero may gain either +1 to spell power or +1 to knowledge for a cost of 1000 Gold.",
+        "url": "https://heroes.thelazy.net/index.php/School_of_Magic",
+        "imageFiles": [
+          "images/adventureMapObjects/School_of_Magic.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/School_of_Magic_(vs).png"
+        ]
+      },
+      {
+        "name": "School of Magic",
+        "environment": "Water",
+        "description": "A hero may gain either +1 to spell power or +1 to knowledge for a cost of 1000 Gold.",
+        "url": "https://heroes.thelazy.net/index.php/School_of_Magic",
+        "imageFiles": [
+          "images/adventureMapObjects/School_of_Magic_(water).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/School_of_Magic_(water)_(vs).png"
+        ]
+      },
+      {
+        "name": "School of War",
+        "environment": "Land",
+        "description": "Increases hero's attack or defense (at the player's choice) by 1 for 1000 Gold.",
+        "url": "https://heroes.thelazy.net/index.php/School_of_War",
+        "imageFiles": [
+          "images/adventureMapObjects/School_of_War.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/School_of_War_(vs).png"
+        ]
+      },
+      {
+        "name": "Sea Barrel",
+        "environment": "Water",
+        "description": "Water object which gives:\n20% - nothing;\n20% - 3-6 Mercury\n20% - 3-6 Sulfur\n20% - 3-6 Crystal\n20% - 3-6 Gem\nDisappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Sea_Barrel",
+        "imageFiles": [
+          "images/adventureMapObjects/Sea_Barrel.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Sea_Barrel_(vs).png"
+        ]
+      },
+      {
+        "name": "Sea Chest",
+        "environment": "Water",
+        "description": "A water object which can give:\n20% : nothing\n70% : 1500 Gold\n10% : 1000 Gold and Treasure Artifact\nDisappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Sea_Chest",
+        "imageFiles": [
+          "images/adventureMapObjects/Sea_Chest.webp",
+          "images/adventureMapObjects/Sea_Chest_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Sea_Chest_(vs).png",
+          "images/adventureMapObjects/Sea_Chest_(HotA)_(vs).png"
+        ]
+      },
+      {
+        "name": "Seafaring Academy",
+        "environment": "Water",
+        "description": "Water object which allows to pay 2000 Gold for studying or improving up to three secondary skills. Navigation is always one of them.",
+        "url": "https://heroes.thelazy.net/index.php/Seafaring_Academy",
+        "imageFiles": [
+          "images/adventureMapObjects/Seafaring_Academy.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Seafaring_Academy_(vs).png"
+        ]
+      },
+      {
+        "name": "Seer's Hut",
+        "environment": "Land",
+        "description": "Can give various types of rewards for various types of quests fulfilled. On a randomly generated PvP maps Treasure Artifact will be requested for the exchange of gold, troops or experience. The quest item and the reward can be set by the mapmaker.",
+        "url": "https://heroes.thelazy.net/index.php/Seer%27s_Hut",
+        "imageFiles": [
+          "images/adventureMapObjects/Seer's_Hut_2.webp",
+          "images/adventureMapObjects/Seer's_Hut_3.webp",
+          "images/adventureMapObjects/Seer's_Hut_1.webp",
+          "images/adventureMapObjects/Seer's_Hut_6in1_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Seer's_Hut_(vs).png",
+          "images/adventureMapObjects/Seer's_Hut_5_(HotA)_(vs).png"
+        ]
+      },
+      {
+        "name": "Seer's Hut",
+        "environment": "Water",
+        "description": "Can give various types of rewards for various types of quests fulfilled. On a randomly generated PvP maps Treasure Artifact will be requested for the exchange of gold, troops or experience. The quest item and the reward can be set by the mapmaker.",
+        "url": "https://heroes.thelazy.net/index.php/Seer%27s_Hut",
+        "imageFiles": [
+          "images/adventureMapObjects/Seer's_Hut_(water).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Seer's_Hut_(water)_(HotA)_(vs).png"
+        ]
+      },
+      {
+        "name": "Shipwreck Survivor",
+        "environment": "Water",
+        "description": "The first hero who picks the survivor up from the sea recieves:\n55% : Treasure Artifact\n20% : Minor Artifact\n20% : Major Artifact\n5% : Relic Artifact\nThe survivor disappears after the first visit.",
+        "url": "https://heroes.thelazy.net/index.php/Shipwreck_Survivor",
+        "imageFiles": [
+          "images/adventureMapObjects/Shipwreck_Survivor.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Shipwreck_Survivor_(vs).png"
+        ]
+      },
+      {
+        "name": "Shipwreck",
+        "environment": "Water",
+        "description": "Water creature bank guarded by:\n30% : Wight x10 for 2000 Gold\n30% : Wight x15 for 3000 Gold\n30% : Wight x25 for 4000 Gold\n10% : Wight x50 for 5000 Gold and Treasure Artifact\nWhen visited after the guards have been defeated decreases the hero's morale by 1 for the next battle.",
+        "url": "https://heroes.thelazy.net/index.php/Shipwreck",
+        "imageFiles": [
+          "images/adventureMapObjects/Shipwreck_1.webp",
+          "images/adventureMapObjects/Shipwreck_2.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Shipwreck_1_(vs).png",
+          "images/adventureMapObjects/Shipwreck_2_(vs).png"
+        ]
+      },
+      {
+        "name": "Shipyard",
+        "environment": "Land",
+        "description": "Allows players to build boats for the price of 1000 Gold and 10 Wood. Once flagged, can be used by just clicking.",
+        "url": "https://heroes.thelazy.net/index.php/Shipyard",
+        "imageFiles": [
+          "images/adventureMapObjects/Shipyard.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Shipyard_(vs).png"
+        ]
+      },
+      {
+        "name": "Shrine of Magic Incantation",
+        "environment": "Land",
+        "description": "Allows heroes to learn a 1st level spell if they have a spell book.",
+        "url": "https://heroes.thelazy.net/index.php/Shrine_of_Magic_Incantation",
+        "imageFiles": [
+          "images/adventureMapObjects/Shrine_of_Magic_Incantation.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Shrine_(vs).png"
+        ]
+      },
+      {
+        "name": "Shrine of Magic Incantation",
+        "environment": "Water",
+        "description": "Allows heroes to learn a 1st level spell if they have a spell book.",
+        "url": "https://heroes.thelazy.net/index.php/Shrine_of_Magic_Incantation",
+        "imageFiles": [
+          "images/adventureMapObjects/Shrine_of_Magic_Incantation_(water).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Shrine_(water)_(vs).png"
+        ]
+      },
+      {
+        "name": "Shrine of Magic Gesture",
+        "environment": "Land",
+        "description": "Allows heroes to learn a 2nd level spell if they have a spell book.",
+        "url": "https://heroes.thelazy.net/index.php/Shrine_of_Magic_Gesture",
+        "imageFiles": [
+          "images/adventureMapObjects/Shrine_of_Magic_Gesture.webp",
+          "images/adventureMapObjects/Shrine_of_Magic_Gesture_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Shrine2_(vs).png"
+        ]
+      },
+      {
+        "name": "Shrine of Magic Gesture",
+        "environment": "Water",
+        "description": "Allows heroes to learn a 2nd level spell if they have a spell book.",
+        "url": "https://heroes.thelazy.net/index.php/Shrine_of_Magic_Gesture",
+        "imageFiles": [
+          "images/adventureMapObjects/Shrine_of_Magic_Gesture_(water).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Shrine_(water)_(vs).png"
+        ]
+      },
+      {
+        "name": "Shrine of Magic Mystery",
+        "environment": "Land",
+        "description": "Allows heroes to learn a 4th level spell if they have a spell book and advanced wisdom.",
+        "url": "https://heroes.thelazy.net/index.php/Shrine_of_Magic_Mystery",
+        "imageFiles": [
+          "images/adventureMapObjects/Shrine_of_Magic_Mystery.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Shrine3_(vs).png"
+        ]
+      },
+      {
+        "name": "Shrine of Magic Mystery",
+        "environment": "Water",
+        "description": "Allows heroes to learn a 4th level spell if they have a spell book and advanced wisdom.",
+        "url": "https://heroes.thelazy.net/index.php/Shrine_of_Magic_Mystery",
+        "imageFiles": [
+          "images/adventureMapObjects/Shrine_of_Magic_Mystery_(water).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Shrine_(water)_(vs).png"
+        ]
+      },
+      {
+        "name": "Shrine of Magic Thought",
+        "environment": "Land",
+        "description": "Allows heroes to learn a 3rd level spell if they have a spell book and basic wisdom.",
+        "url": "https://heroes.thelazy.net/index.php/Shrine_of_Magic_Thought",
+        "imageFiles": [
+          "images/adventureMapObjects/Shrine_of_Magic_Thought.webp",
+          "images/adventureMapObjects/Shrine_of_Magic_Thought_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Shrine3_(vs).png"
+        ]
+      },
+      {
+        "name": "Shrine of Magic Thought",
+        "environment": "Water",
+        "description": "Allows heroes to learn a 3rd level spell if they have a spell book and basic wisdom.",
+        "url": "https://heroes.thelazy.net/index.php/Shrine_of_Magic_Thought",
+        "imageFiles": [
+          "images/adventureMapObjects/Shrine_of_Magic_Thought_(water).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Shrine_(water)_(vs).png"
+        ]
+      },
+      {
+        "name": "Sign",
+        "environment": "Land",
+        "description": "Contains some text - random or made by mapmaker.",
+        "url": "https://heroes.thelazy.net/index.php/Sign",
+        "imageFiles": [
+          "images/adventureMapObjects/Sign.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Sign_(vs).png"
+        ]
+      },
+      {
+        "name": "Sirens",
+        "environment": "Water",
+        "description": "A water object where 30% of each stack in hero's army will be turned into an experience equal to the health of the lost troops. Can be visited once by each hero. Due to a bug, it can be revisited after a battle. (fixed in hota)",
+        "url": "https://heroes.thelazy.net/index.php/Sirens",
+        "imageFiles": [
+          "images/adventureMapObjects/Sirens.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Sirens_(vs).png"
+        ]
+      },
+      {
+        "name": "Skeleton Transformer",
+        "environment": "Land",
+        "description": "Works exactly as a Necropolis town building. A visiting hero can turn any creatures into Skeletons or Bone Dragons here.",
+        "url": "https://heroes.thelazy.net/index.php/Skeleton_Transformer_(Adventure_Map)",
+        "imageFiles": [
+          "images/adventureMapObjects/Skeleton_Transformer_(external).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Skeleton_Transformer_(external)_(vs).png"
+        ]
+      },
+      {
+        "name": "Spell Scroll",
+        "environment": "Land",
+        "description": "Special artifact which allows a hero to use a spell when equipped (without the required level of wisdom skill or even without the spell book for non-battle spells).",
+        "url": "https://heroes.thelazy.net/index.php/Spell_Scroll",
+        "imageFiles": [
+          "images/adventureMapObjects/Spell_Scroll_artifact.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Spell_Scroll_(vs).png"
+        ]
+      },
+      {
+        "name": "Spit",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Basilisk x16 for 3000 Gold\n30% : Basilisk x24 for 4500 Gold\n30% : Basilisk x32 for 6000 Gold\n10% : Basilisk x48 for 9000 Gold\nDoes not appear on random maps unless it is enabled in the template settings.",
+        "url": "https://heroes.thelazy.net/index.php/Spit",
+        "imageFiles": [
+          "images/adventureMapObjects/Spit.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Spit_(vs).png"
+        ]
+      },
+      {
+        "name": "Stables",
+        "environment": "Land",
+        "description": "Give the visiting hero a bonus of +400 movement points per day for the rest of the week. Can upgrade Cavaliers to Champions for free.",
+        "url": "https://heroes.thelazy.net/index.php/Stables",
+        "imageFiles": [
+          "images/adventureMapObjects/Stables.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Stables_(vs).png"
+        ]
+      },
+      {
+        "name": "Star Axis",
+        "environment": "Land",
+        "description": "Gives all visiting heroes +1 to power skill upon their first visit.",
+        "url": "https://heroes.thelazy.net/index.php/Star_Axis",
+        "imageFiles": [
+          "images/adventureMapObjects/Star_Axis.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Star_Axis_(vs).png"
+        ]
+      },
+      {
+        "name": "Subterranean Gate",
+        "environment": "Land",
+        "description": "Teleports a hero to the nearest Subterranean Gate at the opposite layer. New appearances for a snow terrain and underworld layer were added in Horn of the Abyss.",
+        "url": "https://heroes.thelazy.net/index.php/Subterranean_Gate",
+        "imageFiles": [
+          "images/adventureMapObjects/Subterranean_Gate.webp",
+          "images/adventureMapObjects/Subterranean_Gate_3in1_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Subterranean_Gate_(vs).png"
+        ]
+      },
+      {
+        "name": "Sulfur Dune",
+        "environment": "Land",
+        "description": "Produces +1 Sulfur per day for a player when flagged. Up to 7 stacks of units can be left inside of it.",
+        "url": "https://heroes.thelazy.net/index.php/Sulfur_Dune",
+        "imageFiles": [
+          "images/adventureMapObjects/Sulfur_Dune.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Sulfur_Dune_(vs).png"
+        ]
+      },
+      {
+        "name": "Swan Pond",
+        "environment": "Land",
+        "description": "Visiting hero loses all remaining movement points in exchange for a +2 boost to luck for the next battle.",
+        "url": "https://heroes.thelazy.net/index.php/Swan_Pond",
+        "imageFiles": [
+          "images/adventureMapObjects/Swan_Pond.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Swan_Pond_(vs).png"
+        ]
+      },
+      {
+        "name": "Tavern",
+        "environment": "Land",
+        "description": "Works as an usual Tavern in towns. Heroes can be hired here for the price of 2500 Gold.",
+        "url": "https://heroes.thelazy.net/index.php/Tavern",
+        "imageFiles": [
+          "images/adventureMapObjects/Tavern.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Tavern_(vs).png"
+        ]
+      },
+      {
+        "name": "Tavern",
+        "environment": "Water",
+        "description": "Works as an usual Tavern in towns. Heroes can be hired here for the price of 2500 Gold.",
+        "url": "https://heroes.thelazy.net/index.php/Tavern",
+        "imageFiles": [
+          "images/adventureMapObjects/Tavern_(water).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Tavern_(water)_(vs).png"
+        ]
+      },
+      {
+        "name": "Temple of Loyalty",
+        "environment": "Land",
+        "description": "A visiting hero will have all morale penalties for having creatures of varied alignment in his army removed until the next turn.",
+        "url": "https://heroes.thelazy.net/index.php/Temple_of_Loyalty",
+        "imageFiles": [
+          "images/adventureMapObjects/Temple_of_Loyalty.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Temple_of_Loyalty_(vs).png"
+        ]
+      },
+      {
+        "name": "Temple of the Sea",
+        "environment": "Water",
+        "description": "Water creature bank guarded by:\n30% : Hydra x8, Sea Serpent x6, Chaos Hydra x3, Haspid x2 for 10000 Gold, 2x Treasure Artifact, 1x Minor Artifact and 1x Relic Artifact\n30% : Hydra x8, Sea Serpent x7, Chaos Hydra x4, Haspid x3 for 15000 Gold, 1x Treasure Artifact, 1x Minor Artifact, 1x Major Artifact and 1x Relic Artifact\n30% : Hydra x8, Sea Serpent x7, Chaos Hydra x5, Haspid x4 for 20000 Gold, 1x Minor Artifact, 2x Major Artifact and 1x Relic Artifact\n10% : Hydra x10, Sea Serpent x9, Chaos Hydra x6, Haspid x5 for 30000 Gold, 2x Major Artifact and 2x Relic Artifact",
+        "url": "https://heroes.thelazy.net/index.php/Temple_of_the_Sea",
+        "imageFiles": [
+          "images/adventureMapObjects/Temple_of_the_Sea.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Temple_of_the_Sea_(vs).png"
+        ]
+      },
+      {
+        "name": "Temple",
+        "environment": "Land",
+        "description": "Gives a visiting hero the bonus to morale for the next combat. On the week's first 6 days the bonus is +1, but on 7th day the bonus is +2.",
+        "url": "https://heroes.thelazy.net/index.php/Temple",
+        "imageFiles": [
+          "images/adventureMapObjects/Temple.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Temple_(vs).png"
+        ]
+      },
+      {
+        "name": "Town Gate",
+        "environment": "Land",
+        "description": "Allows visiting hero to teleport to any allied town. This does not cost any additional movement points.",
+        "url": "https://heroes.thelazy.net/index.php/Town_Gate",
+        "imageFiles": [
+          "images/adventureMapObjects/Town_Gate.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Town_Gate_(vs).png"
+        ]
+      },
+      {
+        "name": "Town",
+        "environment": "Land",
+        "description": "An essential structure for the game, where a hero can find lots of ways to spend the time, money and resources.",
+        "url": "https://heroes.thelazy.net/index.php/Town",
+        "imageFiles": [
+          "images/adventureMapObjects/Towns_(9in1).webp",
+          "images/adventureMapObjects/Towns_(11in1)_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Town_(vs).png",
+          "images/adventureMapObjects/Town_(HotA)_(vs).png"
+        ]
+      },
+      {
+        "name": "Trading Post",
+        "environment": "Land",
+        "description": "Enables visiting hero to trade resources the same way the Marketplace does. The trade rate is fixed and is equal to 5 marketplaces built.",
+        "url": "https://heroes.thelazy.net/index.php/Trading_Post",
+        "imageFiles": [
+          "images/adventureMapObjects/Trading_Post_3in1.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Trading_Post_(vs).png"
+        ]
+      },
+      {
+        "name": "Trailblazer",
+        "environment": "Land",
+        "description": "Reduces movement points comsumption on wasteland terrain from 125% to 75% till the end of the week.",
+        "url": "https://heroes.thelazy.net/index.php/Trailblazer",
+        "imageFiles": [
+          "images/adventureMapObjects/Trailblazer.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Trailblazer_(vs).png"
+        ]
+      },
+      {
+        "name": "Trapper Lodge",
+        "environment": "Land",
+        "description": "Gives the first visiting hero 300–500 Gold or 3-5 Gremlins or Kobolds.",
+        "url": "https://heroes.thelazy.net/index.php/Trapper_Lodge",
+        "imageFiles": [
+          "images/adventureMapObjects/Trapper_Lodge.webp"
+        ],
+        "visitingSchemeImageFiles": []
+      },
+      {
+        "name": "Treasure Chest",
+        "environment": "Land",
+        "description": "A loot item which can offer:\n32% : 1000 Gold or 500 Experience\n32% : 1500 Gold or 1000 Experience\n31% : 2000 Gold or 1500 Experience\n5% : Treasure Artifact",
+        "url": "https://heroes.thelazy.net/index.php/Treasure_Chest",
+        "imageFiles": [
+          "images/adventureMapObjects/Treasure_Chest.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Treasure_Chest_(vs).png"
+        ]
+      },
+      {
+        "name": "Tree of Knowledge",
+        "environment": "Land",
+        "description": "Increases the visiting hero's experience right to the next level once per game either for free, for 2000 Gold or for 10 Gem. (The free level-up cannot be rejected).",
+        "url": "https://heroes.thelazy.net/index.php/Tree_of_Knowledge",
+        "imageFiles": [
+          "images/adventureMapObjects/Tree_of_Knowledge.webp",
+          "images/adventureMapObjects/Tree_of_Knowledge_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Tree_of_Knowledge_(vs).png"
+        ]
+      },
+      {
+        "name": "University",
+        "environment": "Land",
+        "description": "Teaches visiting heroes four different secondary skills to basic level for 2000 Gold per skill.",
+        "url": "https://heroes.thelazy.net/index.php/University",
+        "imageFiles": [
+          "images/adventureMapObjects/University.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/University_(vs).png"
+        ]
+      },
+      {
+        "name": "Vial of Mana",
+        "environment": "Water",
+        "description": "Water object which grants 30/40/50/60 spell points. If resulting amount of mana points is to exceed normal cap for the hero, only half the extra points will be granted.\nDisappears after being visited.",
+        "url": "https://heroes.thelazy.net/index.php/Vial_of_Mana",
+        "imageFiles": [
+          "images/adventureMapObjects/Vial_of_Mana.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Vial_of_Mana_(vs).png"
+        ]
+      },
+      {
+        "name": "Wagon",
+        "environment": "Land",
+        "description": "May give the first visiting hero:\n10% : nothing\n20% : Treasure Artifact\n20% : Minor Artifact\n50% : 2-5 any resource (except gold).",
+        "url": "https://heroes.thelazy.net/index.php/Wagon",
+        "imageFiles": [
+          "images/adventureMapObjects/Wagon.webp",
+          "images/adventureMapObjects/Wagon_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Wagon_(vs).png",
+          "images/adventureMapObjects/Wagon_(HotA)_(vs).png"
+        ]
+      },
+      {
+        "name": "War Machine Factory",
+        "environment": "Land",
+        "description": "Enables visiting hero to buy:\nAmmo Cart for 1000 Gold,\nBallista for 1500 Gold\nFirst Aid Tent for 750 Gold.",
+        "url": "https://heroes.thelazy.net/index.php/War_Machine_Factory",
+        "imageFiles": [
+          "images/adventureMapObjects/War_Machine_Factory.webp",
+          "images/adventureMapObjects/War_Machine_Factory_(HotA).webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/War_Machine_Factory_(vs).png"
+        ]
+      },
+      {
+        "name": "Warlock's Lab",
+        "environment": "Land",
+        "description": "Allows players to transmute Mercury, Sulfur, Crystal and Gem into each other.",
+        "url": "https://heroes.thelazy.net/index.php/Warlock%27s_Lab",
+        "imageFiles": [
+          "images/adventureMapObjects/Warlock's_Lab.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Warlock's_Lab_(vs).png"
+        ]
+      },
+      {
+        "name": "Warehouse of Crystal",
+        "environment": "Land",
+        "description": "Brings 6 Crystal when visited once a week.",
+        "url": "https://heroes.thelazy.net/index.php/Warehouse_of_Crystal",
+        "imageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Crystal.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Crystal_(vs).png"
+        ]
+      },
+      {
+        "name": "Warehouse of Gem",
+        "environment": "Land",
+        "description": "Brings 6 Gem when visited once a week.",
+        "url": "https://heroes.thelazy.net/index.php/Warehouse_of_Gem",
+        "imageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Gem.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Gem_(vs).png"
+        ]
+      },
+      {
+        "name": "Warehouse of Gold",
+        "environment": "Land",
+        "description": "Brings 2000 Gold when visited once a week.",
+        "url": "https://heroes.thelazy.net/index.php/Warehouse_of_Gold",
+        "imageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Gold.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Gold_(vs).png"
+        ]
+      },
+      {
+        "name": "Warehouse of Mercury",
+        "environment": "Land",
+        "description": "Brings 6 Mercury when visited once a week.",
+        "url": "https://heroes.thelazy.net/index.php/Warehouse_of_Mercury",
+        "imageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Mercury.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Mercury_(vs).png"
+        ]
+      },
+      {
+        "name": "Warehouse of Ore",
+        "environment": "Land",
+        "description": "Brings 10 Ore when visited once a week.",
+        "url": "https://heroes.thelazy.net/index.php/Warehouse_of_Ore",
+        "imageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Ore.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Ore_(vs).png"
+        ]
+      },
+      {
+        "name": "Warehouse of Sulfur",
+        "environment": "Land",
+        "description": "Brings 6 Sulfur when visited once a week.",
+        "url": "https://heroes.thelazy.net/index.php/Warehouse_of_Sulfur",
+        "imageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Sulfur.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Sulfur_(vs).png"
+        ]
+      },
+      {
+        "name": "Warehouse of Wood",
+        "environment": "Land",
+        "description": "Brings 10 Wood when visited once a week.",
+        "url": "https://heroes.thelazy.net/index.php/Warehouse_of_Wood",
+        "imageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Wood.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Warehouse_of_Wood_(vs).png"
+        ]
+      },
+      {
+        "name": "Warrior's Tomb",
+        "environment": "Land",
+        "description": "Gives the first visiting hero:\n30% : Treasure Artifact\n50% : Minor Artifact\n15% : Major Artifact\n5% : Relic Artifact\nand -3 to morale for the next battle. All the next visitors will get -3 morale.",
+        "url": "https://heroes.thelazy.net/index.php/Warrior%27s_Tomb",
+        "imageFiles": [
+          "images/adventureMapObjects/Warrior's_Tomb.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Warrior's_Tomb_(vs).png"
+        ]
+      },
+      {
+        "name": "Water Wheel",
+        "environment": "Land",
+        "description": "Gives a visiting hero 500 Gold at the first week of the first month and 1000 Gold at the rest of the game once per week.",
+        "url": "https://heroes.thelazy.net/index.php/Water_Wheel",
+        "imageFiles": [
+          "images/adventureMapObjects/Water_Wheel.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Water_Wheel_(vs).png"
+        ]
+      },
+      {
+        "name": "Watering Hole",
+        "environment": "Land",
+        "description": "Gives the visiting heroes +400 movement points until the end of the day and +1 morale for the next battle.\nNever guarded and can not be a part of an object group on random maps.",
+        "url": "https://heroes.thelazy.net/index.php/Watering_Hole",
+        "imageFiles": [
+          "images/adventureMapObjects/Watering_Hole.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Watering_Hole_(vs).png"
+        ]
+      },
+      {
+        "name": "Watering Place",
+        "environment": "Land",
+        "description": "A visiting hero is losing all current movement points and gets +1000 movement points next day.",
+        "url": "https://heroes.thelazy.net/index.php/Watering_Place",
+        "imageFiles": [
+          "images/adventureMapObjects/Watering_Place.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Watering_Place_(vs).png"
+        ]
+      },
+      {
+        "name": "Whirlpool",
+        "environment": "Water",
+        "description": "Transfers the hero traveling on a boat to another randomly chosen whirlpool (visiting tiles are not correlated and are chosen by random). The hero loses 50% of the weakest stack's creatures (but not the last one) unless he is wearing a Sea Captain's Hat.",
+        "url": "https://heroes.thelazy.net/index.php/Whirlpool",
+        "imageFiles": [
+          "images/adventureMapObjects/Whirlpool.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Whirlpool_(vs).png"
+        ]
+      },
+      {
+        "name": "Windmill",
+        "environment": "Land",
+        "description": "Gives a visiting hero 3-6 of random resource (except Wood and Gold) once a week.",
+        "url": "https://heroes.thelazy.net/index.php/Windmill",
+        "imageFiles": [
+          "images/adventureMapObjects/Windmill.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Windmill_(vs).png"
+        ]
+      },
+      {
+        "name": "Witch Hut",
+        "environment": "Land",
+        "description": "Will offer a hero a random secondary skill if a skill slot is available. Leadership and Necromancy are unavailable by default, but can be enabled by a map maker. Offered skill can be rejected.",
+        "url": "https://heroes.thelazy.net/index.php/Witch_Hut",
+        "imageFiles": [
+          "images/adventureMapObjects/Witch_Hut.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Witch_Hut_(vs).png"
+        ]
+      },
+      {
+        "name": "Wolf Raider Picket",
+        "environment": "Land",
+        "description": "A creature bank guarded by:\n30% : Wolf Raider x50 for Cyclops x4\n30% : Wolf Raider x75 for Cyclops x6\n30% : Wolf Raider x100 for Cyclops x8\n10% : Wolf Raider x150 for Cyclops x12",
+        "url": "https://heroes.thelazy.net/index.php/Wolf_Raider_Picket",
+        "imageFiles": [
+          "images/adventureMapObjects/Wolf_Raider_Picket.webp"
+        ],
+        "visitingSchemeImageFiles": [
+          "images/adventureMapObjects/Wolf_Raider_Picket_(vs).png"
+        ]
+      }
+    ]
+  }
+}

@@ -1,11 +1,10 @@
 {
   "artifacts": {
-    "generatedOn": "2026-12-16T21:56:04+00:00",
+    "generatedOn": "2026-12-18T00:23:34+00:00",
     "count": 156,
     "items": [
       {
         "name": "Centaur's Axe",
-        "expansionId": "1",
         "slot": "Weapon",
         "class": "Treasure",
         "cost": 2000,
@@ -21,7 +20,6 @@
       },
       {
         "name": "Blackshard of the Dead Knight",
-        "expansionId": "1",
         "slot": "Weapon",
         "class": "Minor",
         "cost": 3000,
@@ -37,7 +35,6 @@
       },
       {
         "name": "Greater Gnoll's Flail",
-        "expansionId": "1",
         "slot": "Weapon",
         "class": "Minor",
         "cost": 4000,
@@ -53,7 +50,6 @@
       },
       {
         "name": "Ogre's Club of Havoc",
-        "expansionId": "1",
         "slot": "Weapon",
         "class": "Major",
         "cost": 5000,
@@ -69,7 +65,6 @@
       },
       {
         "name": "Sword of Hellfire",
-        "expansionId": "1",
         "slot": "Weapon",
         "class": "Major",
         "cost": 6000,
@@ -85,7 +80,6 @@
       },
       {
         "name": "Trident of Dominion",
-        "expansionId": "5",
         "slot": "Weapon",
         "class": "Major",
         "cost": 7000,
@@ -101,7 +95,6 @@
       },
       {
         "name": "Red Dragon Flame Tongue",
-        "expansionId": "1",
         "slot": "Weapon",
         "class": "Minor",
         "cost": 4000,
@@ -118,7 +111,6 @@
       },
       {
         "name": "Titan's Gladius",
-        "expansionId": "1",
         "slot": "Weapon",
         "class": "Relic",
         "cost": 10000,
@@ -135,7 +127,6 @@
       },
       {
         "name": "Sword of Judgement",
-        "expansionId": "1",
         "slot": "Weapon",
         "class": "Relic",
         "cost": 20000,
@@ -154,7 +145,6 @@
       },
       {
         "name": "Armageddon's Blade",
-        "expansionId": "2",
         "slot": "Weapon",
         "class": "Relic",
         "cost": 50000,
@@ -181,7 +171,6 @@
       },
       {
         "name": "Ironfist of the Ogre",
-        "expansionId": "5",
         "slot": "Combo",
         "class": "Relic",
         "cost": 20000,
@@ -212,7 +201,6 @@
       },
       {
         "name": "Titan's Thunder",
-        "expansionId": "3",
         "slot": "Combo",
         "class": "Relic",
         "cost": 40000,
@@ -239,7 +227,6 @@
       },
       {
         "name": "Angelic Alliance",
-        "expansionId": "3",
         "slot": "Combo",
         "class": "Relic",
         "cost": 84000,
@@ -266,7 +253,6 @@
       },
       {
         "name": "Shield of the Dwarven Lords",
-        "expansionId": "1",
         "slot": "Shield",
         "class": "Treasure",
         "cost": 2000,
@@ -282,7 +268,6 @@
       },
       {
         "name": "Shield of the Yawning Dead",
-        "expansionId": "1",
         "slot": "Shield",
         "class": "Minor",
         "cost": 3000,
@@ -298,7 +283,6 @@
       },
       {
         "name": "Buckler of the Gnoll King",
-        "expansionId": "1",
         "slot": "Shield",
         "class": "Minor",
         "cost": 4000,
@@ -314,7 +298,6 @@
       },
       {
         "name": "Targ of the Rampaging Ogre",
-        "expansionId": "1",
         "slot": "Shield",
         "class": "Major",
         "cost": 5000,
@@ -330,7 +313,6 @@
       },
       {
         "name": "Shield of the Damned",
-        "expansionId": "1",
         "slot": "Shield",
         "class": "Major",
         "cost": 6000,
@@ -346,7 +328,6 @@
       },
       {
         "name": "Shield of Naval Glory",
-        "expansionId": "5",
         "slot": "Shield",
         "class": "Major",
         "cost": 7000,
@@ -362,7 +343,6 @@
       },
       {
         "name": "Dragon Scale Shield",
-        "expansionId": "1",
         "slot": "Shield",
         "class": "Major",
         "cost": 6000,
@@ -379,7 +359,6 @@
       },
       {
         "name": "Lion's Shield of Courage",
-        "expansionId": "1",
         "slot": "Shield",
         "class": "Relic",
         "cost": 16000,
@@ -398,7 +377,6 @@
       },
       {
         "name": "Sentinel's Shield",
-        "expansionId": "1",
         "slot": "Shield",
         "class": "Relic",
         "cost": 10000,
@@ -415,7 +393,6 @@
       },
       {
         "name": "Breastplate of Petrified Wood",
-        "expansionId": "1",
         "slot": "Torso",
         "class": "Treasure",
         "cost": 1000,
@@ -431,7 +408,6 @@
       },
       {
         "name": "Rib Cage",
-        "expansionId": "1",
         "slot": "Torso",
         "class": "Minor",
         "cost": 3000,
@@ -447,7 +423,6 @@
       },
       {
         "name": "Scales of the Greater Basilisk",
-        "expansionId": "1",
         "slot": "Torso",
         "class": "Minor",
         "cost": 4000,
@@ -463,7 +438,6 @@
       },
       {
         "name": "Tunic of the Cyclops King",
-        "expansionId": "1",
         "slot": "Torso",
         "class": "Major",
         "cost": 5000,
@@ -479,7 +453,6 @@
       },
       {
         "name": "Breastplate of Brimstone",
-        "expansionId": "1",
         "slot": "Torso",
         "class": "Major",
         "cost": 6000,
@@ -495,7 +468,6 @@
       },
       {
         "name": "Royal Armor of Nix",
-        "expansionId": "5",
         "slot": "Torso",
         "class": "Major",
         "cost": 7000,
@@ -511,7 +483,6 @@
       },
       {
         "name": "Armor of Wonder",
-        "expansionId": "1",
         "slot": "Torso",
         "class": "Minor",
         "cost": 4000,
@@ -530,7 +501,6 @@
       },
       {
         "name": "Plate of Dying Light",
-        "expansionId": "5",
         "slot": "Torso",
         "class": "Relic",
         "cost": 10000,
@@ -546,7 +516,6 @@
       },
       {
         "name": "Dragon Scale Armor",
-        "expansionId": "1",
         "slot": "Torso",
         "class": "Relic",
         "cost": 8000,
@@ -563,7 +532,6 @@
       },
       {
         "name": "Titan's Cuirass",
-        "expansionId": "1",
         "slot": "Torso",
         "class": "Relic",
         "cost": 10000,
@@ -580,7 +548,6 @@
       },
       {
         "name": "Armor of the Damned",
-        "expansionId": "3",
         "slot": "Combo",
         "class": "Relic",
         "cost": 12000,
@@ -603,7 +570,6 @@
       },
       {
         "name": "Power of the Dragon Father",
-        "expansionId": "3",
         "slot": "Combo",
         "class": "Relic",
         "cost": 42000,
@@ -630,7 +596,6 @@
       },
       {
         "name": "Helm of the Alabaster Unicorn",
-        "expansionId": "1",
         "slot": "Helmet",
         "class": "Treasure",
         "cost": 1000,
@@ -646,7 +611,6 @@
       },
       {
         "name": "Skull Helmet",
-        "expansionId": "1",
         "slot": "Helmet",
         "class": "Treasure",
         "cost": 3000,
@@ -662,7 +626,6 @@
       },
       {
         "name": "Helm of Chaos",
-        "expansionId": "1",
         "slot": "Helmet",
         "class": "Minor",
         "cost": 4000,
@@ -678,7 +641,6 @@
       },
       {
         "name": "Crown of the Supreme Magi",
-        "expansionId": "1",
         "slot": "Helmet",
         "class": "Minor",
         "cost": 5000,
@@ -694,7 +656,6 @@
       },
       {
         "name": "Hellstorm Helmet",
-        "expansionId": "1",
         "slot": "Helmet",
         "class": "Major",
         "cost": 6000,
@@ -710,7 +671,6 @@
       },
       {
         "name": "Crown of the Five Seas",
-        "expansionId": "5",
         "slot": "Helmet",
         "class": "Major",
         "cost": 7000,
@@ -726,7 +686,6 @@
       },
       {
         "name": "Crown of Dragontooth",
-        "expansionId": "1",
         "slot": "Helmet",
         "class": "Relic",
         "cost": 8000,
@@ -743,7 +702,6 @@
       },
       {
         "name": "Thunder Helmet",
-        "expansionId": "1",
         "slot": "Helmet",
         "class": "Relic",
         "cost": 10000,
@@ -760,7 +718,6 @@
       },
       {
         "name": "Sea Captain's Hat",
-        "expansionId": "1",
         "slot": "Helmet",
         "class": "Relic",
         "cost": 15000,
@@ -788,7 +745,6 @@
       },
       {
         "name": "Helm of Heavenly Enlightenment",
-        "expansionId": "1",
         "slot": "Helmet",
         "class": "Relic",
         "cost": 24000,
@@ -807,7 +763,6 @@
       },
       {
         "name": "Spellbinder's Hat",
-        "expansionId": "1",
         "slot": "Helmet",
         "class": "Relic",
         "cost": 30000,
@@ -823,7 +778,6 @@
       },
       {
         "name": "Admiral's Hat",
-        "expansionId": "3",
         "slot": "Combo",
         "class": "Relic",
         "cost": 25000,
@@ -859,7 +813,6 @@
       },
       {
         "name": "Dragonbone Greaves",
-        "expansionId": "1",
         "slot": "Feet",
         "class": "Treasure",
         "cost": 2000,
@@ -876,7 +829,6 @@
       },
       {
         "name": "Sandals of the Saint",
-        "expansionId": "1",
         "slot": "Feet",
         "class": "Relic",
         "cost": 8000,
@@ -895,7 +847,6 @@
       },
       {
         "name": "Boots of Speed",
-        "expansionId": "1",
         "slot": "Feet",
         "class": "Minor",
         "cost": 6000,
@@ -911,7 +862,6 @@
       },
       {
         "name": "Wayfarer's Boots",
-        "expansionId": "5",
         "slot": "Feet",
         "class": "Major",
         "cost": 5000,
@@ -927,7 +877,6 @@
       },
       {
         "name": "Dead Man's Boots",
-        "expansionId": "1",
         "slot": "Feet",
         "class": "Major",
         "cost": 6000,
@@ -943,7 +892,6 @@
       },
       {
         "name": "Boots of Polarity",
-        "expansionId": "1",
         "slot": "Feet",
         "class": "Relic",
         "cost": 6000,
@@ -959,7 +907,6 @@
       },
       {
         "name": "Boots of Levitation",
-        "expansionId": "1",
         "slot": "Feet",
         "class": "Relic",
         "cost": 10000,
@@ -975,7 +922,6 @@
       },
       {
         "name": "Dragon Wing Tabard",
-        "expansionId": "1",
         "slot": "Cape",
         "class": "Minor",
         "cost": 4000,
@@ -992,7 +938,6 @@
       },
       {
         "name": "Cape of Conjuring",
-        "expansionId": "1",
         "slot": "Cape",
         "class": "Treasure",
         "cost": 1500,
@@ -1008,7 +953,6 @@
       },
       {
         "name": "Vampire's Cowl",
-        "expansionId": "1",
         "slot": "Cape",
         "class": "Minor",
         "cost": 4000,
@@ -1024,7 +968,6 @@
       },
       {
         "name": "Surcoat of Counterpoise",
-        "expansionId": "1",
         "slot": "Cape",
         "class": "Major",
         "cost": 4000,
@@ -1040,7 +983,6 @@
       },
       {
         "name": "Ambassador's Sash",
-        "expansionId": "1",
         "slot": "Cape",
         "class": "Major",
         "cost": 5000,
@@ -1056,7 +998,6 @@
       },
       {
         "name": "Everflowing Crystal Cloak",
-        "expansionId": "1",
         "slot": "Cape",
         "class": "Major",
         "cost": 5000,
@@ -1072,7 +1013,6 @@
       },
       {
         "name": "Recanter's Cloak",
-        "expansionId": "1",
         "slot": "Cape",
         "class": "Major",
         "cost": 8000,
@@ -1088,7 +1028,6 @@
       },
       {
         "name": "Cape of Velocity",
-        "expansionId": "1",
         "slot": "Cape",
         "class": "Major",
         "cost": 10000,
@@ -1104,7 +1043,6 @@
       },
       {
         "name": "Cape of Silence",
-        "expansionId": "5",
         "slot": "Cape",
         "class": "Major",
         "cost": 7500,
@@ -1120,7 +1058,6 @@
       },
       {
         "name": "Angel Wings",
-        "expansionId": "1",
         "slot": "Cape",
         "class": "Relic",
         "cost": 20000,
@@ -1136,7 +1073,6 @@
       },
       {
         "name": "Cloak of the Undead King",
-        "expansionId": "3",
         "slot": "Combo",
         "class": "Relic",
         "cost": 12000,
@@ -1156,7 +1092,6 @@
       },
       {
         "name": "Diplomat's Cloak",
-        "expansionId": "5",
         "slot": "Combo",
         "class": "Relic",
         "cost": 15000,
@@ -1180,7 +1115,6 @@
       },
       {
         "name": "Necklace of Dragonteeth",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Major",
         "cost": 6000,
@@ -1197,7 +1131,6 @@
       },
       {
         "name": "Celestial Necklace of Bliss",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Relic",
         "cost": 12000,
@@ -1216,7 +1149,6 @@
       },
       {
         "name": "Collar of Conjuring",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Treasure",
         "cost": 500,
@@ -1232,7 +1164,6 @@
       },
       {
         "name": "Pendant of Dispassion",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Treasure",
         "cost": 1000,
@@ -1248,7 +1179,6 @@
       },
       {
         "name": "Pendant of Free Will",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Treasure",
         "cost": 1000,
@@ -1264,7 +1194,6 @@
       },
       {
         "name": "Pendant of Holiness",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Treasure",
         "cost": 1000,
@@ -1280,7 +1209,6 @@
       },
       {
         "name": "Amulet of the Undertaker",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Treasure",
         "cost": 2000,
@@ -1296,7 +1224,6 @@
       },
       {
         "name": "Pendant of Life",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Treasure",
         "cost": 2500,
@@ -1312,7 +1239,6 @@
       },
       {
         "name": "Pendant of Death",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Treasure",
         "cost": 2500,
@@ -1328,7 +1254,6 @@
       },
       {
         "name": "Pendant of Total Recall",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Treasure",
         "cost": 3000,
@@ -1344,7 +1269,6 @@
       },
       {
         "name": "Garniture of Interference",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Major",
         "cost": 2000,
@@ -1360,7 +1284,6 @@
       },
       {
         "name": "Pendant of Second Sight",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Major",
         "cost": 5000,
@@ -1376,7 +1299,6 @@
       },
       {
         "name": "Pendant of Negativity",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Major",
         "cost": 5000,
@@ -1396,7 +1318,6 @@
       },
       {
         "name": "Statesman's Medal",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Major",
         "cost": 5000,
@@ -1412,7 +1333,6 @@
       },
       {
         "name": "Necklace of Swiftness",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Treasure",
         "cost": 5000,
@@ -1428,7 +1348,6 @@
       },
       {
         "name": "Pendant of Courage",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Major",
         "cost": 7000,
@@ -1444,7 +1363,6 @@
       },
       {
         "name": "Pendant of Downfall",
-        "expansionId": "5",
         "slot": "Necklace",
         "class": "Major",
         "cost": 7000,
@@ -1460,7 +1378,6 @@
       },
       {
         "name": "Necklace of Ocean Guidance",
-        "expansionId": "1",
         "slot": "Necklace",
         "class": "Major",
         "cost": 10000,
@@ -1476,7 +1393,6 @@
       },
       {
         "name": "Pendant of Reflection",
-        "expansionId": "5",
         "slot": "Combo",
         "class": "Relic",
         "cost": 12000,
@@ -1492,7 +1408,6 @@
       },
       {
         "name": "Still Eye of the Dragon",
-        "expansionId": "1",
         "slot": "Ring",
         "class": "Treasure",
         "cost": 2000,
@@ -1508,7 +1423,6 @@
       },
       {
         "name": "Quiet Eye of the Dragon",
-        "expansionId": "1",
         "slot": "Ring",
         "class": "Treasure",
         "cost": 2000,
@@ -1525,7 +1439,6 @@
       },
       {
         "name": "Ring of Conjuring",
-        "expansionId": "1",
         "slot": "Ring",
         "class": "Treasure",
         "cost": 1000,
@@ -1541,7 +1454,6 @@
       },
       {
         "name": "Ring of Suppression",
-        "expansionId": "5",
         "slot": "Ring",
         "class": "Treasure",
         "cost": 4000,
@@ -1557,7 +1469,6 @@
       },
       {
         "name": "Equestrian's Gloves",
-        "expansionId": "1",
         "slot": "Ring",
         "class": "Minor",
         "cost": 3000,
@@ -1573,7 +1484,6 @@
       },
       {
         "name": "Seal of Sunset",
-        "expansionId": "5",
         "slot": "Ring",
         "class": "Minor",
         "cost": 5000,
@@ -1589,7 +1499,6 @@
       },
       {
         "name": "Diplomat's Ring",
-        "expansionId": "1",
         "slot": "Ring",
         "class": "Major",
         "cost": 5000,
@@ -1605,7 +1514,6 @@
       },
       {
         "name": "Ring of the Wayfarer",
-        "expansionId": "1",
         "slot": "Ring",
         "class": "Major",
         "cost": 5000,
@@ -1621,7 +1529,6 @@
       },
       {
         "name": "Ring of Vitality",
-        "expansionId": "1",
         "slot": "Ring",
         "class": "Treasure",
         "cost": 5000,
@@ -1637,7 +1544,6 @@
       },
       {
         "name": "Ring of Life",
-        "expansionId": "1",
         "slot": "Ring",
         "class": "Minor",
         "cost": 5000,
@@ -1653,7 +1559,6 @@
       },
       {
         "name": "Ring of Infinite Gems",
-        "expansionId": "1",
         "slot": "Ring",
         "class": "Major",
         "cost": 5000,
@@ -1669,7 +1574,6 @@
       },
       {
         "name": "Eversmoking Ring of Sulfur",
-        "expansionId": "1",
         "slot": "Ring",
         "class": "Major",
         "cost": 5000,
@@ -1685,7 +1589,6 @@
       },
       {
         "name": "Ring of Oblivion",
-        "expansionId": "5",
         "slot": "Ring",
         "class": "Major",
         "cost": 7500,
@@ -1701,7 +1604,6 @@
       },
       {
         "name": "Ring of the Magi",
-        "expansionId": "3",
         "slot": "Combo",
         "class": "Relic",
         "cost": 3000,
@@ -1717,7 +1619,6 @@
       },
       {
         "name": "Charm of Eclipse",
-        "expansionId": "5",
         "slot": "Misc",
         "class": "Minor",
         "cost": 5000,
@@ -1733,7 +1634,6 @@
       },
       {
         "name": "Charm of Mana",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 500,
@@ -1749,7 +1649,6 @@
       },
       {
         "name": "Talisman of Mana",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 1000,
@@ -1765,7 +1664,6 @@
       },
       {
         "name": "Mystic Orb of Mana",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 1500,
@@ -1781,7 +1679,6 @@
       },
       {
         "name": "Wizard's Well",
-        "expansionId": "3",
         "slot": "Combo",
         "class": "Relic",
         "cost": 3000,
@@ -1797,7 +1694,6 @@
       },
       {
         "name": "Orb of Silt",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 6000,
@@ -1813,7 +1709,6 @@
       },
       {
         "name": "Orb of the Firmament",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 6000,
@@ -1829,7 +1724,6 @@
       },
       {
         "name": "Orb of Driving Rain",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 6000,
@@ -1845,7 +1739,6 @@
       },
       {
         "name": "Orb of Tempestuous Fire",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 6000,
@@ -1861,7 +1754,6 @@
       },
       {
         "name": "Tome of Earth",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Relic",
         "cost": 20000,
@@ -1877,7 +1769,6 @@
       },
       {
         "name": "Tome of Air",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Relic",
         "cost": 20000,
@@ -1893,7 +1784,6 @@
       },
       {
         "name": "Tome of Water",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Relic",
         "cost": 20000,
@@ -1909,7 +1799,6 @@
       },
       {
         "name": "Tome of Fire",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Relic",
         "cost": 20000,
@@ -1925,7 +1814,6 @@
       },
       {
         "name": "Sphere of Permanence",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 7500,
@@ -1941,7 +1829,6 @@
       },
       {
         "name": "Orb of Inhibition",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Relic",
         "cost": 20000,
@@ -1957,7 +1844,6 @@
       },
       {
         "name": "Orb of Vulnerability",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Relic",
         "cost": 25000,
@@ -1973,7 +1859,6 @@
       },
       {
         "name": "Bird of Perception",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 1000,
@@ -1989,7 +1874,6 @@
       },
       {
         "name": "Stoic Watchman",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 2000,
@@ -2005,7 +1889,6 @@
       },
       {
         "name": "Emblem of Cognizance",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Minor",
         "cost": 3000,
@@ -2021,7 +1904,6 @@
       },
       {
         "name": "Clover of Fortune",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 1000,
@@ -2037,7 +1919,6 @@
       },
       {
         "name": "Ladybird of Luck",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 1000,
@@ -2053,7 +1934,6 @@
       },
       {
         "name": "Cards of Prophecy",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 1000,
@@ -2069,7 +1949,6 @@
       },
       {
         "name": "Hourglass of the Evil Hour",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 2000,
@@ -2085,7 +1964,6 @@
       },
       {
         "name": "Runes of Imminency",
-        "expansionId": "5",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 2000,
@@ -2101,7 +1979,6 @@
       },
       {
         "name": "Demon's Horseshoe",
-        "expansionId": "5",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 2000,
@@ -2117,7 +1994,6 @@
       },
       {
         "name": "Shaman's Puppet",
-        "expansionId": "5",
         "slot": "Misc",
         "class": "Minor",
         "cost": 4000,
@@ -2133,7 +2009,6 @@
       },
       {
         "name": "Glyph of Gallantry",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 1000,
@@ -2149,7 +2024,6 @@
       },
       {
         "name": "Crest of Valor",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 1000,
@@ -2165,7 +2039,6 @@
       },
       {
         "name": "Badge of Courage",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 1000,
@@ -2185,7 +2058,6 @@
       },
       {
         "name": "Spirit of Oppression",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 2000,
@@ -2201,7 +2073,6 @@
       },
       {
         "name": "Hideous Mask",
-        "expansionId": "5",
         "slot": "Misc",
         "class": "Minor",
         "cost": 4000,
@@ -2217,7 +2088,6 @@
       },
       {
         "name": "Spyglass",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 1000,
@@ -2233,7 +2103,6 @@
       },
       {
         "name": "Speculum",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 1000,
@@ -2249,7 +2118,6 @@
       },
       {
         "name": "Golden Bow",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 8000,
@@ -2265,7 +2133,6 @@
       },
       {
         "name": "Bow of Elven Cherrywood",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 2000,
@@ -2281,7 +2148,6 @@
       },
       {
         "name": "Bowstring of the Unicorn's Mane",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Minor",
         "cost": 4000,
@@ -2297,7 +2163,6 @@
       },
       {
         "name": "Angel Feather Arrows",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 6000,
@@ -2313,7 +2178,6 @@
       },
       {
         "name": "Bow of the Sharpshooter",
-        "expansionId": "3",
         "slot": "Combo",
         "class": "Relic",
         "cost": 12000,
@@ -2337,7 +2201,6 @@
       },
       {
         "name": "Vial of Lifeblood",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 10000,
@@ -2353,7 +2216,6 @@
       },
       {
         "name": "Elixir of Life",
-        "expansionId": "3",
         "slot": "Combo",
         "class": "Relic",
         "cost": 20000,
@@ -2377,7 +2239,6 @@
       },
       {
         "name": "Endless Purse of Gold",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 5000,
@@ -2393,7 +2254,6 @@
       },
       {
         "name": "Endless Bag of Gold",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 7500,
@@ -2409,7 +2269,6 @@
       },
       {
         "name": "Endless Sack of Gold",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Relic",
         "cost": 10000,
@@ -2425,7 +2284,6 @@
       },
       {
         "name": "Golden Goose",
-        "expansionId": "5",
         "slot": "Combo",
         "class": "Relic",
         "cost": 22500,
@@ -2441,7 +2299,6 @@
       },
       {
         "name": "Inexhaustible Cart of Lumber",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Minor",
         "cost": 5000,
@@ -2457,7 +2314,6 @@
       },
       {
         "name": "Inexhaustible Cart of Ore",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Minor",
         "cost": 5000,
@@ -2473,7 +2329,6 @@
       },
       {
         "name": "Everpouring Vial of Mercury",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 5000,
@@ -2489,7 +2344,6 @@
       },
       {
         "name": "Cornucopia",
-        "expansionId": "3",
         "slot": "Combo",
         "class": "Relic",
         "cost": 20000,
@@ -2505,7 +2359,6 @@
       },
       {
         "name": "Legs of Legion",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Treasure",
         "cost": 5000,
@@ -2521,7 +2374,6 @@
       },
       {
         "name": "Loins of Legion",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Minor",
         "cost": 5000,
@@ -2537,7 +2389,6 @@
       },
       {
         "name": "Torso of Legion",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Minor",
         "cost": 5000,
@@ -2553,7 +2404,6 @@
       },
       {
         "name": "Arms of Legion",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 5000,
@@ -2569,7 +2419,6 @@
       },
       {
         "name": "Head of Legion",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 5000,
@@ -2585,7 +2434,6 @@
       },
       {
         "name": "Statue of Legion",
-        "expansionId": "3",
         "slot": "Combo",
         "class": "Relic",
         "cost": 25000,
@@ -2605,7 +2453,6 @@
       },
       {
         "name": "Shackles of War",
-        "expansionId": "1",
         "slot": "Misc",
         "class": "Major",
         "cost": 5000,
@@ -2621,7 +2468,6 @@
       },
       {
         "name": "Vial of Dragon Blood",
-        "expansionId": "2",
         "slot": "Misc",
         "class": "Relic",
         "cost": 20000,
@@ -2642,7 +2488,6 @@
       },
       {
         "name": "Sleepkeeper",
-        "expansionId": "5",
         "slot": "Misc",
         "class": "Relic",
         "cost": 50000,
@@ -2658,7 +2503,6 @@
       },
       {
         "name": "Horn of the Abyss",
-        "expansionId": "5",
         "slot": "Misc",
         "class": "Relic",
         "cost": 50000,
