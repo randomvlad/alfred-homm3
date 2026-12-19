@@ -152,6 +152,25 @@ def map_object_row(item):
     return make_row(item, [item["environment"]], details, item["imageFiles"][0])
 
 
+def creature_row(item):
+    name = item["name"]
+    details = lines(
+        f"**Attack Skill:** {item['attack']}",
+        f"**Defense Skill:** {item['defense']}",
+        f"**Damage:** {item['damageMin']}-{item['damageMax']}",
+        f"**Health:** {item['health']}",
+        f"**Speed:** {item['speed']}",
+        f"**Growth:** {item['growth']}",
+        f"**Cost:** {plain(name, format_cost(item['cost']))}",
+        f"**Special:** {plain(name, item['special']) or 'None'}",
+        f"**Town:** {plain(name, item['town'])}",
+        f"**Level:** {item['level']}",
+    )
+    return make_row(
+        item, [item["town"], "creature", f"level {item['level']}", item["special"]], details
+    )
+
+
 def load_items(file_name, key):
     return json.loads((DATA_DIR / file_name).read_text())[key]["items"]
 
@@ -160,6 +179,7 @@ def main():
     artifacts = load_items("artifacts.json", "artifacts")
     dwellings = load_items("externalDwellings.json", "externalDwellings")
     map_objects = load_items("adventureMapObjects.json", "adventureMapObjects")
+    creatures = load_items("creatures.json", "creatures")
 
     parts_by_set = {}
     for item in artifacts:
@@ -172,13 +192,14 @@ def main():
     rows = [artifact_row(item, parts_by_set) for item in artifacts]
     rows += [dwelling_row(item) for item in dwellings]
     rows += [map_object_row(item) for item in map_objects]
+    rows += [creature_row(item) for item in creatures]
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(
         "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n"
     )
     print(
-        f"Wrote {len(artifacts)} artifacts, {len(dwellings)} external dwellings"
-        f" and {len(map_objects)} adventure map objects"
+        f"Wrote {len(artifacts)} artifacts, {len(dwellings)} external dwellings,"
+        f" {len(map_objects)} adventure map objects and {len(creatures)} creatures"
         f" to {OUTPUT.relative_to(ROOT)}"
     )
 
