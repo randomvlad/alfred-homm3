@@ -8,7 +8,8 @@ grid cell and "match" is what the search filter reads. "card" picks which card
 of item_details.json shows the item: "item" shows "imageSrc", "name" and the
 markdown "details", so each type decides what it shows; "skill" shows "name" and
 a level name, image and markdown text per skill level ("skillLevel1", "skillImage1",
-"skillText1", ...). Spells use the "item" card.
+"skillText1", ...); "dwelling" shows "name" with a "Dwelling: " prefix, then
+"imageSrc" at its own size above "details". Spells use the "item" card.
 The "changed" event in items_list.json copies them into the cards. To add a type,
 write a function that returns make_row(...) and call it in main().
 """
@@ -145,8 +146,9 @@ def dwelling_row(item):
             unit_name, cost = plain(name, unit["name"]), plain(name, format_cost(unit["cost"]))
             table.append(f"| {unit_name} | {unit['growth']} / week | {cost} |")
         details = "\n\n".join(["**Recruits**", "\n".join(table), lines(*facts)])
+    details += f"\n\n![]({data_image(name, item['visitingSchemeImageFile'])})"
     unit_words = [u["name"] for u in units]
-    return make_row(item, [item["town"], "dwelling", *unit_words], details)
+    return make_row(item, [item["town"], "dwelling", *unit_words], details, card="dwelling")
 
 
 def map_object_row(item):

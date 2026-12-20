@@ -16,7 +16,8 @@
       "layout": "stack",
       "components": [
         "{file:components/item_card.json}",
-        "{file:components/skill_card.json}"
+        "{file:components/skill_card.json}",
+        "{file:components/dwelling_card.json}"
       ]
     }
   ]

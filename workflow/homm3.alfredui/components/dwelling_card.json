@@ -1,0 +1,50 @@
+{
+  "id": "dwellingCard",
+  "type": "view",
+  "layout": "border",
+  "spacing": 12,
+  "hidden": true,
+  "components": [
+    {
+      "constraints": { "region": "top" },
+      "type": "view",
+      "layout": "border",
+      "spacing": 12,
+      "components": [
+        {
+          "constraints": { "region": "centre", "position": "left", "stretch": "horizontal" },
+          "id": "dwellingName",
+          "type": "label",
+          "colour": "rgb(247, 222, 123)",
+          "font": { "size": 20, "weight": "semibold" }
+        },
+        "{file:components/wiki_button.json}"
+      ]
+    },
+    {
+      "constraints": { "region": "centre" },
+      "type": "view",
+      "layout": "border",
+      "spacing": 12,
+      "components": [
+        {
+          "constraints": { "region": "top", "position": "left" },
+          "id": "dwellingImage",
+          "type": "imageview"
+        },
+        {
+          "constraints": { "region": "centre" },
+          "id": "dwellingText",
+          "type": "markdownarea",
+          "background": null,
+          "colour": "#EFE6CF",
+          "font": { "size": 15 },
+          "lineheightmultiple": 1.0,
+          "linespacing": 4,
+          "paragraphspacing": 10,
+          "autoadjustcontentinsets": false
+        }
+      ]
+    }
+  ]
+}
