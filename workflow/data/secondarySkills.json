@@ -1,6 +1,6 @@
 {
   "secondarySkills": {
-    "generatedOn": "2026-12-20T06:25:49+00:00",
+    "generatedOn": "2026-12-20T06:55:03+00:00",
     "count": 30,
     "items": [
       {
@@ -77,12 +77,12 @@
           },
           {
             "level": "Advanced",
-            "description": "Gives the hero control of the Ballista, Arrow Towers, and the Cannon. The Ballista shoots twice and has a 75% chance to inflict 200% base Damage. The Cannon has an increased chance to hit fortifications and inflicts 200% base Damage to creatures. The Ballista and the Cannon cannot be dealt more than 40% of their Health as Damage from any single damage source.",
+            "description": "The Ballista shoots twice and has a 75% chance to inflict 200% base Damage. The Cannon has an increased chance to hit fortifications and inflicts 200% base Damage to creatures.",
             "imageFile": "images/secondarySkills/Advanced_Artillery_large.png"
           },
           {
             "level": "Expert",
-            "description": "Gives the hero control of the Ballista, Arrow Towers, and the Cannon. The Ballista shoots twice and has a 100% chance to inflict 200% base Damage. The Cannon precisely hits fortifications at maximum Damage and inflicts 300% base Damage to creatures. The Ballista and the Cannon cannot be dealt more than 40% of their Health as Damage from any single damage source.",
+            "description": "The Ballista shoots twice and has a 100% chance to inflict 200% base Damage. The Cannon precisely hits fortifications at maximum Damage and inflicts 300% base Damage to creatures.",
             "imageFile": "images/secondarySkills/Expert_Artillery_large.png"
           }
         ]

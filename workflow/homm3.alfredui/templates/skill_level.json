@@ -23,13 +23,16 @@
           "type": "imageview"
         },
         {
-          "constraints": { "region": "centre", "position": "top", "stretch": "horizontal" },
+          "constraints": { "region": "centre" },
           "id": "skillText{param:n}",
-          "type": "label",
+          "type": "markdownarea",
+          "background": null,
           "colour": "#EFE6CF",
           "font": { "size": 14 },
-          "linebreak": "wordwrap",
-          "textalign": "left"
+          "lineheightmultiple": 1.0,
+          "linespacing": 2,
+          "paragraphspacing": 4,
+          "autoadjustcontentinsets": false
         }
       ]
     }

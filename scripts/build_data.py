@@ -7,7 +7,7 @@ Every item type ends up with the same keys. "image.image" sets the image of the
 grid cell and "match" is what the search filter reads. "card" picks which card
 of item_details.json shows the item: "item" shows "imageSrc", "name" and the
 markdown "details", so each type decides what it shows; "skill" shows "name" and
-a level name, image and plain text per skill level ("skillLevel1", "skillImage1",
+a level name, image and markdown text per skill level ("skillLevel1", "skillImage1",
 "skillText1", ...).
 The "changed" event in items_list.json copies them into the cards. To add a type,
 write a function that returns make_row(...) and call it in main().
@@ -185,7 +185,8 @@ def skill_row(item):
     for n, level in enumerate(levels, 1):
         row[f"skillLevel{n}"] = level["level"]
         row[f"skillImage{n}"] = data_image(name, level["imageFile"])
-        row[f"skillText{n}"] = level["description"]
+        # The level text is a markdownarea, so it scrolls when it is too long.
+        row[f"skillText{n}"] = lines(*plain(name, level["description"]).split("\n"))
     return row
 
 
