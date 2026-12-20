@@ -1,0 +1,1688 @@
+{
+  "spells": {
+    "generatedOn": "2026-12-20T08:50:38+00:00",
+    "count": 70,
+    "items": [
+      {
+        "name": "Magic Arrow",
+        "school": "All",
+        "type": "Combat Damage",
+        "level": "1st",
+        "cost": "5/4",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Causes a bolt of magical energy to strike the selected enemy unit, dealing (10 + (power x 10)) damage to it."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Causes a bolt of magical energy to strike the selected enemy unit, dealing (20 + (power x 10)) damage to it."
+          },
+          {
+            "type": "Expert",
+            "effect": "Causes a bolt of magical energy to strike the selected enemy unit, dealing (30 + (power x 10)) damage to it."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Magic_Arrow",
+        "imageFile": "images/spells/Magic_Arrow.png"
+      },
+      {
+        "name": "Lightning Bolt",
+        "school": "Air Magic",
+        "type": "Combat Damage",
+        "level": "2nd",
+        "cost": "10/8",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Causes a bolt of lightning to strike the selected unit, dealing (10 + (power x 25)) damage to it."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Causes a bolt of lightning to strike the selected unit, dealing (20 + (power x 25)) damage to it."
+          },
+          {
+            "type": "Expert",
+            "effect": "Causes a bolt of lightning to strike the selected unit, dealing (50 + (power x 25)) damage to it."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Lightning_Bolt",
+        "imageFile": "images/spells/Lightning_Bolt.png"
+      },
+      {
+        "name": "Destroy Undead",
+        "school": "Air Magic",
+        "type": "Combat Damage",
+        "level": "3rd",
+        "cost": "15/12",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "All undead troops receive (10 + (power x 10)) damage."
+          },
+          {
+            "type": "Advanced",
+            "effect": "All undead troops receive (20 + (power x 10)) damage."
+          },
+          {
+            "type": "Expert",
+            "effect": "All undead troops receive (50 + (power x 10)) damage."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Destroy_Undead",
+        "imageFile": "images/spells/Destroy_Undead.png"
+      },
+      {
+        "name": "Chain Lightning",
+        "school": "Air Magic",
+        "type": "Combat Damage",
+        "level": "4th",
+        "cost": "24/20",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Lightning bolt strikes target troop for (25 + (power x 40)) damage. Bolt strikes four troops."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Lightning bolt strikes target troop for (50 + (power x 40)) damage. Bolt strikes five troops."
+          },
+          {
+            "type": "Expert",
+            "effect": "Lightning bolt strikes target troop for (100 + (power x 40)) damage. Bolt strikes five troops."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Chain_Lightning",
+        "imageFile": "images/spells/Chain_Lightning.png"
+      },
+      {
+        "name": "Titan's Lightning Bolt",
+        "school": "Air Magic",
+        "type": "Combat Damage",
+        "level": "5th",
+        "cost": "0/0",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Does 600 damage. Requires Titan's Thunder."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Does 600 damage. Requires Titan's Thunder."
+          },
+          {
+            "type": "Expert",
+            "effect": "Does 600 damage. Requires Titan's Thunder."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Titan%27s_Lightning_Bolt",
+        "imageFile": "images/spells/Titan's_Lightning_Bolt.png"
+      },
+      {
+        "name": "Death Ripple",
+        "school": "Earth Magic",
+        "type": "Combat Damage",
+        "level": "2nd",
+        "cost": "10/8",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Sends a wave of death across the battlefield which damages all non-undead units, dealing (10 + (power x 5)) damage to them."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Sends a wave of death across the battlefield which damages all non-undead units, dealing (20 + (power x 5)) damage to them."
+          },
+          {
+            "type": "Expert",
+            "effect": "Sends a wave of death across the battlefield which damages all non-undead units, dealing (30 + (power x 5)) damage to them."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Death_Ripple",
+        "imageFile": "images/spells/Death_Ripple.png"
+      },
+      {
+        "name": "Meteor Shower",
+        "school": "Earth Magic",
+        "type": "Combat Damage",
+        "level": "4th",
+        "cost": "16/12",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Troops in target hex and adjacent hexes take (25 + (power x 25)) damage."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Troops in target hex and adjacent hexes take (50 + (power x 25)) damage."
+          },
+          {
+            "type": "Expert",
+            "effect": "Troops in target hex and adjacent hexes take (100 + (power x 25)) damage."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Meteor_Shower",
+        "imageFile": "images/spells/Meteor_Shower.png"
+      },
+      {
+        "name": "Implosion",
+        "school": "Earth Magic",
+        "type": "Combat Damage",
+        "level": "5th",
+        "cost": "30/25",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Target enemy troop receives (100 + (power × 75)) damage."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Target enemy troop receives (200 + (power × 75)) damage."
+          },
+          {
+            "type": "Expert",
+            "effect": "Target enemy troop receives (300 + (power × 75)) damage."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Implosion",
+        "imageFile": "images/spells/Implosion.png"
+      },
+      {
+        "name": "Fire Wall",
+        "school": "Fire Magic",
+        "type": "Combat Damage",
+        "level": "2nd",
+        "cost": "8/6",
+        "duration": "2 rounds",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Places a 2-hex wildfire on the battlefield at a point specified by the caster. Any units passing through the wall take (10 + (power x 15)) damage."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Places a 3-hex wildfire on the battlefield at a point specified by the caster. Any units passing through the wall take (20 + (power x 15)) damage."
+          },
+          {
+            "type": "Expert",
+            "effect": "Places a 3-hex wildfire on the battlefield at a point specified by the caster. Any units passing through the wall take (50 + (power x 15)) damage."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Fire_Wall",
+        "imageFile": "images/spells/Fire_Wall.png"
+      },
+      {
+        "name": "Fireball",
+        "school": "Fire Magic",
+        "type": "Combat Damage",
+        "level": "3rd",
+        "cost": "15/12",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Troops within target hex and adjacent hexes take (15 + (power x 10)) damage."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Troops within target hex and adjacent hexes take (30 + (power x 10)) damage."
+          },
+          {
+            "type": "Expert",
+            "effect": "Troops within target hex and adjacent hexes take (60 + (power x 10)) damage."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Fireball",
+        "imageFile": "images/spells/Fireball.png"
+      },
+      {
+        "name": "Land Mine",
+        "school": "Fire Magic",
+        "type": "Combat Damage",
+        "level": "3rd",
+        "cost": "18/15",
+        "duration": "Until touched",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Landmines are placed in four random hexes on the battlefield. A troop stepping on a mine takes ((Power x 10) + 25) damage. Enemy creatures battling on their native terrain can see the mines and can cross them safely. To all others they are invisible."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as basic effect, except that six mines are placed, and damage is ((Power x 10) + 50)."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as basic effect, except that eight mines are placed, and damage is ((Power x 10) + 100)."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Land_Mine",
+        "imageFile": "images/spells/Land_Mine.png"
+      },
+      {
+        "name": "Armageddon",
+        "school": "Fire Magic",
+        "type": "Combat Damage",
+        "level": "4th",
+        "cost": "24/20",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "All troops take (30 + (power × 40)) points of damage."
+          },
+          {
+            "type": "Advanced",
+            "effect": "All troops take (60 + (power × 40)) points of damage."
+          },
+          {
+            "type": "Expert",
+            "effect": "All troops take (120 + (power × 40)) points of damage."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Armageddon",
+        "imageFile": "images/spells/Armageddon.png"
+      },
+      {
+        "name": "Inferno",
+        "school": "Fire Magic",
+        "type": "Combat Damage",
+        "level": "4th",
+        "cost": "16/12",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Strikes target hex and all hexes within two hexes for (20 + (power x 10)) damage."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Strikes target hex and all hexes within two hexes for (40 + (power x 10)) damage."
+          },
+          {
+            "type": "Expert",
+            "effect": "Strikes target hex and all hexes within two hexes for (80 + (power x 10)) damage."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Inferno_(spell)",
+        "imageFile": "images/spells/Inferno.png"
+      },
+      {
+        "name": "Ice Bolt",
+        "school": "Water Magic",
+        "type": "Combat Damage",
+        "level": "2nd",
+        "cost": "8/6",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Drains the body heat from the selected enemy unit, dealing (10 + (power x 20)) damage to it."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Drains the body heat from the selected enemy unit, dealing (20 + (power x 20)) damage to it."
+          },
+          {
+            "type": "Expert",
+            "effect": "Drains the body heat from the selected enemy unit, dealing (50 + (power x 20)) damage to it."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ice_Bolt",
+        "imageFile": "images/spells/Ice_Bolt.png"
+      },
+      {
+        "name": "Frost Ring",
+        "school": "Water Magic",
+        "type": "Combat Damage",
+        "level": "3rd",
+        "cost": "12/9",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Troops in hexes surrounding target hex receive (15 + (power x 10)) in damage. Target hex is unaffected."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Troops in hexes surrounding target hex receive (30 + (power x 10)) in damage. Target hex is unaffected."
+          },
+          {
+            "type": "Expert",
+            "effect": "Troops in hexes surrounding target hex receive (60 + (power x 10)) in damage. Target hex is unaffected."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Frost_Ring",
+        "imageFile": "images/spells/Frost_Ring.png"
+      },
+      {
+        "name": "Haste",
+        "school": "Air Magic",
+        "type": "Combat Utility",
+        "level": "1st",
+        "cost": "6/5",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Increases the speed of the selected allied unit by 3."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Increases the speed of the selected allied unit by 5."
+          },
+          {
+            "type": "Expert",
+            "effect": "Increases the speed of all allied units by 5."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Haste",
+        "imageFile": "images/spells/Haste.png"
+      },
+      {
+        "name": "Disrupting Ray",
+        "school": "Air Magic",
+        "type": "Combat Utility",
+        "level": "2nd",
+        "cost": "10/8",
+        "duration": "until end of combat",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Reduces the selected enemy unit's defense strength by 3. A single enemy may be targeted multiple times by this spell."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Reduces the selected enemy unit's defense strength by 4. A single enemy may be targeted multiple times by this spell."
+          },
+          {
+            "type": "Expert",
+            "effect": "Reduces the selected enemy unit's defense strength by 5. A single enemy may be targeted multiple times by this spell."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Disrupting_Ray",
+        "imageFile": "images/spells/Disrupting_Ray.png"
+      },
+      {
+        "name": "Fortune",
+        "school": "Air Magic",
+        "type": "Combat Utility",
+        "level": "2nd",
+        "cost": "7/5",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Increases the selected friendly unit's luck by 1."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Increases the selected friendly unit's luck by 2."
+          },
+          {
+            "type": "Expert",
+            "effect": "Increases the luck of all friendly units by 2."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Fortune",
+        "imageFile": "images/spells/Fortune.png"
+      },
+      {
+        "name": "Precision",
+        "school": "Air Magic",
+        "type": "Combat Utility",
+        "level": "2nd",
+        "cost": "8/6",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Increases the selected friendly ranged unit's attack strength for ranged attacks by 3."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Increases the selected friendly ranged unit's attack strength for ranged attacks by 6."
+          },
+          {
+            "type": "Expert",
+            "effect": "Increases the attack strength for ranged attacks of all friendly ranged units by 6."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Precision",
+        "imageFile": "images/spells/Precision.png"
+      },
+      {
+        "name": "Protection from Air",
+        "school": "Air Magic",
+        "type": "Combat Utility",
+        "level": "2nd",
+        "cost": "7/5",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Protects the selected friendly unit, reducing damage it receives from Air spells by 50%."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Protects the selected friendly unit, reducing damage it receives from Air spells by 75%."
+          },
+          {
+            "type": "Expert",
+            "effect": "Protects all friendly units, reducing damage they receives from Air spells by 75%."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Protection_from_Air",
+        "imageFile": "images/spells/Protection_from_Air.png"
+      },
+      {
+        "name": "Air Shield",
+        "school": "Air Magic",
+        "type": "Combat Utility",
+        "level": "3rd",
+        "cost": "12/9",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Target, allied troop takes 25% less damage from ranged attacks."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Target, allied troop takes 50% less damage from ranged attacks."
+          },
+          {
+            "type": "Expert",
+            "effect": "All allied troops takes 50% less damage from ranged attacks."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Air_Shield",
+        "imageFile": "images/spells/Air_Shield.png"
+      },
+      {
+        "name": "Hypnotize",
+        "school": "Air Magic",
+        "type": "Combat Utility",
+        "level": "3rd",
+        "cost": "18/15",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Target, enemy troop of less than (10 + (power x 25)) health is put under your control."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Target, enemy troop of less than (20 + (power x 25)) health is put under your control."
+          },
+          {
+            "type": "Expert",
+            "effect": "Target, enemy troop of less than (50 + (power x 25)) health is put under your control."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Hypnotize",
+        "imageFile": "images/spells/Hypnotize.png"
+      },
+      {
+        "name": "Counterstrike",
+        "school": "Air Magic",
+        "type": "Combat Utility",
+        "level": "4th",
+        "cost": "24/20",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Target, allied troop can retaliate against one additional attack per round."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Target, allied troop can retaliate against two additional attacks per round."
+          },
+          {
+            "type": "Expert",
+            "effect": "All allied troops can retaliate against two additional attacks per round."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Counterstrike",
+        "imageFile": "images/spells/Counterstrike.png"
+      },
+      {
+        "name": "Magic Mirror",
+        "school": "Air Magic",
+        "type": "Combat Utility",
+        "level": "5th",
+        "cost": "25/20",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Enemy spells cast on targeted, allied troop has a 20% chance of being redirected to a random enemy troop."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Enemy spells cast on targeted, allied troop has a 30% chance of being redirected to a random enemy troop."
+          },
+          {
+            "type": "Expert",
+            "effect": "Enemy spells cast on targeted, allied troop has a 40% chance of being redirected to a random enemy troop."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Magic_Mirror",
+        "imageFile": "images/spells/Magic_Mirror.png"
+      },
+      {
+        "name": "Summon Air Elemental",
+        "school": "Air Magic",
+        "type": "Combat Utility",
+        "level": "5th",
+        "cost": "25/20",
+        "duration": "until end of combat",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Summons a troop of air elementals containing creatures amount of (power x 2)."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Summons a troop of air elementals containing creatures amount of (power x 3)."
+          },
+          {
+            "type": "Expert",
+            "effect": "Summons a troop of air elementals containing creatures amount of (power x 4)."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Summon_Air_Elemental",
+        "imageFile": "images/spells/Summon_Air_Elemental.png"
+      },
+      {
+        "name": "Shield",
+        "school": "Earth Magic",
+        "type": "Combat Utility",
+        "level": "1st",
+        "cost": "5/4",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Shields a selected friendly unit, reducing the amount of damage it received from hand-to-hand attacks by 15%."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Shields a selected friendly unit, reducing the amount of damage it received from hand-to-hand attacks by 30%."
+          },
+          {
+            "type": "Expert",
+            "effect": "Shields all friendly units, reducing the amount of damage they received from hand-to-hand attacks by 30%."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Shield",
+        "imageFile": "images/spells/Shield.png"
+      },
+      {
+        "name": "Slow",
+        "school": "Earth Magic",
+        "type": "Combat Utility",
+        "level": "1st",
+        "cost": "6/5",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Reduces the speed of the selected enemy unit by 25%."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Reduces the speed of the selected enemy unit to 50% + 1."
+          },
+          {
+            "type": "Expert",
+            "effect": "Reduces the speed of all enemy units to 50% + 1."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Slow",
+        "imageFile": "images/spells/Slow.png"
+      },
+      {
+        "name": "Stone Skin",
+        "school": "Earth Magic",
+        "type": "Combat Utility",
+        "level": "1st",
+        "cost": "5/4",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Increases the selected friendly unit's defense strength by 3."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Increases the selected friendly unit's defense strength by 6."
+          },
+          {
+            "type": "Expert",
+            "effect": "Increases the defense strength of all friendly units by 6."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Stone_Skin",
+        "imageFile": "images/spells/Stone_Skin.png"
+      },
+      {
+        "name": "Quicksand",
+        "school": "Earth Magic",
+        "type": "Combat Utility",
+        "level": "2nd",
+        "cost": "8/6",
+        "duration": "until end of combat",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Quicksand pits are placed in 4 random hexes."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Quicksand pits are placed in 6 random hexes."
+          },
+          {
+            "type": "Expert",
+            "effect": "Quicksand pits are placed in 8 random hexes."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Quicksand",
+        "imageFile": "images/spells/Quicksand.png"
+      },
+      {
+        "name": "Animate Dead",
+        "school": "Earth Magic",
+        "type": "Combat Utility",
+        "level": "3rd",
+        "cost": "15/12",
+        "duration": "permanent",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Reanimates (30 + (power × 50)) health points worth of killed undead creatures in target, allied troop."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Reanimates (60 + (power × 50)) health points worth of killed undead creatures in target, allied troop."
+          },
+          {
+            "type": "Expert",
+            "effect": "Reanimates (160 + (power × 50)) health points worth of killed undead creatures in target, allied troop."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Animate_Dead",
+        "imageFile": "images/spells/Animate_Dead.png"
+      },
+      {
+        "name": "Anti-Magic",
+        "school": "Earth Magic",
+        "type": "Combat Utility",
+        "level": "3rd",
+        "cost": "15/12",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Target, allied troop becomes immune to spells level 1-3."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Target, allied troop becomes immune to spells level 1-4."
+          },
+          {
+            "type": "Expert",
+            "effect": "Target, allied troop becomes immune to spells level 1-5."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Anti-Magic",
+        "imageFile": "images/spells/Anti-Magic.png"
+      },
+      {
+        "name": "Earthquake",
+        "school": "Earth Magic",
+        "type": "Combat Utility",
+        "level": "3rd",
+        "cost": "20/17",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Does one point of damage to two random walls/arrow towers during siege combat."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Does one point of damage to three random walls/arrow towers during siege combat."
+          },
+          {
+            "type": "Expert",
+            "effect": "Does one point of damage to four random walls/arrow towers during siege combat."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Earthquake",
+        "imageFile": "images/spells/Earthquake.png"
+      },
+      {
+        "name": "Force Field",
+        "school": "Earth Magic",
+        "type": "Combat Utility",
+        "level": "3rd",
+        "cost": "12/9",
+        "duration": "2 rounds",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "A two hex-wide force wall is created at target hex. Movement through these hexes is blocked."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as basic effect, except the force wall is three hexes wide."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as advanced effect."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Force_Field",
+        "imageFile": "images/spells/Force_Field.png"
+      },
+      {
+        "name": "Protection from Earth",
+        "school": "Earth Magic",
+        "type": "Combat Utility",
+        "level": "3rd",
+        "cost": "12/9",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Protects the selected friendly unit, reducing damage it receives from Earth spells by 50%."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Protects the selected friendly unit, reducing damage it receives from Earth spells by 75%."
+          },
+          {
+            "type": "Expert",
+            "effect": "Protects all friendly units, reducing damage they receives from Earth spells by 75%."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Protection_from_Earth",
+        "imageFile": "images/spells/Protection_from_Earth.png"
+      },
+      {
+        "name": "Resurrection",
+        "school": "Earth Magic",
+        "type": "Combat Utility",
+        "level": "4th",
+        "cost": "20/16",
+        "duration": "combat/permanent",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Target, allied living troop with dead creatures has (40 + (power x 50)) health worth of creatures restored to life for the duration of the current battle."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as basic effect, except that (80 + (power x 50)) health worth of creatures are restored permanently."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as advanced effect, except that (160 + (power x 50)) health worth of creatures are restored permanently."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Resurrection",
+        "imageFile": "images/spells/Resurrection.png"
+      },
+      {
+        "name": "Sorrow",
+        "school": "Earth Magic",
+        "type": "Combat Utility",
+        "level": "4th",
+        "cost": "16/12",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Target, enemy troop's morale rating is reduced by 1."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Target, enemy troop's morale rating is reduced by 2."
+          },
+          {
+            "type": "Expert",
+            "effect": "All enemy troops' morale rating are reduced by 2."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Sorrow",
+        "imageFile": "images/spells/Sorrow.png"
+      },
+      {
+        "name": "Summon Earth Elemental",
+        "school": "Earth Magic",
+        "type": "Combat Utility",
+        "level": "5th",
+        "cost": "25/20",
+        "duration": "combat",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "A troop containing (power x 2) earth elementals appears on the side of the casting player."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as basic effect, except that (power x 2.5) earth elementals are summoned."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as basic effect, except that (power x 3) earth elementals are summoned."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Summon_Earth_Elemental",
+        "imageFile": "images/spells/Summon_Earth_Elemental.png"
+      },
+      {
+        "name": "Bloodlust",
+        "school": "Fire Magic",
+        "type": "Combat Utility",
+        "level": "1st",
+        "cost": "5/4",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Increases the selected friendly unit's attack strength for hand-to-hand attacks by 3."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Increases the selected friendly unit's attack strength for hand-to-hand attacks by 6."
+          },
+          {
+            "type": "Expert",
+            "effect": "Increases the attack strength for hand-to-hand attacks of all friendly units by 6."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Bloodlust",
+        "imageFile": "images/spells/Bloodlust.png"
+      },
+      {
+        "name": "Curse",
+        "school": "Fire Magic",
+        "type": "Combat Utility",
+        "level": "1st",
+        "cost": "6/5",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Causes the selected enemy unit to inflict minimum damage when attacking."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Causes the selected enemy unit to inflict (minimum damage -1) when attacking. Base damage for each creature cannot be reduced to below 1."
+          },
+          {
+            "type": "Expert",
+            "effect": "Causes all enemy units to inflict (minimum damage -1) when attacking. Base damage for each creature cannot be reduced to below 1."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Curse",
+        "imageFile": "images/spells/Curse.png"
+      },
+      {
+        "name": "Protection from Fire",
+        "school": "Fire Magic",
+        "type": "Combat Utility",
+        "level": "1st",
+        "cost": "5/4",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Protects the selected friendly unit, reducing damage it receives from Fire spells by 50%."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Protects the selected friendly unit, reducing damage it receives from Fire spells by 75%."
+          },
+          {
+            "type": "Expert",
+            "effect": "Protects all friendly units, reducing damage they receives from Fire spells by 75%."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Protection_from_Fire",
+        "imageFile": "images/spells/Protection_from_Fire.png"
+      },
+      {
+        "name": "Blind",
+        "school": "Fire Magic",
+        "type": "Combat Utility",
+        "level": "2nd",
+        "cost": "10/8",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Blinds the selected enemy unit so that it cannot act until attacked, dispelled or effect wears off. Deactivating attack is retaliated at 50% of base attack rating."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Blinds the selected enemy unit so that it cannot act until attacked, dispelled or effect wears off. Deactivating attack is retaliated at 25% of base attack rating."
+          },
+          {
+            "type": "Expert",
+            "effect": "Blinds the selected enemy unit so that it cannot act until attacked, dispelled or effect wears off. Deactivating attack is not retaliated."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Blind",
+        "imageFile": "images/spells/Blind.png"
+      },
+      {
+        "name": "Misfortune",
+        "school": "Fire Magic",
+        "type": "Combat Utility",
+        "level": "3rd",
+        "cost": "12/9",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Luck of target, enemy troop is reduced by one."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Luck of target, enemy troop is reduced by two."
+          },
+          {
+            "type": "Expert",
+            "effect": "Luck of all enemy troops is reduced by two."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Misfortune",
+        "imageFile": "images/spells/Misfortune.png"
+      },
+      {
+        "name": "Berserk",
+        "school": "Fire Magic",
+        "type": "Combat Utility",
+        "level": "4th",
+        "cost": "20/16",
+        "duration": "1 attack",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Target attacks nearest troop. 1 hex affected."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Target attacks nearest troop. All creatures in a 2 hex radius affected."
+          },
+          {
+            "type": "Expert",
+            "effect": "Target attacks nearest troop. All creatures in a 3 hex radius affected."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Berserk",
+        "imageFile": "images/spells/Berserk.png"
+      },
+      {
+        "name": "Fire Shield",
+        "school": "Fire Magic",
+        "type": "Combat Utility",
+        "level": "4th",
+        "cost": "16/12",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "20% of hand-to-hand damage inflicted on target, allied troop is counter-inflicted on attackers of the troop."
+          },
+          {
+            "type": "Advanced",
+            "effect": "25% of hand-to-hand damage inflicted on target, allied troop is counter-inflicted on attackers of the troop."
+          },
+          {
+            "type": "Expert",
+            "effect": "30% of hand-to-hand damage inflicted on target, allied troop is counter-inflicted on attackers of the troop."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Fire_Shield",
+        "imageFile": "images/spells/Fire_Shield.png"
+      },
+      {
+        "name": "Frenzy",
+        "school": "Fire Magic",
+        "type": "Combat Utility",
+        "level": "4th",
+        "cost": "16/12",
+        "duration": "Until target troop's action turn in the next round",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Target troop's attack rating is increased by 100% of the troop's defense rating, and its defense rating is reduced to zero."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Target troop's attack rating is increased by 150% of the troop's defense rating, and its defense rating is reduced to zero."
+          },
+          {
+            "type": "Expert",
+            "effect": "Target troop's attack rating is increased by 200% of the troop's defense rating, and its defense rating is reduced to zero."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Frenzy",
+        "imageFile": "images/spells/Frenzy.png"
+      },
+      {
+        "name": "Slayer",
+        "school": "Fire Magic",
+        "type": "Combat Utility",
+        "level": "4th",
+        "cost": "16/12",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Target allied troop's Attack rating is increased by eight against Behemoths, Dragons, Hydras, Firebirds, Sea Serpents, and Couatls."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as basic effect, except the Attack bonus also affects Angels and Devils."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as advanced effect, except the Attack bonus also affects Giants, Dreadnoughts, and Jotunns."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Slayer",
+        "imageFile": "images/spells/Slayer.png"
+      },
+      {
+        "name": "Sacrifice",
+        "school": "Fire Magic",
+        "type": "Combat Utility",
+        "level": "5th",
+        "cost": "25/20",
+        "duration": "permanent",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Target non-undead troop is sacrificed (destroyed). Then, another target dead troop has ((power + destroyed troop's base health + 3) x # of creatures sacrificed) in health total of creatures returned to life."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Target non-undead troop is sacrificed (destroyed). Then, another target dead troop has ((power + destroyed troop's base health + 6) x # of creatures sacrificed) in health total of creatures returned to life."
+          },
+          {
+            "type": "Expert",
+            "effect": "Target non-undead troop is sacrificed (destroyed). Then, another target dead troop has ((power + destroyed troop's base health + 10) x # of creatures sacrificed) in health total of creatures returned to life."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Sacrifice",
+        "imageFile": "images/spells/Sacrifice.png"
+      },
+      {
+        "name": "Summon Fire Elemental",
+        "school": "Fire Magic",
+        "type": "Combat Utility",
+        "level": "5th",
+        "cost": "25/20",
+        "duration": "combat",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "A troop containing (power x 2) fire elementals appears on the side of the casting player."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as basic effect, except that (power x 2.5) fire elementals are summoned."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as basic effect, except that (power x 3) fire elementals are summoned."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Summon_Fire_Elemental",
+        "imageFile": "images/spells/Summon_Fire_Elemental.png"
+      },
+      {
+        "name": "Bless",
+        "school": "Water Magic",
+        "type": "Combat Utility",
+        "level": "1st",
+        "cost": "5/4",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Causes the selected friendly unit to inflict maximum damage when it attacks."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Causes the selected friendly unit to inflict (maximum damage + 1) when it attacks."
+          },
+          {
+            "type": "Expert",
+            "effect": "Causes all friendly units to inflict (maximum damage + 1) when they attack."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Bless",
+        "imageFile": "images/spells/Bless.png"
+      },
+      {
+        "name": "Cure",
+        "school": "Water Magic",
+        "type": "Combat Utility",
+        "level": "1st",
+        "cost": "6/5",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Removes all negative spell effects from the selected friendly unit and heals it for (10 + (power x 5)) health points."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Removes all negative spell effects from the selected friendly unit and heals it for (20 + (power x 5)) health points."
+          },
+          {
+            "type": "Expert",
+            "effect": "Removes all negative spell effects from all friendly units and heals them for (30 + (power x 5)) health points."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Cure",
+        "imageFile": "images/spells/Cure.png"
+      },
+      {
+        "name": "Dispel",
+        "school": "Water Magic",
+        "type": "Combat Utility",
+        "level": "1st",
+        "cost": "5/4",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Removes all spell effects from the selected friendly unit."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Removes all spell effects from the selected friendly or enemy unit."
+          },
+          {
+            "type": "Expert",
+            "effect": "Removes all spell effects from all units on the battlefield."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Dispel",
+        "imageFile": "images/spells/Dispel.png"
+      },
+      {
+        "name": "Protection from Water",
+        "school": "Water Magic",
+        "type": "Combat Utility",
+        "level": "1st",
+        "cost": "5/4",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Protects the selected friendly unit, reducing damage it receives from Water spells by 50%."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Protects the selected friendly unit, reducing damage it receives from Water spells by 75%."
+          },
+          {
+            "type": "Expert",
+            "effect": "Protects all friendly units, reducing damage they receives from Water spells by 75%."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Protection_from_Water",
+        "imageFile": "images/spells/Protection_from_Water.png"
+      },
+      {
+        "name": "Remove Obstacle",
+        "school": "Water Magic",
+        "type": "Combat Utility",
+        "level": "2nd",
+        "cost": "7/5",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Removes any non-magic obstacle of the caster's choice from the battlefield. Integrated obstacles, such as cliffs are not affected."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Removes any non-magic obstacle or Fire Wall of the caster's choice from the battlefield. Integrated obstacles, such as cliffs are not affected."
+          },
+          {
+            "type": "Expert",
+            "effect": "Removes any non-magic or magical obstacle of the caster's choice from the battlefield. Integrated obstacles, such as cliffs are not affected."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Remove_Obstacle",
+        "imageFile": "images/spells/Remove_Obstacle.png"
+      },
+      {
+        "name": "Weakness",
+        "school": "Water Magic",
+        "type": "Combat Utility",
+        "level": "2nd",
+        "cost": "8/6",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Reduces the selected enemy unit's attack strength by 3."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Reduces the selected enemy unit's attack strength by 6."
+          },
+          {
+            "type": "Expert",
+            "effect": "Reduces the attack strength of all enemy units by 6."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Weakness",
+        "imageFile": "images/spells/Weakness.png"
+      },
+      {
+        "name": "Forgetfulness",
+        "school": "Water Magic",
+        "type": "Combat Utility",
+        "level": "3rd",
+        "cost": "12/9",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "50% of the creatures in target, enemy troop, with ranged attack forget to shoot and how to use melee attack."
+          },
+          {
+            "type": "Advanced",
+            "effect": "100% of creatures in target enemy troop with ranged attack cannot use their ranged attacks. Half of them forget how to use melee attack."
+          },
+          {
+            "type": "Expert",
+            "effect": "All enemy troops with ranged attacks cannot use their ranged attacks. Half of each of them forget how to use melee attack."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Forgetfulness",
+        "imageFile": "images/spells/Forgetfulness.png"
+      },
+      {
+        "name": "Mirth",
+        "school": "Water Magic",
+        "type": "Combat Utility",
+        "level": "3rd",
+        "cost": "12/9",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Morale of target allied troop is increased by one."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Morale of target allied troop is increased by two."
+          },
+          {
+            "type": "Expert",
+            "effect": "Morale of all allied troops is increased by two."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Mirth",
+        "imageFile": "images/spells/Mirth.png"
+      },
+      {
+        "name": "Teleport",
+        "school": "Water Magic",
+        "type": "Combat Utility",
+        "level": "3rd",
+        "cost": "15/12/6/3",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Target allied troop instantly moves to an unoccupied target hex. Troop cannot teleport over walls or moats."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as Basic Effect, except troop can teleport over moats (but not walls)."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as Basic Effect, troop can teleport to any unoccupied hex with no restrictions."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Teleport",
+        "imageFile": "images/spells/Teleport.png"
+      },
+      {
+        "name": "Clone",
+        "school": "Water Magic",
+        "type": "Combat Utility",
+        "level": "4th",
+        "cost": "24/20",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Creates a duplicate of target, allied troop level 1-5. The duplicate can attack but is dispelled if it receives any damage."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as Basic Effect, except the duplicate may be of a level 1-6 troop."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as Basic Effect, except the duplicate may be of a level 1-7 troop."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Clone",
+        "imageFile": "images/spells/Clone.png"
+      },
+      {
+        "name": "Prayer",
+        "school": "Water Magic",
+        "type": "Combat Utility",
+        "level": "4th",
+        "cost": "16/12",
+        "duration": "1 rnd/sp",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Target, allied troop's attack, defense, and speed ratings are increased by 2."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Target, allied troop's attack, defense, and speed ratings are increased by 4."
+          },
+          {
+            "type": "Expert",
+            "effect": "All allied troop's attack, defense, and speed ratings are increased by 4."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Prayer",
+        "imageFile": "images/spells/Prayer.png"
+      },
+      {
+        "name": "Summon Water Elemental",
+        "school": "Water Magic",
+        "type": "Combat Utility",
+        "level": "5th",
+        "cost": "25/20",
+        "duration": "combat",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "A troop containing (power x 2) Water Elementals appears on the side of the casting player. Only one type of elemental can be summoned."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as basic effect, except that (power x 3) Water Elementals are summoned."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as basic effect, except that (power x 4) Water Elementals are summoned."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Summon_Water_Elemental",
+        "imageFile": "images/spells/Summon_Water_Elemental.png"
+      },
+      {
+        "name": "Visions",
+        "school": "All",
+        "type": "Adventure Map",
+        "level": "2nd",
+        "cost": "4/2",
+        "duration": "1 day",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Displays number of monsters in a wandering monster troop and whether or not the troop will offer to join the casting hero's army. Range is equal to power or three, whichever is greater."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as basic effect, except an enemy hero's primary skill stats, and the composition and quantity of the hero's army can be viewed. Range is (power x 2) or three, whichever is greater."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as advanced effect, except an enemy town's statistics and garrison composition and quantity may be viewed. Range is (power x 3) or three, whichever is greater."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Visions",
+        "imageFile": "images/spells/Visions.png"
+      },
+      {
+        "name": "View Air",
+        "school": "Air Magic",
+        "type": "Adventure Map",
+        "level": "1st",
+        "cost": "2/1",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Displays the location of all artifacts on the view world screen."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Displays the location of all artifacts and heroes on the view world screen."
+          },
+          {
+            "type": "Expert",
+            "effect": "Displays the location of all artifacts, heroes and towns on the view world screen."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/View_Air",
+        "imageFile": "images/spells/View_Air.png"
+      },
+      {
+        "name": "Disguise",
+        "school": "Air Magic",
+        "type": "Adventure Map",
+        "level": "2nd",
+        "cost": "4/2",
+        "duration": "1 day",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "All of the hero's creature troops are displayed as if they were composed of the most powerful creatures in the hero's army. Troop population numbers are represented normally."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as basic effect except troop population quantities are represented as \"0\"."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as advanced effect except all troops are represented as if populated by the most powerful creature in hero's longest owned town."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Disguise",
+        "imageFile": "images/spells/Disguise.png"
+      },
+      {
+        "name": "Dimension Door",
+        "school": "Air Magic",
+        "type": "Adventure Map",
+        "level": "5th",
+        "cost": "25/20",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Teleports hero to a selected, unoccupied location on the adventure map. The spell may be cast twice per day and reduces the hero's movement by three tiles for each casting. Spends 300 movement points."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as basic effect, except the spell may be cast three times in a day."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as advanced effect, except the spell may be cast four times in a day, and only spends 200 movement points."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Dimension_Door",
+        "imageFile": "images/spells/Dimension_Door.png"
+      },
+      {
+        "name": "Fly",
+        "school": "Air Magic",
+        "type": "Adventure Map",
+        "level": "5th",
+        "cost": "20/15",
+        "duration": "1 day",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Allows the casting hero to move over water and any obstacles on the map with 40% penalty."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Allows the casting hero to move over water and any obstacles on the map with 20% penalty."
+          },
+          {
+            "type": "Expert",
+            "effect": "Allows the casting hero to move over water and any obstacles on the map with no penalty."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Fly",
+        "imageFile": "images/spells/Fly.png"
+      },
+      {
+        "name": "View Earth",
+        "school": "Earth Magic",
+        "type": "Adventure Map",
+        "level": "1st",
+        "cost": "2/1",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Displays the location of all loose resources on the view world screen."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Displays the location of all mines and loose resources on the view world screen."
+          },
+          {
+            "type": "Expert",
+            "effect": "Displays the entire terrain, all mines and loose resources on the view world screen."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/View_Earth",
+        "imageFile": "images/spells/View_Earth.png"
+      },
+      {
+        "name": "Town Portal",
+        "school": "Earth Magic",
+        "type": "Adventure Map",
+        "level": "4th",
+        "cost": "16/12",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Adventure Map Teleport, casting hero is teleported to the nearest allied town (must be unoccupied). 300 movement points are expended when the spell is cast."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as basic effect, except the casting hero may teleport to any allied town with no visiting hero."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as advanced effect, except only 200 movement points are expended."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Town_Portal",
+        "imageFile": "images/spells/Town_Portal.png"
+      },
+      {
+        "name": "Summon Boat",
+        "school": "Water Magic",
+        "type": "Adventure Map",
+        "level": "1st",
+        "cost": "8/7",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Summons one of your hero's boats to their current location. If none of those boats are available, then one of your other heroes' boats is summoned. Spell has a 50% chance of working. The spell fails if there are no unoccupied boats available."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Same as basic effect, except that if no boats are available, a new one is created. The spell has a 75% chance of working."
+          },
+          {
+            "type": "Expert",
+            "effect": "Same as advanced effect, except that the spell has a 100% chance of working."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Summon_Boat",
+        "imageFile": "images/spells/Summon_Boat.png"
+      },
+      {
+        "name": "Scuttle Boat",
+        "school": "Water Magic",
+        "type": "Adventure Map",
+        "level": "2nd",
+        "cost": "8/6",
+        "duration": "instant",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "Spell has a 50% chance of destroying a boat, unless occupied."
+          },
+          {
+            "type": "Advanced",
+            "effect": "Spell has a 75% chance of destroying a boat, unless occupied."
+          },
+          {
+            "type": "Expert",
+            "effect": "Spell has a 100% chance of destroying a boat, unless occupied."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Scuttle_Boat",
+        "imageFile": "images/spells/Scuttle_Boat.png"
+      },
+      {
+        "name": "Water Walk",
+        "school": "Water Magic",
+        "type": "Adventure Map",
+        "level": "4th",
+        "cost": "12/8",
+        "duration": "one day",
+        "effects": [
+          {
+            "type": "Basic",
+            "effect": "The casting hero may follow a movement path across water with 40% penalty, provided the end destination is an unoccupied location on land."
+          },
+          {
+            "type": "Advanced",
+            "effect": "The casting hero may follow a movement path across water with 20% penalty, provided the end destination is an unoccupied location on land."
+          },
+          {
+            "type": "Expert",
+            "effect": "The casting hero may follow a movement path across water without penalty, provided the end destination is an unoccupied location on land."
+          }
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Water_Walk",
+        "imageFile": "images/spells/Water_Walk.png"
+      }
+    ]
+  }
+}
