@@ -126,17 +126,26 @@ def artifact_row(item, parts_by_set):
 
 def dwelling_row(item):
     name, units = item["name"], item["units"]
-    table = ["| Unit (level) | Growth | Cost |", "| --- | --- | --- |"]
-    for unit in units:
-        unit_name, cost = plain(name, unit["name"]), plain(name, format_cost(unit["cost"]))
-        table.append(f"| {unit_name} ({unit['level']}) | {unit['growth']} | {cost} |")
-
     facts = [
         f"**Town:** {plain(name, item['town'])}",
         f"**Guards:** {plain(name, item['guardedBy']) or 'None'}",
     ]
-    details = "\n\n".join(["**Recruits**", "\n".join(table), lines(*facts)])
-    unit_words = [f"{u['name']} level {u['level']}" for u in units]
+    if len(units) == 1:
+        # One unit as plain lines: a one-row table squeezes its narrow Growth column.
+        unit = units[0]
+        recruit = [
+            f"**Recruits:** {plain(name, unit['name'])}",
+            f"**Growth:** {unit['growth']} / week",
+            f"**Cost:** {plain(name, format_cost(unit['cost']))}",
+        ]
+        details = lines(*recruit, *facts)
+    else:
+        table = ["| Unit | Growth | Cost |", "| --- | --- | --- |"]
+        for unit in units:
+            unit_name, cost = plain(name, unit["name"]), plain(name, format_cost(unit["cost"]))
+            table.append(f"| {unit_name} | {unit['growth']} / week | {cost} |")
+        details = "\n\n".join(["**Recruits**", "\n".join(table), lines(*facts)])
+    unit_words = [u["name"] for u in units]
     return make_row(item, [item["town"], "dwelling", *unit_words], details)
 
 
@@ -165,7 +174,7 @@ def creature_row(item):
         f"**Damage:** {item['damageMin']}-{item['damageMax']}",
         f"**Health:** {item['health']}",
         f"**Speed:** {item['speed']}",
-        f"**Growth:** {item['growth']}",
+        f"**Growth:** {item['growth']} / week",
         f"**Cost:** {plain(name, format_cost(item['cost']))}",
         f"**Special:** {plain(name, item['special']) or 'None'}",
         f"**Town:** {plain(name, item['town'])}",

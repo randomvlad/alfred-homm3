@@ -1,6 +1,6 @@
 {
   "externalDwellings": {
-    "generatedOn": "2026-12-19T00:00:18+00:00",
+    "generatedOn": "2026-12-20T10:47:46+00:00",
     "count": 106,
     "items": [
       {
@@ -65,7 +65,7 @@
       },
       {
         "name": "Monastery",
-        "guardedBy": "Monk x 9",
+        "guardedBy": "9x Monk",
         "town": "Castle",
         "units": [
           {
@@ -80,7 +80,7 @@
       },
       {
         "name": "Training Grounds",
-        "guardedBy": "Cavalier x 6",
+        "guardedBy": "6x Cavalier",
         "town": "Castle",
         "units": [
           {
@@ -95,7 +95,7 @@
       },
       {
         "name": "Portal of Glory",
-        "guardedBy": "Angel x 3",
+        "guardedBy": "3x Angel",
         "town": "Castle",
         "units": [
           {
@@ -170,7 +170,7 @@
       },
       {
         "name": "Dendroid Arches",
-        "guardedBy": "Dendroid Guard x 9",
+        "guardedBy": "9x Dendroid Guard",
         "town": "Rampart",
         "units": [
           {
@@ -185,7 +185,7 @@
       },
       {
         "name": "Unicorn Glade",
-        "guardedBy": "Unicorn x 6",
+        "guardedBy": "6x Unicorn",
         "town": "Rampart",
         "units": [
           {
@@ -200,7 +200,7 @@
       },
       {
         "name": "Dragon Cliffs",
-        "guardedBy": "Green Dragon x 3",
+        "guardedBy": "3x Green Dragon",
         "town": "Rampart",
         "units": [
           {
@@ -260,7 +260,7 @@
       },
       {
         "name": "Altar of Wishes",
-        "guardedBy": "Genie x 9",
+        "guardedBy": "9x Genie",
         "town": "Tower",
         "units": [
           {
@@ -275,7 +275,7 @@
       },
       {
         "name": "Golden Pavilion",
-        "guardedBy": "Naga x 6",
+        "guardedBy": "6x Naga",
         "town": "Tower",
         "units": [
           {
@@ -290,7 +290,7 @@
       },
       {
         "name": "Cloud Temple",
-        "guardedBy": "Giant x 3",
+        "guardedBy": "3x Giant",
         "town": "Tower",
         "units": [
           {
@@ -365,7 +365,7 @@
       },
       {
         "name": "Hell Hole",
-        "guardedBy": "Pit Fiend x 9",
+        "guardedBy": "9x Pit Fiend",
         "town": "Inferno",
         "units": [
           {
@@ -380,7 +380,7 @@
       },
       {
         "name": "Fire Lake",
-        "guardedBy": "Efreeti x 6",
+        "guardedBy": "6x Efreeti",
         "town": "Inferno",
         "units": [
           {
@@ -395,7 +395,7 @@
       },
       {
         "name": "Forsaken Palace",
-        "guardedBy": "Devil x 3",
+        "guardedBy": "3x Devil",
         "town": "Inferno",
         "units": [
           {
@@ -470,7 +470,7 @@
       },
       {
         "name": "Mausoleum",
-        "guardedBy": "Lich x 9",
+        "guardedBy": "9x Lich",
         "town": "Necropolis",
         "units": [
           {
@@ -485,7 +485,7 @@
       },
       {
         "name": "Hall of Darkness",
-        "guardedBy": "Black Knight x 6",
+        "guardedBy": "6x Black Knight",
         "town": "Necropolis",
         "units": [
           {
@@ -500,7 +500,7 @@
       },
       {
         "name": "Dragon Vault",
-        "guardedBy": "Bone Dragon x 3",
+        "guardedBy": "3x Bone Dragon",
         "town": "Necropolis",
         "units": [
           {
@@ -575,7 +575,7 @@
       },
       {
         "name": "Labyrinth",
-        "guardedBy": "Minotaur x 9",
+        "guardedBy": "9x Minotaur",
         "town": "Dungeon",
         "units": [
           {
@@ -590,7 +590,7 @@
       },
       {
         "name": "Manticore Lair",
-        "guardedBy": "Manticore x 6",
+        "guardedBy": "6x Manticore",
         "town": "Dungeon",
         "units": [
           {
@@ -605,7 +605,7 @@
       },
       {
         "name": "Dragon Cave",
-        "guardedBy": "Red Dragon x 3",
+        "guardedBy": "3x Red Dragon",
         "town": "Dungeon",
         "units": [
           {
@@ -680,7 +680,7 @@
       },
       {
         "name": "Cliff Nest",
-        "guardedBy": "Roc x 9",
+        "guardedBy": "9x Roc",
         "town": "Stronghold",
         "units": [
           {
@@ -695,7 +695,7 @@
       },
       {
         "name": "Cyclops Cave",
-        "guardedBy": "Cyclops x 6",
+        "guardedBy": "6x Cyclops",
         "town": "Stronghold",
         "units": [
           {
@@ -710,7 +710,7 @@
       },
       {
         "name": "Behemoth Crag",
-        "guardedBy": "Behemoth x 3",
+        "guardedBy": "3x Behemoth",
         "town": "Stronghold",
         "units": [
           {
@@ -785,7 +785,7 @@
       },
       {
         "name": "Gorgon Lair",
-        "guardedBy": "Gorgon x 9",
+        "guardedBy": "9x Gorgon",
         "town": "Fortress",
         "units": [
           {
@@ -800,7 +800,7 @@
       },
       {
         "name": "Wyvern Nest",
-        "guardedBy": "Wyvern x 6",
+        "guardedBy": "6x Wyvern",
         "town": "Fortress",
         "units": [
           {
@@ -815,7 +815,7 @@
       },
       {
         "name": "Hydra Pond",
-        "guardedBy": "Hydra x 3",
+        "guardedBy": "3x Hydra",
         "town": "Fortress",
         "units": [
           {
@@ -935,7 +935,7 @@
       },
       {
         "name": "Altar of Earth",
-        "guardedBy": "Earth Elemental x 12",
+        "guardedBy": "12x Earth Elemental",
         "town": "Conflux",
         "units": [
           {
@@ -950,7 +950,7 @@
       },
       {
         "name": "Earth Elemental Conflux",
-        "guardedBy": "Earth Elemental x 12",
+        "guardedBy": "12x Earth Elemental",
         "town": "Conflux",
         "units": [
           {
@@ -965,7 +965,7 @@
       },
       {
         "name": "Elemental Conflux",
-        "guardedBy": "Earth Elemental x 12",
+        "guardedBy": "12x Earth Elemental",
         "town": "Conflux",
         "units": [
           {
@@ -998,7 +998,7 @@
       },
       {
         "name": "Altar of Thought",
-        "guardedBy": "Psychic Elemental x 6",
+        "guardedBy": "6x Psychic Elemental",
         "town": "Conflux",
         "units": [
           {
@@ -1013,7 +1013,7 @@
       },
       {
         "name": "Pyre",
-        "guardedBy": "Firebird x 3",
+        "guardedBy": "3x Firebird",
         "town": "Conflux",
         "units": [
           {
@@ -1088,7 +1088,7 @@
       },
       {
         "name": "Tower of the Seas",
-        "guardedBy": "Sea Witch x 9",
+        "guardedBy": "9x Sea Witch",
         "town": "Cove",
         "units": [
           {
@@ -1103,7 +1103,7 @@
       },
       {
         "name": "Nix Fort",
-        "guardedBy": "Nix x 6",
+        "guardedBy": "6x Nix",
         "town": "Cove",
         "units": [
           {
@@ -1118,7 +1118,7 @@
       },
       {
         "name": "Maelstrom",
-        "guardedBy": "Sea Serpent x 3",
+        "guardedBy": "3x Sea Serpent",
         "town": "Cove",
         "units": [
           {
@@ -1193,7 +1193,7 @@
       },
       {
         "name": "Catacombs",
-        "guardedBy": "Sandworm x 9",
+        "guardedBy": "9x Sandworm",
         "town": "Factory",
         "units": [
           {
@@ -1208,7 +1208,7 @@
       },
       {
         "name": "Watchtower",
-        "guardedBy": "Gunslinger x 6",
+        "guardedBy": "6x Gunslinger",
         "town": "Factory",
         "units": [
           {
@@ -1223,7 +1223,7 @@
       },
       {
         "name": "Serpentarium",
-        "guardedBy": "Couatl x 3",
+        "guardedBy": "3x Couatl",
         "town": "Factory",
         "units": [
           {
@@ -1238,7 +1238,7 @@
       },
       {
         "name": "Gantry",
-        "guardedBy": "Dreadnought x 3",
+        "guardedBy": "3x Dreadnought",
         "town": "Factory",
         "units": [
           {
@@ -1313,7 +1313,7 @@
       },
       {
         "name": "Shaman Fane",
-        "guardedBy": "Shaman x 9",
+        "guardedBy": "9x Shaman",
         "town": "Bulwark",
         "units": [
           {
@@ -1328,7 +1328,7 @@
       },
       {
         "name": "Mammoth Stalls",
-        "guardedBy": "Mammoth x 6",
+        "guardedBy": "6x Mammoth",
         "town": "Bulwark",
         "units": [
           {
@@ -1343,7 +1343,7 @@
       },
       {
         "name": "Frosthome",
-        "guardedBy": "Jotunn x 3",
+        "guardedBy": "3x Jotunn",
         "town": "Bulwark",
         "units": [
           {
@@ -1493,7 +1493,7 @@
       },
       {
         "name": "Troll Bridge",
-        "guardedBy": "Troll x 9",
+        "guardedBy": "9x Troll",
         "town": "Neutral",
         "units": [
           {
@@ -1508,7 +1508,7 @@
       },
       {
         "name": "Ziggurat",
-        "guardedBy": "Fangarm x 9",
+        "guardedBy": "9x Fangarm",
         "town": "Neutral",
         "units": [
           {
@@ -1523,7 +1523,7 @@
       },
       {
         "name": "Enchanter's Hollow",
-        "guardedBy": "Enchanter x 6",
+        "guardedBy": "6x Enchanter",
         "town": "Neutral",
         "units": [
           {
@@ -1538,7 +1538,7 @@
       },
       {
         "name": "Magic Forest",
-        "guardedBy": "Faerie Dragon x 3",
+        "guardedBy": "3x Faerie Dragon",
         "town": "Neutral",
         "units": [
           {
@@ -1553,7 +1553,7 @@
       },
       {
         "name": "Sulfurous Lair",
-        "guardedBy": "Rust Dragon x 3",
+        "guardedBy": "3x Rust Dragon",
         "town": "Neutral",
         "units": [
           {
@@ -1568,7 +1568,7 @@
       },
       {
         "name": "Crystal Cave",
-        "guardedBy": "Crystal Dragon x 3",
+        "guardedBy": "3x Crystal Dragon",
         "town": "Neutral",
         "units": [
           {
@@ -1583,7 +1583,7 @@
       },
       {
         "name": "Frozen Cliffs",
-        "guardedBy": "Azure Dragon x 3",
+        "guardedBy": "3x Azure Dragon",
         "town": "Neutral",
         "units": [
           {
@@ -1598,7 +1598,7 @@
       },
       {
         "name": "Golem Factory",
-        "guardedBy": "Gold Golem x 9, Diamond Golem x 6",
+        "guardedBy": "9x Gold Golem, 6x Diamond Golem",
         "town": "Neutral",
         "units": [
           {

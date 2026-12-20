@@ -11,7 +11,7 @@
       "spacing": 12,
       "components": [
         {
-          "constraints": { "region": "left", "size": 64 },
+          "constraints": { "region": "left", "position": "top" },
           "id": "detailImage",
           "type": "imageview"
         },
