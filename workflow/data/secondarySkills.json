@@ -1,15 +1,141 @@
 {
   "secondarySkills": {
-    "generatedOn": "2026-12-19T00:00:18+00:00",
-    "count": 1,
+    "generatedOn": "2026-12-20T06:25:49+00:00",
+    "count": 30,
     "items": [
+      {
+        "name": "Air Magic",
+        "url": "https://heroes.thelazy.net/index.php/Air_Magic",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Allows your hero to cast air spells at reduced cost.",
+            "imageFile": "images/secondarySkills/Basic_Air_Magic_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Allows your hero to cast air spells at reduced cost and increased effectiveness.",
+            "imageFile": "images/secondarySkills/Advanced_Air_Magic_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Allows your hero to cast air spells at reduced cost and maximum effectiveness.",
+            "imageFile": "images/secondarySkills/Expert_Air_Magic_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Archery",
+        "url": "https://heroes.thelazy.net/index.php/Archery",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Increases the damage done by range attacking creatures by 10%.",
+            "imageFile": "images/secondarySkills/Basic_Archery_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Increases the damage done by range attacking creatures by 25%.",
+            "imageFile": "images/secondarySkills/Advanced_Archery_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Increases the damage done by range attacking creatures by 50%.",
+            "imageFile": "images/secondarySkills/Expert_Archery_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Armorer",
+        "url": "https://heroes.thelazy.net/index.php/Armorer",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Reduces all damage inflicted against the hero's troops by 5%.",
+            "imageFile": "images/secondarySkills/Basic_Armorer_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Reduces all damage inflicted against the hero's troops by 10%.",
+            "imageFile": "images/secondarySkills/Advanced_Armorer_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Reduces all damage inflicted against the hero's troops by 15%.",
+            "imageFile": "images/secondarySkills/Expert_Armorer_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Artillery",
+        "url": "https://heroes.thelazy.net/index.php/Artillery",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Gives the hero control of the Ballista, Arrow Towers, and the Cannon. The Ballista has a 50% chance to inflict 200% base Damage. The Cannon has an increased chance to hit fortifications. The Ballista and the Cannon cannot be dealt more than 40% of their Health as Damage from any single damage source.",
+            "imageFile": "images/secondarySkills/Basic_Artillery_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Gives the hero control of the Ballista, Arrow Towers, and the Cannon. The Ballista shoots twice and has a 75% chance to inflict 200% base Damage. The Cannon has an increased chance to hit fortifications and inflicts 200% base Damage to creatures. The Ballista and the Cannon cannot be dealt more than 40% of their Health as Damage from any single damage source.",
+            "imageFile": "images/secondarySkills/Advanced_Artillery_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Gives the hero control of the Ballista, Arrow Towers, and the Cannon. The Ballista shoots twice and has a 100% chance to inflict 200% base Damage. The Cannon precisely hits fortifications at maximum Damage and inflicts 300% base Damage to creatures. The Ballista and the Cannon cannot be dealt more than 40% of their Health as Damage from any single damage source.",
+            "imageFile": "images/secondarySkills/Expert_Artillery_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Ballistics",
+        "url": "https://heroes.thelazy.net/index.php/Ballistics",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Gives the hero control of the Catapult. The Catapult can be aimed and has an increased chance to hit fortifications. It cannot be dealt more than 40% of its Health as Damage from any single damage source.",
+            "imageFile": "images/secondarySkills/Basic_Ballistics_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Gives the hero control of the Catapult. The Catapult can be aimed, has an increased chance to hit fortifications, and shoots twice. It cannot be dealt more than 40% of its Health as Damage from any single damage source.",
+            "imageFile": "images/secondarySkills/Advanced_Ballistics_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Gives the hero control of the Catapult. The Catapult can be aimed, always hits the intended target, and shoots twice. It cannot be dealt more than 40% of its Health as Damage from any single damage source.",
+            "imageFile": "images/secondarySkills/Expert_Ballistics_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Diplomacy",
+        "url": "https://heroes.thelazy.net/index.php/Diplomacy",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Improves the chances that wandering monsters flee/negotiate/join, and reduces the cost of surrendering by 20%.",
+            "imageFile": "images/secondarySkills/Basic_Diplomacy_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Further improves the chances that wandering monsters flee/negotiate/join, and reduces the cost of surrendering by 40%.",
+            "imageFile": "images/secondarySkills/Advanced_Diplomacy_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Even further improves the chances that wandering monsters flee/negotiate/join, and reduces the cost of surrendering by 60%.",
+            "imageFile": "images/secondarySkills/Expert_Diplomacy_large.png"
+          }
+        ]
+      },
       {
         "name": "Eagle Eye",
         "url": "https://heroes.thelazy.net/index.php/Eagle_Eye",
         "levels": [
           {
             "level": "Basic",
-            "description": "Allows the hero to view an enemy hero’s level 1–3 spells in combat. It gives the hero a 30% chance to learn any level 1 – 3 spell from the enemy hero at the start of combat and (100% chance) as soon as a spell is used in combat. It negates one level of an enemy hero’s Eagle Eye skill.",
+            "description": "Allows the hero to view an enemy hero’s level 1–3 spells in combat. It gives the hero a 30% chance to learn any level 1–3 spell from the enemy hero at the start of combat and (100% chance) as soon as a spell is used in combat. It negates one level of an enemy hero’s Eagle Eye skill.",
             "imageFile": "images/secondarySkills/Basic_Eagle_Eye_large.png"
           },
           {
@@ -21,6 +147,489 @@
             "level": "Expert",
             "description": "Allows the hero to view an enemy hero’s level 1–5 spells in combat. It gives the hero a 50% chance to learn any level 1–5 spell from the enemy hero at the start of combat and (100% chance) as soon as a spell is used in combat. It negates three levels of an enemy hero’s Eagle Eye skill.",
             "imageFile": "images/secondarySkills/Expert_Eagle_Eye_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Earth Magic",
+        "url": "https://heroes.thelazy.net/index.php/Earth_Magic",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Allows your hero to cast earth spells at reduced cost.",
+            "imageFile": "images/secondarySkills/Basic_Earth_Magic_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Allows your hero to cast earth spells at reduced cost and increased effectiveness.",
+            "imageFile": "images/secondarySkills/Advanced_Earth_Magic_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Allows your hero to cast earth spells at reduced cost and maximum effectiveness.",
+            "imageFile": "images/secondarySkills/Expert_Earth_Magic_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Estates",
+        "url": "https://heroes.thelazy.net/index.php/Estates",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "A hero contributes 250 gold per day to your cause.",
+            "imageFile": "images/secondarySkills/Basic_Estates_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "A hero contributes 500 gold per day to your cause.",
+            "imageFile": "images/secondarySkills/Advanced_Estates_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "A hero contributes 1000 gold per day to your cause.",
+            "imageFile": "images/secondarySkills/Expert_Estates_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Fire Magic",
+        "url": "https://heroes.thelazy.net/index.php/Fire_Magic",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Allows your hero to cast fire spells at reduced cost.",
+            "imageFile": "images/secondarySkills/Basic_Fire_Magic_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Allows your hero to cast fire spells at reduced cost and increased effectiveness.",
+            "imageFile": "images/secondarySkills/Advanced_Fire_Magic_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Allows your hero to cast fire spells at reduced cost and maximum effectiveness.",
+            "imageFile": "images/secondarySkills/Expert_Fire_Magic_large.png"
+          }
+        ]
+      },
+      {
+        "name": "First Aid",
+        "url": "https://heroes.thelazy.net/index.php/First_Aid",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Gives the hero control of the First Aid Tent. The First Aid Tent heals the first unit in a stack for 40–50 points of Damage and grants all allied creatures +5% Health. The First Aid Tent cannot be dealt more than 40% of its Health as Damage from any single damage source.",
+            "imageFile": "images/secondarySkills/Basic_First_Aid_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Gives the hero control of the First Aid Tent. The First Aid Tent heals the first unit in a stack for 60–75 points of Damage and grants all allied creatures +10% Health. The First Aid Tent cannot be dealt more than 40% of its Health as Damage from any single damage source.",
+            "imageFile": "images/secondarySkills/Advanced_First_Aid_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Gives the hero control of the First Aid Tent. The First Aid Tent heals the first unit in a stack for 80–100 points of Damage and grants all allied creatures +15% Health. The First Aid Tent cannot be dealt more than 40% of its Health as Damage from any single damage source.",
+            "imageFile": "images/secondarySkills/Expert_First_Aid_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Intelligence",
+        "url": "https://heroes.thelazy.net/index.php/Intelligence",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Increases a hero's normal maximum spell points by 20%.",
+            "imageFile": "images/secondarySkills/Basic_Intelligence_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Increases a hero's normal maximum spell points by 35%.",
+            "imageFile": "images/secondarySkills/Advanced_Intelligence_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Increases a hero's normal maximum spell points by 50%.",
+            "imageFile": "images/secondarySkills/Expert_Intelligence_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Interference",
+        "url": "https://heroes.thelazy.net/index.php/Interference",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Lowers the power skill of the enemy hero by 10% in combat.",
+            "imageFile": "images/secondarySkills/Basic_Interference_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Lowers the power skill of the enemy hero by 20% in combat.",
+            "imageFile": "images/secondarySkills/Advanced_Interference_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Lowers the power skill of the enemy hero by 30% in combat.",
+            "imageFile": "images/secondarySkills/Expert_Interference_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Leadership",
+        "url": "https://heroes.thelazy.net/index.php/Leadership",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Increases your hero's troops' morale by 1.",
+            "imageFile": "images/secondarySkills/Basic_Leadership_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Increases your hero's troops' morale by 2.",
+            "imageFile": "images/secondarySkills/Advanced_Leadership_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Increases your hero's troops' morale by 3.",
+            "imageFile": "images/secondarySkills/Expert_Leadership_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Learning",
+        "url": "https://heroes.thelazy.net/index.php/Learning",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Increases the hero’s earned experience points by 20%. Also grants an additional level upon learning the skill.",
+            "imageFile": "images/secondarySkills/Basic_Learning_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Increases the hero’s earned experience points by 40%. Also grants a 2nd additional level upon learning the skill.",
+            "imageFile": "images/secondarySkills/Advanced_Learning_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Increases the hero’s earned experience points by 60%. Also grants a 3rd additional level upon learning the skill.",
+            "imageFile": "images/secondarySkills/Expert_Learning_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Logistics",
+        "url": "https://heroes.thelazy.net/index.php/Logistics",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Increases your hero's movement points over land by 5%.",
+            "imageFile": "images/secondarySkills/Basic_Logistics_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Increases your hero's movement points over land by 10%.",
+            "imageFile": "images/secondarySkills/Advanced_Logistics_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Increases your hero's movement points over land by 20%.",
+            "imageFile": "images/secondarySkills/Expert_Logistics_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Luck",
+        "url": "https://heroes.thelazy.net/index.php/Luck_(secondary_skill)",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Increases your hero's luck by 1.",
+            "imageFile": "images/secondarySkills/Basic_Luck_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Increases your hero's luck by 2.",
+            "imageFile": "images/secondarySkills/Advanced_Luck_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Increases your hero's luck by 3.",
+            "imageFile": "images/secondarySkills/Expert_Luck_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Mysticism",
+        "url": "https://heroes.thelazy.net/index.php/Mysticism",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Allows the hero to regenerate 10% of their maximum spell points per day, with a minimum of 5 spell points regenerated per day.",
+            "imageFile": "images/secondarySkills/Basic_Mysticism_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Allows the hero to regenerate 20% of their maximum spell points per day, with a minimum of 10 spell points regenerated per day.",
+            "imageFile": "images/secondarySkills/Advanced_Mysticism_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Allows the hero to regenerate 30% of their maximum spell points per day, with a minimum of 15 spell points regenerated per day.",
+            "imageFile": "images/secondarySkills/Expert_Mysticism_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Navigation",
+        "url": "https://heroes.thelazy.net/index.php/Navigation",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Increases your hero's movement points at sea by 50%.",
+            "imageFile": "images/secondarySkills/Basic_Navigation_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Increases your hero's movement points at sea by 100%.",
+            "imageFile": "images/secondarySkills/Advanced_Navigation_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Increases your hero's movement points at sea by 150%.",
+            "imageFile": "images/secondarySkills/Expert_Navigation_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Necromancy",
+        "url": "https://heroes.thelazy.net/index.php/Necromancy",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "5% of enemy creatures killed are resurrected.",
+            "imageFile": "images/secondarySkills/Basic_Necromancy_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "10% of enemy creatures killed are resurrected.",
+            "imageFile": "images/secondarySkills/Advanced_Necromancy_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "15% of enemy creatures killed are resurrected.",
+            "imageFile": "images/secondarySkills/Expert_Necromancy_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Offense",
+        "url": "https://heroes.thelazy.net/index.php/Offense",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Increases all hand-to-hand damage inflicted by the hero's troops by 10%.",
+            "imageFile": "images/secondarySkills/Basic_Offense_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Increases all hand-to-hand damage inflicted by the hero's troops by 20%.",
+            "imageFile": "images/secondarySkills/Advanced_Offense_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Increases all hand-to-hand damage inflicted by the hero's troops by 30%.",
+            "imageFile": "images/secondarySkills/Expert_Offense_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Pathfinding",
+        "url": "https://heroes.thelazy.net/index.php/Pathfinding",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Reduces the movement penalty for rough terrain, reducing the cost of moving one tile by 25 movement points to a minimum of 95.",
+            "imageFile": "images/secondarySkills/Basic_Pathfinding_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Reduces the movement penalty for rough terrain, reducing the cost of moving one tile by 50 movement points to a minimum of 90.",
+            "imageFile": "images/secondarySkills/Advanced_Pathfinding_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Removes the movement penalty for rough terrain, reducing the cost of moving one tile by 75 movement points to a minimum of 85.",
+            "imageFile": "images/secondarySkills/Expert_Pathfinding_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Resistance",
+        "url": "https://heroes.thelazy.net/index.php/Resistance",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Endows a hero's troops with 5% magic resistance.",
+            "imageFile": "images/secondarySkills/Basic_Resistance_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Endows a hero's troops with 10% magic resistance.",
+            "imageFile": "images/secondarySkills/Advanced_Resistance_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Endows a hero's troops with 20% magic resistance.",
+            "imageFile": "images/secondarySkills/Expert_Resistance_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Runes",
+        "url": "https://heroes.thelazy.net/index.php/Runes",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Allows the hero's units to accumulate up to 3 Rune Levels in combat. Each Rune Level gives bonuses to their creatures' stats:\n1: +2 Attack, 2: +2 Defense, 3: +1 Speed.",
+            "imageFile": "images/secondarySkills/Basic_Runes_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Allows the hero's units to accumulate up to 6 Rune Levels in combat. Each Rune Level gives bonuses to their creatures' stats:\n1: +2 Attack, 2: +2 Defense, 3: +1 Speed.\n4: +2 Attack, 5: +2 Defense, 6: +1 Speed.",
+            "imageFile": "images/secondarySkills/Advanced_Runes_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Allows the hero's units to accumulate up to 9 Rune Levels in combat. Each Rune Level gives bonuses to their creatures' stats:\n1: +2 Attack, 2: +2 Defense, 3: +1 Speed.\n4: +2 Attack, 5: +2 Defense, 6: +1 Speed.\n7: +2 Attack, 8: +2 Defense, 9: +1 Speed.",
+            "imageFile": "images/secondarySkills/Expert_Runes_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Scholar",
+        "url": "https://heroes.thelazy.net/index.php/Scholar",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Allows heroes to teach each other 1st and 2nd level spells, effectively trading spells between spell books.",
+            "imageFile": "images/secondarySkills/Basic_Scholar_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Allows heroes to teach each other any spell up to 3rd level, effectively trading spells between spell books.",
+            "imageFile": "images/secondarySkills/Advanced_Scholar_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Allows heroes to teach each other any spell up to 4th level, effectively trading spells between spell books.",
+            "imageFile": "images/secondarySkills/Expert_Scholar_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Scouting",
+        "url": "https://heroes.thelazy.net/index.php/Scouting",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Allows your hero to see 1 square further into the shroud.",
+            "imageFile": "images/secondarySkills/Basic_Scouting_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Allows your hero to see 3 squares further into the shroud.",
+            "imageFile": "images/secondarySkills/Advanced_Scouting_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Allows your hero to see 5 squares further into the shroud.",
+            "imageFile": "images/secondarySkills/Expert_Scouting_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Sorcery",
+        "url": "https://heroes.thelazy.net/index.php/Sorcery",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Causes a hero's spells to inflict an additional 10% damage in combat.",
+            "imageFile": "images/secondarySkills/Basic_Sorcery_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Causes a hero's spells to inflict an additional 20% damage in combat.",
+            "imageFile": "images/secondarySkills/Advanced_Sorcery_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Causes a hero's spells to inflict an additional 30% damage in combat.",
+            "imageFile": "images/secondarySkills/Expert_Sorcery_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Tactics",
+        "url": "https://heroes.thelazy.net/index.php/Tactics",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Allows the hero to rearrange their troops within 3 rows of the commanding hero before combat. It negates one level of an enemy hero’s Tactics skill.",
+            "imageFile": "images/secondarySkills/Basic_Tactics_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Allows the hero to rearrange their troops within 5 rows of the commanding hero before combat. It negates two levels of an enemy hero’s Tactics skill.",
+            "imageFile": "images/secondarySkills/Advanced_Tactics_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Allows the hero to rearrange their troops within 7 rows of the commanding hero before combat. It negates three levels of an enemy hero’s Tactics skill.",
+            "imageFile": "images/secondarySkills/Expert_Tactics_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Water Magic",
+        "url": "https://heroes.thelazy.net/index.php/Water_Magic",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Allows your hero to cast water spells at reduced cost.",
+            "imageFile": "images/secondarySkills/Basic_Water_Magic_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Allows your hero to cast water spells at reduced cost and increased effectiveness.",
+            "imageFile": "images/secondarySkills/Advanced_Water_Magic_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Allows your hero to cast water spells at reduced cost and maximum effectiveness.",
+            "imageFile": "images/secondarySkills/Expert_Water_Magic_large.png"
+          }
+        ]
+      },
+      {
+        "name": "Wisdom",
+        "url": "https://heroes.thelazy.net/index.php/Wisdom",
+        "levels": [
+          {
+            "level": "Basic",
+            "description": "Allows your hero to learn third level spells.",
+            "imageFile": "images/secondarySkills/Basic_Wisdom_large.png"
+          },
+          {
+            "level": "Advanced",
+            "description": "Allows your hero to learn fourth level spells.",
+            "imageFile": "images/secondarySkills/Advanced_Wisdom_large.png"
+          },
+          {
+            "level": "Expert",
+            "description": "Allows your hero to learn fifth level spells.",
+            "imageFile": "images/secondarySkills/Expert_Wisdom_large.png"
           }
         ]
       }
