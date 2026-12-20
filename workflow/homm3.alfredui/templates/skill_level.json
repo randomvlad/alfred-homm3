@@ -1,0 +1,37 @@
+{
+  "type": "view",
+  "layout": "border",
+  "spacing": 6,
+  "components": [
+    {
+      "constraints": { "region": "top", "position": "left", "stretch": "horizontal" },
+      "id": "skillLevel{param:n}",
+      "type": "label",
+      "colour": "#EFE6CF",
+      "font": { "size": 15, "weight": "bold" },
+      "textalign": "centre"
+    },
+    {
+      "constraints": { "region": "centre" },
+      "type": "view",
+      "layout": "border",
+      "spacing": 12,
+      "components": [
+        {
+          "constraints": { "region": "left", "position": "top", "size": { "width": 64, "height": 73 } },
+          "id": "skillImage{param:n}",
+          "type": "imageview"
+        },
+        {
+          "constraints": { "region": "centre", "position": "top", "stretch": "horizontal" },
+          "id": "skillText{param:n}",
+          "type": "label",
+          "colour": "#EFE6CF",
+          "font": { "size": 14 },
+          "linebreak": "wordwrap",
+          "textalign": "left"
+        }
+      ]
+    }
+  ]
+}

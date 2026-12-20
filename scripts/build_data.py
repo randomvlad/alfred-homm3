@@ -4,10 +4,13 @@
 Run after editing the source data:  python3 scripts/build_data.py
 
 Every item type ends up with the same keys. "image.image" sets the image of the
-grid cell and "match" is what the search filter reads. "imageSrc", "name" and
-"details" are shown by item_details.json, copied there by the "changed" event in
-items_list.json. "details" is markdown, so each type decides what its card shows:
-to add a type, write a function that returns make_row(...) and call it in main().
+grid cell and "match" is what the search filter reads. "card" picks which card
+of item_details.json shows the item: "item" shows "imageSrc", "name" and the
+markdown "details", so each type decides what it shows; "skill" shows "name" and
+a level name, image and plain text per skill level ("skillLevel1", "skillImage1",
+"skillText1", ...).
+The "changed" event in items_list.json copies them into the cards. To add a type,
+write a function that returns make_row(...) and call it in main().
 """
 import json
 import re
@@ -26,6 +29,7 @@ SKILLS = [
     ("knowledge", "Knowledge"),
 ]
 PART_PREFIX = "Part of "
+SKILL_LEVELS = ["Basic", "Advanced", "Expert"]
 MARKDOWN_SYNTAX = re.compile(r"[*_`|<>\[\]\\]")
 
 
@@ -67,7 +71,7 @@ def data_image(name, image_file):
     return f"../data/{image_file}"
 
 
-def make_row(item, match_terms, details, image_file=None):
+def make_row(item, match_terms, details, image_file=None, card="item"):
     name = item["name"]
     image_src = data_image(name, image_file or item["imageFile"])
 
@@ -82,6 +86,7 @@ def make_row(item, match_terms, details, image_file=None):
         "name": name,
         "details": details,
         "url": item["url"],
+        "card": card,
     }
 
 
@@ -171,6 +176,19 @@ def creature_row(item):
     )
 
 
+def skill_row(item):
+    name, levels = item["name"], item["levels"]
+    if [level["level"] for level in levels] != SKILL_LEVELS:
+        raise ValueError(f"{name}: levels are not {SKILL_LEVELS}")
+    # The grid cell shows the Basic image, as the game does.
+    row = make_row(item, ["secondary skill"], "", levels[0]["imageFile"], card="skill")
+    for n, level in enumerate(levels, 1):
+        row[f"skillLevel{n}"] = level["level"]
+        row[f"skillImage{n}"] = data_image(name, level["imageFile"])
+        row[f"skillText{n}"] = level["description"]
+    return row
+
+
 def load_items(file_name, key):
     return json.loads((DATA_DIR / file_name).read_text())[key]["items"]
 
@@ -180,6 +198,7 @@ def main():
     dwellings = load_items("externalDwellings.json", "externalDwellings")
     map_objects = load_items("adventureMapObjects.json", "adventureMapObjects")
     creatures = load_items("creatures.json", "creatures")
+    skills = load_items("secondarySkills.json", "secondarySkills")
 
     parts_by_set = {}
     for item in artifacts:
@@ -193,13 +212,15 @@ def main():
     rows += [dwelling_row(item) for item in dwellings]
     rows += [map_object_row(item) for item in map_objects]
     rows += [creature_row(item) for item in creatures]
+    rows += [skill_row(item) for item in skills]
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(
         "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n"
     )
     print(
         f"Wrote {len(artifacts)} artifacts, {len(dwellings)} external dwellings,"
-        f" {len(map_objects)} adventure map objects and {len(creatures)} creatures"
+        f" {len(map_objects)} adventure map objects, {len(creatures)} creatures"
+        f" and {len(skills)} secondary skills"
         f" to {OUTPUT.relative_to(ROOT)}"
     )
 

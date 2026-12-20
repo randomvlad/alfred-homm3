@@ -1,0 +1,19 @@
+{
+  "constraints": { "region": "right", "position": "right" },
+  "type": "button",
+  "bordered": false,
+  "contenttintcolour": "rgb(247, 222, 123)",
+  "image": { "type": "symbol", "src": "scroll" },
+  "font": { "size": 18 },
+  "tooltip": "Open wiki page in browser",
+  "events": [
+    {
+      "triggers": "actioned",
+      "action": {
+        "type": "script",
+        "src": "/usr/bin/open",
+        "args": "{value:itemsList.selected.url}"
+      }
+    }
+  ]
+}

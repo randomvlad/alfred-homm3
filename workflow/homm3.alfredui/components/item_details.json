@@ -13,61 +13,10 @@
       "constraints": { "region": "centre" },
       "id": "detailContent",
       "type": "view",
-      "layout": "border",
-      "spacing": 12,
+      "layout": "stack",
       "components": [
-        {
-          "constraints": { "region": "top" },
-          "type": "view",
-          "layout": "border",
-          "spacing": 12,
-          "components": [
-            {
-              "constraints": { "region": "left", "size": 60 },
-              "id": "detailImage",
-              "type": "imageview"
-            },
-            {
-              "constraints": { "region": "centre", "position": "left", "stretch": "horizontal" },
-              "id": "detailName",
-              "type": "label",
-              "colour": "rgb(247, 222, 123)",
-              "font": { "size": 20, "weight": "semibold" }
-            },
-            {
-              "constraints": { "region": "right", "position": "right" },
-              "id": "detailWikiButton",
-              "type": "button",
-              "bordered": false,
-              "contenttintcolour": "rgb(247, 222, 123)",
-              "image": { "type": "symbol", "src": "scroll" },
-              "font": { "size": 18 },
-              "tooltip": "Open wiki page in browser",
-              "events": [
-                {
-                  "triggers": "actioned",
-                  "action": {
-                    "type": "script",
-                    "src": "/usr/bin/open",
-                    "args": "{value:itemsList.selected.url}"
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "constraints": { "region": "centre" },
-          "id": "detailText",
-          "type": "markdownarea",
-          "background": null,
-          "colour": "#EFE6CF",
-          "font": { "size": 15 },
-          "lineheightmultiple": 1.0,
-          "linespacing": 4,
-          "paragraphspacing": 10,
-          "autoadjustcontentinsets": false
-        }
+        "{file:components/item_card.json}",
+        "{file:components/skill_card.json}"
       ]
     }
   ]
