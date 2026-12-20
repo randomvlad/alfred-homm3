@@ -1,6 +1,6 @@
 {
   "externalDwellings": {
-    "generatedOn": "2026-12-20T22:26:13+00:00",
+    "generatedOn": "2026-12-20T23:42:34+00:00",
     "count": 106,
     "items": [
       {
@@ -176,7 +176,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Enchanted_Spring",
-        "imageFile": "images/externalDwellings/Enchanted_Spring-dwelling.webp",
+        "imageFile": "images/externalDwellings/Enchanted_Spring-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Enchanted_Spring-dwelling_(vs).png"
       },
       {
@@ -240,7 +240,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Workshop",
-        "imageFile": "images/externalDwellings/Workshop-dwelling.webp",
+        "imageFile": "images/externalDwellings/Workshop-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Workshop-dwelling_(vs).png"
       },
       {
@@ -336,7 +336,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Imp_Crucible",
-        "imageFile": "images/externalDwellings/Imp_Crucible-dwelling.webp",
+        "imageFile": "images/externalDwellings/Imp_Crucible-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Imp_Crucible-dwelling_(vs).png"
       },
       {
@@ -352,7 +352,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Hall_of_Sins",
-        "imageFile": "images/externalDwellings/Hall_of_Sins-dwelling.webp",
+        "imageFile": "images/externalDwellings/Hall_of_Sins-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Hall_of_Sins-dwelling_(vs).png"
       },
       {
@@ -400,7 +400,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Hell_Hole",
-        "imageFile": "images/externalDwellings/Hell_Hole-dwelling.webp",
+        "imageFile": "images/externalDwellings/Hell_Hole-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Hell_Hole-dwelling_(vs).png"
       },
       {
@@ -416,7 +416,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Fire_Lake",
-        "imageFile": "images/externalDwellings/Fire_Lake-dwelling.webp",
+        "imageFile": "images/externalDwellings/Fire_Lake-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Fire_Lake-dwelling_(vs).png"
       },
       {
@@ -656,7 +656,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Dragon_Cave",
-        "imageFile": "images/externalDwellings/Dragon_Cave-dwelling_(HotA).webp",
+        "imageFile": "images/externalDwellings/Dragon_Cave-dwelling_(HotA).gif",
         "visitingSchemeImageFile": "images/externalDwellings/Dragon_Cave-dwelling_(vs).png"
       },
       {
@@ -768,7 +768,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Behemoth_Crag",
-        "imageFile": "images/externalDwellings/Behemoth_Crag-dwelling.webp",
+        "imageFile": "images/externalDwellings/Behemoth_Crag-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Behemoth_Crag-dwelling_(vs).png"
       },
       {
@@ -816,7 +816,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Serpent_Fly_Hive",
-        "imageFile": "images/externalDwellings/Serpent_Fly_Hive-dwelling.webp",
+        "imageFile": "images/externalDwellings/Serpent_Fly_Hive-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Serpent_Fly_Hive-dwelling_(vs).png"
       },
       {
@@ -880,7 +880,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Hydra_Pond",
-        "imageFile": "images/externalDwellings/Hydra_Pond-dwelling_(HotA).webp",
+        "imageFile": "images/externalDwellings/Hydra_Pond-dwelling_(HotA).gif",
         "visitingSchemeImageFile": "images/externalDwellings/Hydra_Pond-dwelling_(vs).png"
       },
       {
@@ -896,7 +896,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Magic_Lantern",
-        "imageFile": "images/externalDwellings/Magic_Lantern-dwelling.webp",
+        "imageFile": "images/externalDwellings/Magic_Lantern-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Magic_Lantern_(HotA)-dwelling_(vs).png"
       },
       {
@@ -912,7 +912,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Altar_of_Air",
-        "imageFile": "images/externalDwellings/Altar_of_Air-dwelling.webp",
+        "imageFile": "images/externalDwellings/Altar_of_Air-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Altar_of_Air_(HotA)-dwelling_(vs).png"
       },
       {
@@ -928,7 +928,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Air_Elemental_Conflux",
-        "imageFile": "images/externalDwellings/Air_Elemental_Conflux-dwelling_(HotA).webp",
+        "imageFile": "images/externalDwellings/Air_Elemental_Conflux-dwelling_(HotA).gif",
         "visitingSchemeImageFile": "images/externalDwellings/Air_Elemental_Conflux_(HotA)-dwelling_(vs).png"
       },
       {
@@ -944,7 +944,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Altar_of_Water",
-        "imageFile": "images/externalDwellings/Altar_of_Water-dwelling.webp",
+        "imageFile": "images/externalDwellings/Altar_of_Water-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Altar_of_Water_(HotA)-dwelling_(vs).png"
       },
       {
@@ -960,7 +960,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Water_Elemental_Conflux",
-        "imageFile": "images/externalDwellings/Water_Elemental_Conflux-dwelling_(HotA).webp",
+        "imageFile": "images/externalDwellings/Water_Elemental_Conflux-dwelling_(HotA).gif",
         "visitingSchemeImageFile": "images/externalDwellings/Water_Elemental_Conflux_(HotA)-dwelling_(vs).png"
       },
       {
@@ -976,7 +976,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Altar_of_Fire",
-        "imageFile": "images/externalDwellings/Altar_of_Fire-dwelling.webp",
+        "imageFile": "images/externalDwellings/Altar_of_Fire-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Altar_of_Fire_(HotA)-dwelling_(vs).png"
       },
       {
@@ -992,7 +992,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Fire_Elemental_Conflux",
-        "imageFile": "images/externalDwellings/Fire_Elemental_Conflux-dwelling_(HotA).webp",
+        "imageFile": "images/externalDwellings/Fire_Elemental_Conflux-dwelling_(HotA).gif",
         "visitingSchemeImageFile": "images/externalDwellings/Fire_Elemental_Conflux_(HotA)-dwelling_(vs).png"
       },
       {
@@ -1008,7 +1008,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Altar_of_Earth",
-        "imageFile": "images/externalDwellings/Altar_of_Earth-dwelling.webp",
+        "imageFile": "images/externalDwellings/Altar_of_Earth-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Altar_of_Earth_(HotA)-dwelling_(vs).png"
       },
       {
@@ -1024,7 +1024,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Earth_Elemental_Conflux",
-        "imageFile": "images/externalDwellings/Earth_Elemental_Conflux-dwelling_(HotA).webp",
+        "imageFile": "images/externalDwellings/Earth_Elemental_Conflux-dwelling_(HotA).gif",
         "visitingSchemeImageFile": "images/externalDwellings/Earth_Elemental_Conflux_(HotA)-dwelling_(vs).png"
       },
       {
@@ -1058,7 +1058,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Elemental_Conflux",
-        "imageFile": "images/externalDwellings/Elemental_Conflux-dwelling_(HotA).webp",
+        "imageFile": "images/externalDwellings/Elemental_Conflux-dwelling_(HotA).gif",
         "visitingSchemeImageFile": "images/externalDwellings/Elemental_Conflux_(HotA)-dwelling_(vs).png"
       },
       {
@@ -1074,7 +1074,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Altar_of_Thought",
-        "imageFile": "images/externalDwellings/Altar_of_Thought-dwelling_(HotA).webp",
+        "imageFile": "images/externalDwellings/Altar_of_Thought-dwelling_(HotA).gif",
         "visitingSchemeImageFile": "images/externalDwellings/Altar_of_Thought_(HotA)-dwelling_(vs).png"
       },
       {
@@ -1090,7 +1090,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Pyre_(dwelling)",
-        "imageFile": "images/externalDwellings/Pyre-dwelling.webp",
+        "imageFile": "images/externalDwellings/Pyre-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Pyre_(HotA)-dwelling_(vs).png"
       },
       {
@@ -1106,7 +1106,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Nymph_Waterfall",
-        "imageFile": "images/externalDwellings/Nymph_Waterfall-dwelling.webp",
+        "imageFile": "images/externalDwellings/Nymph_Waterfall-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Nymph_Waterfall-dwelling_(vs).png"
       },
       {
@@ -1202,7 +1202,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Maelstrom",
-        "imageFile": "images/externalDwellings/Maelstrom-dwelling.webp",
+        "imageFile": "images/externalDwellings/Maelstrom-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Maelstrom-dwelling_(vs).png"
       },
       {
@@ -1234,7 +1234,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Foundry",
-        "imageFile": "images/externalDwellings/Foundry-dwelling.webp",
+        "imageFile": "images/externalDwellings/Foundry-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Foundry-dwelling_(vs).png"
       },
       {
@@ -1250,7 +1250,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Ranch",
-        "imageFile": "images/externalDwellings/Ranch-dwelling.webp",
+        "imageFile": "images/externalDwellings/Ranch-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Ranch-dwelling_(vs).png"
       },
       {
@@ -1266,7 +1266,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Manufactory",
-        "imageFile": "images/externalDwellings/Manufactory-dwelling.webp",
+        "imageFile": "images/externalDwellings/Manufactory-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Manufactory-dwelling_(vs).png"
       },
       {
@@ -1282,7 +1282,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Catacombs",
-        "imageFile": "images/externalDwellings/Catacombs-dwelling.webp",
+        "imageFile": "images/externalDwellings/Catacombs-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Catacombs-dwelling_(vs).png"
       },
       {
@@ -1346,7 +1346,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Colliery",
-        "imageFile": "images/externalDwellings/Colliery-dwelling.webp",
+        "imageFile": "images/externalDwellings/Colliery-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Colliery-dwelling_(vs).png"
       },
       {
@@ -1474,7 +1474,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Thatched_Hut",
-        "imageFile": "images/externalDwellings/Thatched_Hut-dwelling.webp",
+        "imageFile": "images/externalDwellings/Thatched_Hut-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Thatched_Hut-dwelling_(vs).png"
       },
       {
@@ -1506,7 +1506,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Alehouse",
-        "imageFile": "images/externalDwellings/Alehouse-dwelling.webp",
+        "imageFile": "images/externalDwellings/Alehouse-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Alehouse-dwelling_(vs).png"
       },
       {
@@ -1650,7 +1650,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Magic_Forest",
-        "imageFile": "images/externalDwellings/Magic_Forest-dwelling.webp",
+        "imageFile": "images/externalDwellings/Magic_Forest-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Magic_Forest-dwelling_(vs).png"
       },
       {
@@ -1732,7 +1732,7 @@
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Golem_Factory",
-        "imageFile": "images/externalDwellings/Golem_Factory-dwelling.webp",
+        "imageFile": "images/externalDwellings/Golem_Factory-dwelling.gif",
         "visitingSchemeImageFile": "images/externalDwellings/Golem_Factory-dwelling_(vs).png"
       }
     ]
