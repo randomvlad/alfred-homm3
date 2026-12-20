@@ -8,7 +8,7 @@ grid cell and "match" is what the search filter reads. "card" picks which card
 of item_details.json shows the item: "item" shows "imageSrc", "name" and the
 markdown "details", so each type decides what it shows; "skill" shows "name" and
 a level name, image and markdown text per skill level ("skillLevel1", "skillImage1",
-"skillText1", ...).
+"skillText1", ...). Spells use the "item" card.
 The "changed" event in items_list.json copies them into the cards. To add a type,
 write a function that returns make_row(...) and call it in main().
 """
@@ -190,6 +190,25 @@ def skill_row(item):
     return row
 
 
+def spell_row(item):
+    name, effects = item["name"], item["effects"]
+    if [effect["type"] for effect in effects] != SKILL_LEVELS:
+        raise ValueError(f"{name}: effects are not {SKILL_LEVELS}")
+    facts = lines(
+        f"**School:** {plain(name, item['school'])}",
+        f"**Type:** {plain(name, item['type'])}",
+        f"**Level:** {plain(name, item['level'])}",
+        f"**Cost:** {plain(name, item['cost'])}",
+        f"**Duration:** {plain(name, item['duration'])}",
+        "**Effects:**",
+    )
+    effect_list = [f"- **{e['type']}:** {plain(name, e['effect'])}" for e in effects]
+    details = "\n".join([facts, *effect_list])
+    # "1st" -> "level 1", as creatures are matched.
+    level = f"level {item['level'][0]}"
+    return make_row(item, [item["school"], item["type"], "spell", level], details)
+
+
 def load_items(file_name, key):
     return json.loads((DATA_DIR / file_name).read_text())[key]["items"]
 
@@ -200,6 +219,7 @@ def main():
     map_objects = load_items("adventureMapObjects.json", "adventureMapObjects")
     creatures = load_items("creatures.json", "creatures")
     skills = load_items("secondarySkills.json", "secondarySkills")
+    spells = load_items("spells.json", "spells")
 
     parts_by_set = {}
     for item in artifacts:
@@ -214,6 +234,7 @@ def main():
     rows += [map_object_row(item) for item in map_objects]
     rows += [creature_row(item) for item in creatures]
     rows += [skill_row(item) for item in skills]
+    rows += [spell_row(item) for item in spells]
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(
         "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n"
@@ -221,7 +242,7 @@ def main():
     print(
         f"Wrote {len(artifacts)} artifacts, {len(dwellings)} external dwellings,"
         f" {len(map_objects)} adventure map objects, {len(creatures)} creatures"
-        f" and {len(skills)} secondary skills"
+        f", {len(skills)} secondary skills and {len(spells)} spells"
         f" to {OUTPUT.relative_to(ROOT)}"
     )
 
