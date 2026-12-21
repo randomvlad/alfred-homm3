@@ -116,9 +116,13 @@ def artifact_row(item, parts_by_set):
     if name in parts_by_set:
         facts.append(f"**Combines:** {plain(name, ', '.join(parts_by_set[name]))}")
 
-    details = "\n\n".join(
-        [lines("**Effects**", *(plain(name, e) for e in effect_lines)), lines(*facts)]
-    )
+    effect_lines = [plain(name, e) for e in effect_lines]
+    if len(effect_lines) == 1:
+        effects_text = f"**Effect:** {effect_lines[0]}"
+    else:
+        effects_text = lines("**Effects:**", *effect_lines)
+    # "***" rather than "---": "---" right under a line of text makes that text a heading.
+    details = "\n***\n".join([effects_text, lines(*facts)])
     match_terms = [item["slot"], "artifact"]
     return make_row(item, match_terms, details)
 
