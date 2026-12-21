@@ -103,7 +103,6 @@ def artifact_row(item, parts_by_set):
             raise ValueError(f"{name}: unknown effect type {effect['type']!r}")
 
     effects = join_effects(descriptions)
-    stat_words = " ".join(f"{w} {stats[k]:+d}" for k, w in SKILLS if k in stats)
     # Primary skills first, then the other effects; skills that don't apply are left out.
     effect_lines = [f"{stats[k]:+d} {w}" for k, w in SKILLS if k in stats] + effects
 
@@ -120,9 +119,8 @@ def artifact_row(item, parts_by_set):
     details = "\n\n".join(
         [lines("**Effects**", *(plain(name, e) for e in effect_lines)), lines(*facts)]
     )
-    return make_row(
-        item, [item["slot"], item["class"], stat_words, *effects, item["combo"]], details
-    )
+    match_terms = [item["slot"], "artifact"]
+    return make_row(item, match_terms, details)
 
 
 def dwelling_row(item):
