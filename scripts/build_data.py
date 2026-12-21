@@ -148,7 +148,8 @@ def dwelling_row(item):
         details = "\n\n".join(["**Recruits**", "\n".join(table), lines(*facts)])
     details += f"\n\n![]({data_image(name, item['visitingSchemeImageFile'])})"
     unit_words = [u["name"] for u in units]
-    return make_row(item, [item["town"], "dwelling", *unit_words], details, card="dwelling")
+    match_terms = [item["town"], "dwelling", *unit_words]
+    return make_row(item, match_terms, details, card="dwelling")
 
 
 def map_object_row(item):
