@@ -1,6 +1,6 @@
 {
   "artifacts": {
-    "generatedOn": "2026-12-19T00:00:14+00:00",
+    "generatedOn": "2026-12-21T06:50:17+00:00",
     "count": 156,
     "items": [
       {
@@ -244,7 +244,7 @@
           },
           {
             "type": "text",
-            "description": "No alignment penalty for mixing creatures from good and neutral towns (except for Conflux)"
+            "description": "No alignment penalty for mixing creatures from good and neutral towns"
           }
         ],
         "combo": "Weapon/Torso/Necklace/Helm/Shield/Feet",
@@ -583,7 +583,11 @@
           },
           {
             "type": "text",
-            "description": "+1 Luck, +1 Morale"
+            "description": "+1 Luck"
+          },
+          {
+            "type": "text",
+            "description": "+1 Morale"
           },
           {
             "type": "text",
@@ -853,7 +857,7 @@
         "effect": [
           {
             "type": "text",
-            "description": "+400 600 Movement points"
+            "description": "+400 Movement points"
           }
         ],
         "combo": "",
@@ -883,7 +887,7 @@
         "effect": [
           {
             "type": "text",
-            "description": "+7.5% 15% Necromancy"
+            "description": "+7.5% Necromancy"
           }
         ],
         "combo": "Part of Cloak of the Undead King",
@@ -959,7 +963,7 @@
         "effect": [
           {
             "type": "text",
-            "description": "+5% 10% Necromancy"
+            "description": "+5% Necromancy"
           }
         ],
         "combo": "Part of Cloak of the Undead King",
@@ -1079,7 +1083,7 @@
         "effect": [
           {
             "type": "text",
-            "description": "+15% 30% Necromancy"
+            "description": "+15% Necromancy"
           },
           {
             "type": "text",
@@ -1215,7 +1219,7 @@
         "effect": [
           {
             "type": "text",
-            "description": "+2.5% 5% Necromancy"
+            "description": "+2.5% Necromancy"
           }
         ],
         "combo": "Part of Cloak of the Undead King",
@@ -1354,7 +1358,11 @@
         "effect": [
           {
             "type": "text",
-            "description": "+3 Luck, +3 Morale"
+            "description": "+3 Luck"
+          },
+          {
+            "type": "text",
+            "description": "+3 Morale"
           }
         ],
         "combo": "",
@@ -1414,7 +1422,11 @@
         "effect": [
           {
             "type": "text",
-            "description": "+1 Luck, +1 Morale"
+            "description": "+1 Luck"
+          },
+          {
+            "type": "text",
+            "description": "+1 Morale"
           }
         ],
         "combo": "Part of Power of the Dragon Father",
@@ -1475,7 +1487,7 @@
         "effect": [
           {
             "type": "text",
-            "description": "+200 300 Movement points"
+            "description": "+200 Movement points"
           }
         ],
         "combo": "",
@@ -2046,10 +2058,6 @@
           {
             "type": "text",
             "description": "+1 Morale"
-          },
-          {
-            "type": "text",
-            "description": "Bug: immunity to Mind spells (fixed in Horn of the Abyss)"
           }
         ],
         "combo": "",
