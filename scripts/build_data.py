@@ -168,7 +168,7 @@ def map_object_row(item):
             *schemes,
         ]
     )
-    return make_row(item, [item["environment"]], details, item["imageFiles"][0])
+    return make_row(item, [item["environment"], "map object"], details, item["imageFiles"][0])
 
 
 def creature_row(item):

@@ -1,6 +1,6 @@
 {
   "artifacts": {
-    "generatedOn": "2026-12-21T06:50:17+00:00",
+    "generatedOn": "2026-12-29T01:46:50+00:00",
     "count": 156,
     "items": [
       {
@@ -2481,13 +2481,8 @@
         "cost": 20000,
         "effect": [
           {
-            "type": "primary_skill",
-            "attack": 5,
-            "defense": 5
-          },
-          {
             "type": "text",
-            "description": "to allied Dragons"
+            "description": "Allied Dragons gain +5 attack skill and +5 defense skill"
           }
         ],
         "combo": "",
