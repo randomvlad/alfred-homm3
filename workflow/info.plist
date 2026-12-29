@@ -25,11 +25,11 @@
 	<key>createdby</key>
 	<string>Vlad Poskatcheev</string>
 	<key>description</key>
-	<string>Quickly lookup Heroes of Might &amp; Magic 3 artifacts and external dwellings.</string>
+	<string>Lookup artifacts, map objects, creatures, spells and more.</string>
 	<key>disabled</key>
 	<false/>
 	<key>name</key>
-	<string>Heroes of Might &amp; Magic 3 Search</string>
+	<string>The Unofficial Heroes of Might &amp; Magic 3 Search</string>
 	<key>objects</key>
 	<array>
 		<dict>
@@ -42,9 +42,9 @@
 				<key>skipuniversalaction</key>
 				<true/>
 				<key>subtext</key>
-				<string>Search Heroes of Might &amp; Magic 3 artifacts and external dwellings</string>
+				<string>Search Heroes of Might &amp; Magic 3 artifacts</string>
 				<key>text</key>
-				<string>Search HoMM3 artifacts and dwellings</string>
+				<string>Search HoMM3 artifacts</string>
 				<key>withspace</key>
 				<true/>
 			</dict>
