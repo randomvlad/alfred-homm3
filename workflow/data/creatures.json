@@ -1,6 +1,6 @@
 {
   "creatures": {
-    "generatedOn": "2026-12-19T00:00:28+00:00",
+    "generatedOn": "2026-12-30T05:36:34+00:00",
     "count": 189,
     "items": [
       {
@@ -17,7 +17,7 @@
         "cost": "60 gold",
         "special": "Immune to Jousting",
         "url": "https://heroes.thelazy.net/index.php/Pikeman",
-        "imageFile": "images/creatures/Pikeman_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Pikeman_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Halberdier",
@@ -33,7 +33,7 @@
         "cost": "75 gold",
         "special": "Immune to Jousting",
         "url": "https://heroes.thelazy.net/index.php/Halberdier",
-        "imageFile": "images/creatures/Halberdier_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Halberdier_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Archer",
@@ -49,7 +49,7 @@
         "cost": "100 gold",
         "special": "Ranged (12 shots)",
         "url": "https://heroes.thelazy.net/index.php/Archer",
-        "imageFile": "images/creatures/Archer_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Archer_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Marksman",
@@ -65,7 +65,7 @@
         "cost": "150 gold",
         "special": "Ranged (24 shots), Double attack",
         "url": "https://heroes.thelazy.net/index.php/Marksman",
-        "imageFile": "images/creatures/Marksman_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Marksman_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Griffin",
@@ -81,7 +81,7 @@
         "cost": "200 gold",
         "special": "Flying, Two retaliations",
         "url": "https://heroes.thelazy.net/index.php/Griffin",
-        "imageFile": "images/creatures/Griffin_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Griffin_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Royal Griffin",
@@ -97,7 +97,7 @@
         "cost": "240 gold",
         "special": "Flying, Unlimited retaliations",
         "url": "https://heroes.thelazy.net/index.php/Royal_Griffin",
-        "imageFile": "images/creatures/Royal_Griffin_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Royal_Griffin_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Swordsman",
@@ -113,7 +113,7 @@
         "cost": "300 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Swordsman",
-        "imageFile": "images/creatures/Swordsman_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Swordsman_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Crusader",
@@ -129,7 +129,7 @@
         "cost": "400 gold",
         "special": "Double attack",
         "url": "https://heroes.thelazy.net/index.php/Crusader",
-        "imageFile": "images/creatures/Crusader_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Crusader_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Monk",
@@ -145,7 +145,7 @@
         "cost": "400 gold",
         "special": "Ranged (12 shots)",
         "url": "https://heroes.thelazy.net/index.php/Monk",
-        "imageFile": "images/creatures/Monk_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Monk_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Zealot",
@@ -161,7 +161,7 @@
         "cost": "450 gold",
         "special": "Ranged (24 shots), No melee penalty",
         "url": "https://heroes.thelazy.net/index.php/Zealot",
-        "imageFile": "images/creatures/Zealot_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Zealot_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Cavalier",
@@ -177,7 +177,7 @@
         "cost": "1000 gold",
         "special": "Jousting",
         "url": "https://heroes.thelazy.net/index.php/Cavalier",
-        "imageFile": "images/creatures/Cavalier_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Cavalier_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Champion",
@@ -193,7 +193,7 @@
         "cost": "1200 gold",
         "special": "Jousting",
         "url": "https://heroes.thelazy.net/index.php/Champion",
-        "imageFile": "images/creatures/Champion_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Champion_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Angel",
@@ -209,7 +209,7 @@
         "cost": "3000 gold, 1 gem",
         "special": "Flying, Hates Devils, Morale +1",
         "url": "https://heroes.thelazy.net/index.php/Angel",
-        "imageFile": "images/creatures/Angel_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Angel_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Archangel",
@@ -225,7 +225,7 @@
         "cost": "5000 gold, 3 gems",
         "special": "Flying, Hates Devils, Resurrection, Morale +1",
         "url": "https://heroes.thelazy.net/index.php/Archangel",
-        "imageFile": "images/creatures/Archangel_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Archangel_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Centaur",
@@ -241,7 +241,7 @@
         "cost": "70 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Centaur",
-        "imageFile": "images/creatures/Centaur_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Centaur_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Centaur Captain",
@@ -257,7 +257,7 @@
         "cost": "90 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Centaur_Captain",
-        "imageFile": "images/creatures/Centaur_Captain_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Centaur_Captain_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Dwarf",
@@ -273,7 +273,7 @@
         "cost": "120 gold",
         "special": "Resistance (+20%)",
         "url": "https://heroes.thelazy.net/index.php/Dwarf",
-        "imageFile": "images/creatures/Dwarf_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Dwarf_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Battle Dwarf",
@@ -289,7 +289,7 @@
         "cost": "150 gold",
         "special": "Resistance (+40%)",
         "url": "https://heroes.thelazy.net/index.php/Battle_Dwarf",
-        "imageFile": "images/creatures/Battle_Dwarf_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Battle_Dwarf_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Wood Elf",
@@ -305,7 +305,7 @@
         "cost": "200 gold",
         "special": "Ranged (24 shots)",
         "url": "https://heroes.thelazy.net/index.php/Wood_Elf",
-        "imageFile": "images/creatures/Wood_Elf_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Wood_Elf_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Grand Elf",
@@ -321,7 +321,7 @@
         "cost": "225 gold",
         "special": "Ranged (24 shots), Double attack",
         "url": "https://heroes.thelazy.net/index.php/Grand_Elf",
-        "imageFile": "images/creatures/Grand_Elf_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Grand_Elf_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Pegasus",
@@ -337,7 +337,7 @@
         "cost": "250 gold",
         "special": "Flying, Magic damper",
         "url": "https://heroes.thelazy.net/index.php/Pegasus",
-        "imageFile": "images/creatures/Pegasus_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Pegasus_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Silver Pegasus",
@@ -353,7 +353,7 @@
         "cost": "275 gold",
         "special": "Flying, Magic damper",
         "url": "https://heroes.thelazy.net/index.php/Silver_Pegasus",
-        "imageFile": "images/creatures/Silver_Pegasus_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Silver_Pegasus_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Dendroid Guard",
@@ -369,7 +369,7 @@
         "cost": "350 gold",
         "special": "Binding",
         "url": "https://heroes.thelazy.net/index.php/Dendroid_Guard",
-        "imageFile": "images/creatures/Dendroid_Guard_(adventure_map).webp"
+        "imageFile": "images/creatures/Dendroid_Guard_(adventure_map).gif"
       },
       {
         "name": "Dendroid Soldier",
@@ -385,7 +385,7 @@
         "cost": "425 gold",
         "special": "Binding",
         "url": "https://heroes.thelazy.net/index.php/Dendroid_Soldier",
-        "imageFile": "images/creatures/Dendroid_Soldier_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Dendroid_Soldier_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Unicorn",
@@ -401,7 +401,7 @@
         "cost": "850 gold",
         "special": "Blinding attack, Aura of Resistance (+20%)",
         "url": "https://heroes.thelazy.net/index.php/Unicorn",
-        "imageFile": "images/creatures/Unicorn_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Unicorn_(HotA)_(adventure_map).gif"
       },
       {
         "name": "War Unicorn",
@@ -417,7 +417,7 @@
         "cost": "950 gold",
         "special": "Blinding attack, Aura of Resistance (+20%)",
         "url": "https://heroes.thelazy.net/index.php/War_Unicorn",
-        "imageFile": "images/creatures/War_Unicorn_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/War_Unicorn_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Green Dragon",
@@ -433,7 +433,7 @@
         "cost": "2400 gold, 1 crystal",
         "special": "Dragon, Flying, Breath attack, 1-3 lvl spells immunity",
         "url": "https://heroes.thelazy.net/index.php/Green_Dragon",
-        "imageFile": "images/creatures/Green_Dragon_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Green_Dragon_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Gold Dragon",
@@ -449,7 +449,7 @@
         "cost": "4000 gold, 2 crystal",
         "special": "Dragon, Flying, Breath attack, 1-4 lvl spells immunity",
         "url": "https://heroes.thelazy.net/index.php/Gold_Dragon",
-        "imageFile": "images/creatures/Gold_Dragon_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Gold_Dragon_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Gremlin",
@@ -465,7 +465,7 @@
         "cost": "30 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Gremlin",
-        "imageFile": "images/creatures/Gremlin_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Gremlin_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Master Gremlin",
@@ -481,7 +481,7 @@
         "cost": "40 gold",
         "special": "Ranged (8 shots)",
         "url": "https://heroes.thelazy.net/index.php/Master_Gremlin",
-        "imageFile": "images/creatures/Master_Gremlin_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Master_Gremlin_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Stone Gargoyle",
@@ -497,7 +497,7 @@
         "cost": "130 gold",
         "special": "Bloodless, Flying",
         "url": "https://heroes.thelazy.net/index.php/Stone_Gargoyle",
-        "imageFile": "images/creatures/Stone_Gargoyle_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Stone_Gargoyle_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Obsidian Gargoyle",
@@ -513,7 +513,7 @@
         "cost": "160 gold",
         "special": "Bloodless, Flying",
         "url": "https://heroes.thelazy.net/index.php/Obsidian_Gargoyle",
-        "imageFile": "images/creatures/Obsidian_Gargoyle_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Obsidian_Gargoyle_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Stone Golem",
@@ -529,7 +529,7 @@
         "cost": "150 gold",
         "special": "Unliving, Spell damage resistance +50%",
         "url": "https://heroes.thelazy.net/index.php/Stone_Golem",
-        "imageFile": "images/creatures/Stone_Golem_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Stone_Golem_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Iron Golem",
@@ -545,7 +545,7 @@
         "cost": "200 gold",
         "special": "Unliving, Spell damage resistance +75%",
         "url": "https://heroes.thelazy.net/index.php/Iron_Golem",
-        "imageFile": "images/creatures/Iron_Golem_(adventure_map).webp"
+        "imageFile": "images/creatures/Iron_Golem_(adventure_map).gif"
       },
       {
         "name": "Mage",
@@ -561,7 +561,7 @@
         "cost": "350 gold",
         "special": "Ranged (24 shots), No melee penalty, No obstacle penalty, Magic channeler",
         "url": "https://heroes.thelazy.net/index.php/Mage",
-        "imageFile": "images/creatures/Mage_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Mage_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Arch Mage",
@@ -577,7 +577,7 @@
         "cost": "450 gold",
         "special": "Ranged (24 shots), No melee penalty, No obstacle penalty, Magic channeler",
         "url": "https://heroes.thelazy.net/index.php/Arch_Mage",
-        "imageFile": "images/creatures/Arch_Mage_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Arch_Mage_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Genie",
@@ -593,7 +593,7 @@
         "cost": "550 gold",
         "special": "Flying, Hates Efreet and Efreet Sultans",
         "url": "https://heroes.thelazy.net/index.php/Genie",
-        "imageFile": "images/creatures/Genie_(adventure_map).webp"
+        "imageFile": "images/creatures/Genie_(adventure_map).gif"
       },
       {
         "name": "Master Genie",
@@ -609,7 +609,7 @@
         "cost": "600 gold",
         "special": "Flying, Spellcaster, Hates Efreet and Efreet Sultans",
         "url": "https://heroes.thelazy.net/index.php/Master_Genie",
-        "imageFile": "images/creatures/Master_Genie_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Master_Genie_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Naga",
@@ -625,7 +625,7 @@
         "cost": "1100 gold",
         "special": "No enemy retaliation",
         "url": "https://heroes.thelazy.net/index.php/Naga",
-        "imageFile": "images/creatures/Naga_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Naga_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Naga Queen",
@@ -641,7 +641,7 @@
         "cost": "1600 gold",
         "special": "No enemy retaliation",
         "url": "https://heroes.thelazy.net/index.php/Naga_Queen",
-        "imageFile": "images/creatures/Naga_Queen_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Naga_Queen_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Giant",
@@ -657,7 +657,7 @@
         "cost": "2000 gold, 1 gem",
         "special": "Mind spells immunity",
         "url": "https://heroes.thelazy.net/index.php/Giant",
-        "imageFile": "images/creatures/Giant_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Giant_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Titan",
@@ -673,7 +673,7 @@
         "cost": "5000 gold, 2 gems",
         "special": "Ranged (24 shots), No melee penalty, Mind spells immunity, Hates Black Dragons",
         "url": "https://heroes.thelazy.net/index.php/Titan",
-        "imageFile": "images/creatures/Titan_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Titan_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Imp",
@@ -689,7 +689,7 @@
         "cost": "50 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Imp",
-        "imageFile": "images/creatures/Imp_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Imp_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Familiar",
@@ -705,7 +705,7 @@
         "cost": "60 gold",
         "special": "Magic channel",
         "url": "https://heroes.thelazy.net/index.php/Familiar",
-        "imageFile": "images/creatures/Familiar_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Familiar_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Gog",
@@ -721,7 +721,7 @@
         "cost": "125 gold",
         "special": "Ranged (12 shots)",
         "url": "https://heroes.thelazy.net/index.php/Gog",
-        "imageFile": "images/creatures/Gog_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Gog_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Magog",
@@ -737,7 +737,7 @@
         "cost": "175 gold",
         "special": "Ranged (24 shots), Fireball attack",
         "url": "https://heroes.thelazy.net/index.php/Magog",
-        "imageFile": "images/creatures/Magog_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Magog_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Hell Hound",
@@ -753,7 +753,7 @@
         "cost": "200 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Hell_Hound",
-        "imageFile": "images/creatures/Hell_Hound_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Hell_Hound_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Cerberus",
@@ -769,7 +769,7 @@
         "cost": "250 gold",
         "special": "No enemy retaliation, 3-headed attack",
         "url": "https://heroes.thelazy.net/index.php/Cerberus",
-        "imageFile": "images/creatures/Cerberus_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Cerberus_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Demon",
@@ -785,7 +785,7 @@
         "cost": "250 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Demon",
-        "imageFile": "images/creatures/Demon_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Demon_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Horned Demon",
@@ -801,7 +801,7 @@
         "cost": "270 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Horned_Demon",
-        "imageFile": "images/creatures/Horned_Demon_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Horned_Demon_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Pit Fiend",
@@ -817,7 +817,7 @@
         "cost": "500 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Pit_Fiend",
-        "imageFile": "images/creatures/Pit_Fiend_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Pit_Fiend_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Pit Lord",
@@ -833,7 +833,7 @@
         "cost": "700 gold",
         "special": "Summon demons",
         "url": "https://heroes.thelazy.net/index.php/Pit_Lord",
-        "imageFile": "images/creatures/Pit_Lord_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Pit_Lord_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Efreeti",
@@ -849,7 +849,7 @@
         "cost": "900 gold",
         "special": "Flying, Fire immunity, Hates Genies",
         "url": "https://heroes.thelazy.net/index.php/Efreeti",
-        "imageFile": "images/creatures/Efreeti_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Efreeti_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Efreet Sultan",
@@ -865,7 +865,7 @@
         "cost": "1100 gold",
         "special": "Flying, Natural Fire Shield, Fire immunity, Hates Genies",
         "url": "https://heroes.thelazy.net/index.php/Efreet_Sultan",
-        "imageFile": "images/creatures/Efreet_Sultan_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Efreet_Sultan_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Devil",
@@ -881,7 +881,7 @@
         "cost": "2700 gold, 1 mercury",
         "special": "Teleporting, No enemy retaliation, Luck -1, Hates Angels",
         "url": "https://heroes.thelazy.net/index.php/Devil",
-        "imageFile": "images/creatures/Devil_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Devil_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Arch Devil",
@@ -897,7 +897,7 @@
         "cost": "4500 gold, 2 mercury",
         "special": "Teleporting, No enemy retaliation, Luck -2, Hates Angels",
         "url": "https://heroes.thelazy.net/index.php/Arch_Devil",
-        "imageFile": "images/creatures/Arch_Devil_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Arch_Devil_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Skeleton",
@@ -913,7 +913,7 @@
         "cost": "60 gold",
         "special": "Undead",
         "url": "https://heroes.thelazy.net/index.php/Skeleton",
-        "imageFile": "images/creatures/Skeleton_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Skeleton_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Skeleton Warrior",
@@ -929,7 +929,7 @@
         "cost": "70 gold",
         "special": "Undead",
         "url": "https://heroes.thelazy.net/index.php/Skeleton_Warrior",
-        "imageFile": "images/creatures/Skeleton_Warrior_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Skeleton_Warrior_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Walking Dead",
@@ -945,7 +945,7 @@
         "cost": "100 gold",
         "special": "Undead",
         "url": "https://heroes.thelazy.net/index.php/Walking_Dead",
-        "imageFile": "images/creatures/Walking_Dead_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Walking_Dead_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Zombie",
@@ -961,7 +961,7 @@
         "cost": "125 gold",
         "special": "Undead, Disease",
         "url": "https://heroes.thelazy.net/index.php/Zombie",
-        "imageFile": "images/creatures/Zombie_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Zombie_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Wight",
@@ -977,7 +977,7 @@
         "cost": "200 gold",
         "special": "Undead, Flying, Regeneration",
         "url": "https://heroes.thelazy.net/index.php/Wight",
-        "imageFile": "images/creatures/Wight_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Wight_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Wraith",
@@ -993,7 +993,7 @@
         "cost": "230 gold",
         "special": "Undead, Flying, Regeneration, Mana drain",
         "url": "https://heroes.thelazy.net/index.php/Wraith",
-        "imageFile": "images/creatures/Wraith_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Wraith_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Vampire",
@@ -1009,7 +1009,7 @@
         "cost": "360 gold",
         "special": "Undead, Flying, No enemy retaliation",
         "url": "https://heroes.thelazy.net/index.php/Vampire",
-        "imageFile": "images/creatures/Vampire_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Vampire_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Vampire Lord",
@@ -1025,7 +1025,7 @@
         "cost": "500 gold",
         "special": "Undead, Flying, No enemy retaliation, Life drain",
         "url": "https://heroes.thelazy.net/index.php/Vampire_Lord",
-        "imageFile": "images/creatures/Vampire_Lord_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Vampire_Lord_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Lich",
@@ -1041,7 +1041,7 @@
         "cost": "550 gold",
         "special": "Ranged (12 shots), Undead, Death cloud",
         "url": "https://heroes.thelazy.net/index.php/Lich",
-        "imageFile": "images/creatures/Lich_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Lich_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Power Lich",
@@ -1057,7 +1057,7 @@
         "cost": "600 gold",
         "special": "Ranged (24 shots), Undead, Death cloud",
         "url": "https://heroes.thelazy.net/index.php/Power_Lich",
-        "imageFile": "images/creatures/Power_Lich_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Power_Lich_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Black Knight",
@@ -1073,7 +1073,7 @@
         "cost": "1200 gold",
         "special": "Undead, Curse",
         "url": "https://heroes.thelazy.net/index.php/Black_Knight",
-        "imageFile": "images/creatures/Black_Knight_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Black_Knight_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Dread Knight",
@@ -1089,7 +1089,7 @@
         "cost": "1500 gold",
         "special": "Undead, Curse, Death blow",
         "url": "https://heroes.thelazy.net/index.php/Dread_Knight",
-        "imageFile": "images/creatures/Dread_Knight_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Dread_Knight_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Bone Dragon",
@@ -1105,7 +1105,7 @@
         "cost": "1800 gold",
         "special": "Dragon, Undead, Flying, Morale -1",
         "url": "https://heroes.thelazy.net/index.php/Bone_Dragon",
-        "imageFile": "images/creatures/Bone_Dragon_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Bone_Dragon_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Ghost Dragon",
@@ -1121,7 +1121,7 @@
         "cost": "3000 gold, 1 mercury",
         "special": "Dragon, Undead, Flying, Morale -1, Aging",
         "url": "https://heroes.thelazy.net/index.php/Ghost_Dragon",
-        "imageFile": "images/creatures/Ghost_Dragon_(adventure_map).webp"
+        "imageFile": "images/creatures/Ghost_Dragon_(adventure_map).gif"
       },
       {
         "name": "Troglodyte",
@@ -1137,7 +1137,7 @@
         "cost": "50 gold",
         "special": "Immune to Blinding and Stone gaze",
         "url": "https://heroes.thelazy.net/index.php/Troglodyte",
-        "imageFile": "images/creatures/Troglodyte_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Troglodyte_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Infernal Troglodyte",
@@ -1153,7 +1153,7 @@
         "cost": "65 gold",
         "special": "Immune to Blinding and Stone gaze",
         "url": "https://heroes.thelazy.net/index.php/Infernal_Troglodyte",
-        "imageFile": "images/creatures/Infernal_Troglodyte_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Infernal_Troglodyte_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Harpy",
@@ -1169,7 +1169,7 @@
         "cost": "130 gold",
         "special": "Flying, Strike and return",
         "url": "https://heroes.thelazy.net/index.php/Harpy",
-        "imageFile": "images/creatures/Harpy_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Harpy_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Harpy Hag",
@@ -1185,7 +1185,7 @@
         "cost": "170 gold",
         "special": "Flying, Strike and return, No enemy retaliation",
         "url": "https://heroes.thelazy.net/index.php/Harpy_Hag",
-        "imageFile": "images/creatures/Harpy_Hag_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Harpy_Hag_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Beholder",
@@ -1201,7 +1201,7 @@
         "cost": "250 gold",
         "special": "Ranged (12 shots), No melee penalty",
         "url": "https://heroes.thelazy.net/index.php/Beholder",
-        "imageFile": "images/creatures/Beholder_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Beholder_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Evil Eye",
@@ -1217,7 +1217,7 @@
         "cost": "280 gold",
         "special": "Ranged (24 shots), No melee penalty",
         "url": "https://heroes.thelazy.net/index.php/Evil_Eye",
-        "imageFile": "images/creatures/Evil_Eye_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Evil_Eye_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Medusa",
@@ -1233,7 +1233,7 @@
         "cost": "300 gold",
         "special": "Ranged (4 shots), No melee penalty, Petrifying attack",
         "url": "https://heroes.thelazy.net/index.php/Medusa",
-        "imageFile": "images/creatures/Medusa_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Medusa_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Medusa Queen",
@@ -1249,7 +1249,7 @@
         "cost": "330 gold",
         "special": "Ranged (8 shots), No melee penalty, Petrifying attack",
         "url": "https://heroes.thelazy.net/index.php/Medusa_Queen",
-        "imageFile": "images/creatures/Medusa_Queen_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Medusa_Queen_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Minotaur",
@@ -1265,7 +1265,7 @@
         "cost": "500 gold",
         "special": "Positive Morale",
         "url": "https://heroes.thelazy.net/index.php/Minotaur",
-        "imageFile": "images/creatures/Minotaur_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Minotaur_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Minotaur King",
@@ -1281,7 +1281,7 @@
         "cost": "575 gold",
         "special": "Positive Morale",
         "url": "https://heroes.thelazy.net/index.php/Minotaur_King",
-        "imageFile": "images/creatures/Minotaur_King_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Minotaur_King_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Manticore",
@@ -1297,7 +1297,7 @@
         "cost": "850 gold",
         "special": "Flying",
         "url": "https://heroes.thelazy.net/index.php/Manticore",
-        "imageFile": "images/creatures/Manticore_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Manticore_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Scorpicore",
@@ -1313,7 +1313,7 @@
         "cost": "1050 gold",
         "special": "Flying, Paralyzing venom",
         "url": "https://heroes.thelazy.net/index.php/Scorpicore",
-        "imageFile": "images/creatures/Scorpicore_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Scorpicore_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Red Dragon",
@@ -1329,7 +1329,7 @@
         "cost": "2500 gold, 1 sulfur",
         "special": "Dragon, Flying, Breath attack, 1-3 lvl spells immunity",
         "url": "https://heroes.thelazy.net/index.php/Red_Dragon",
-        "imageFile": "images/creatures/Red_Dragon_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Red_Dragon_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Black Dragon",
@@ -1345,7 +1345,7 @@
         "cost": "4000 gold, 2 sulfur",
         "special": "Dragon, Flying, Breath attack, Magic immunity, Hates Titans",
         "url": "https://heroes.thelazy.net/index.php/Black_Dragon",
-        "imageFile": "images/creatures/Black_Dragon_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Black_Dragon_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Goblin",
@@ -1361,7 +1361,7 @@
         "cost": "40 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Goblin",
-        "imageFile": "images/creatures/Goblin_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Goblin_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Hobgoblin",
@@ -1377,7 +1377,7 @@
         "cost": "50 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Hobgoblin",
-        "imageFile": "images/creatures/Hobgoblin_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Hobgoblin_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Wolf Rider",
@@ -1393,7 +1393,7 @@
         "cost": "100 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Wolf_Rider",
-        "imageFile": "images/creatures/Wolf_Rider_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Wolf_Rider_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Wolf Raider",
@@ -1409,7 +1409,7 @@
         "cost": "140 gold",
         "special": "Double attack",
         "url": "https://heroes.thelazy.net/index.php/Wolf_Raider",
-        "imageFile": "images/creatures/Wolf_Raider_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Wolf_Raider_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Orc",
@@ -1425,7 +1425,7 @@
         "cost": "150 gold",
         "special": "Ranged (12 shots)",
         "url": "https://heroes.thelazy.net/index.php/Orc",
-        "imageFile": "images/creatures/Orc_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Orc_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Orc Chieftain",
@@ -1441,7 +1441,7 @@
         "cost": "165 gold",
         "special": "Ranged (24 shots)",
         "url": "https://heroes.thelazy.net/index.php/Orc_Chieftain",
-        "imageFile": "images/creatures/Orc_Chieftain_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Orc_Chieftain_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Ogre",
@@ -1457,7 +1457,7 @@
         "cost": "300 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Ogre",
-        "imageFile": "images/creatures/Ogre_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Ogre_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Ogre Mage",
@@ -1473,7 +1473,7 @@
         "cost": "400 gold",
         "special": "Spellcaster (Bloodlust)",
         "url": "https://heroes.thelazy.net/index.php/Ogre_Mage",
-        "imageFile": "images/creatures/Ogre_Mage_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Ogre_Mage_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Roc",
@@ -1489,7 +1489,7 @@
         "cost": "600 gold",
         "special": "Flying",
         "url": "https://heroes.thelazy.net/index.php/Roc",
-        "imageFile": "images/creatures/Roc_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Roc_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Thunderbird",
@@ -1505,7 +1505,7 @@
         "cost": "700 gold",
         "special": "Flying, Lightning strike",
         "url": "https://heroes.thelazy.net/index.php/Thunderbird",
-        "imageFile": "images/creatures/Thunderbird_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Thunderbird_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Cyclops",
@@ -1521,7 +1521,7 @@
         "cost": "750 gold",
         "special": "Ranged (16 shots), Can attack siege walls",
         "url": "https://heroes.thelazy.net/index.php/Cyclops",
-        "imageFile": "images/creatures/Cyclops_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Cyclops_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Cyclops King",
@@ -1537,7 +1537,7 @@
         "cost": "1100 gold",
         "special": "Ranged (24 shots), Can attack siege walls",
         "url": "https://heroes.thelazy.net/index.php/Cyclops_King",
-        "imageFile": "images/creatures/Cyclops_King_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Cyclops_King_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Behemoth",
@@ -1553,7 +1553,7 @@
         "cost": "1500 gold",
         "special": "Ignores 40% of enemy defense value",
         "url": "https://heroes.thelazy.net/index.php/Behemoth",
-        "imageFile": "images/creatures/Behemoth_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Behemoth_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Ancient Behemoth",
@@ -1569,7 +1569,7 @@
         "cost": "3000 gold, 1 crystal",
         "special": "Ignores 80% of enemy defense value",
         "url": "https://heroes.thelazy.net/index.php/Ancient_Behemoth",
-        "imageFile": "images/creatures/Ancient_Behemoth_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Ancient_Behemoth_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Gnoll",
@@ -1585,7 +1585,7 @@
         "cost": "50 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Gnoll",
-        "imageFile": "images/creatures/Gnoll_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Gnoll_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Gnoll Marauder",
@@ -1601,7 +1601,7 @@
         "cost": "70 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Gnoll_Marauder",
-        "imageFile": "images/creatures/Gnoll_Marauder_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Gnoll_Marauder_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Lizardman",
@@ -1617,7 +1617,7 @@
         "cost": "110 gold",
         "special": "Ranged (12 shots)",
         "url": "https://heroes.thelazy.net/index.php/Lizardman",
-        "imageFile": "images/creatures/Lizardman_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Lizardman_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Lizard Warrior",
@@ -1633,7 +1633,7 @@
         "cost": "140 gold",
         "special": "Ranged (24 shots)",
         "url": "https://heroes.thelazy.net/index.php/Lizard_Warrior",
-        "imageFile": "images/creatures/Lizard_Warrior_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Lizard_Warrior_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Serpent Fly",
@@ -1649,7 +1649,7 @@
         "cost": "220 gold",
         "special": "Flying, Dispels beneficial spells",
         "url": "https://heroes.thelazy.net/index.php/Serpent_Fly",
-        "imageFile": "images/creatures/Serpent_Fly_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Serpent_Fly_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Dragon Fly",
@@ -1665,7 +1665,7 @@
         "cost": "240 gold",
         "special": "Flying, Dispels beneficial spells, Weakness",
         "url": "https://heroes.thelazy.net/index.php/Dragon_Fly",
-        "imageFile": "images/creatures/Dragon_Fly_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Dragon_Fly_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Basilisk",
@@ -1681,7 +1681,7 @@
         "cost": "325 gold",
         "special": "Petrifying attack",
         "url": "https://heroes.thelazy.net/index.php/Basilisk",
-        "imageFile": "images/creatures/Basilisk_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Basilisk_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Greater Basilisk",
@@ -1697,7 +1697,7 @@
         "cost": "400 gold",
         "special": "Petrifying attack",
         "url": "https://heroes.thelazy.net/index.php/Greater_Basilisk",
-        "imageFile": "images/creatures/Greater_Basilisk_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Greater_Basilisk_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Gorgon",
@@ -1713,7 +1713,7 @@
         "cost": "525 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Gorgon",
-        "imageFile": "images/creatures/Gorgon_(adventure_map).webp"
+        "imageFile": "images/creatures/Gorgon_(adventure_map).gif"
       },
       {
         "name": "Mighty Gorgon",
@@ -1729,7 +1729,7 @@
         "cost": "600 gold",
         "special": "Death stare (10% chance per unit)",
         "url": "https://heroes.thelazy.net/index.php/Mighty_Gorgon",
-        "imageFile": "images/creatures/Mighty_Gorgon_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Mighty_Gorgon_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Wyvern",
@@ -1745,7 +1745,7 @@
         "cost": "800 gold",
         "special": "Flying",
         "url": "https://heroes.thelazy.net/index.php/Wyvern",
-        "imageFile": "images/creatures/Wyvern_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Wyvern_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Wyvern Monarch",
@@ -1761,7 +1761,7 @@
         "cost": "1100 gold",
         "special": "Flying, Poisonous",
         "url": "https://heroes.thelazy.net/index.php/Wyvern_Monarch",
-        "imageFile": "images/creatures/Wyvern_Monarch_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Wyvern_Monarch_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Hydra",
@@ -1777,7 +1777,7 @@
         "cost": "2200 gold",
         "special": "No enemy retaliation, Attacks all adjacent enemies",
         "url": "https://heroes.thelazy.net/index.php/Hydra",
-        "imageFile": "images/creatures/Hydra_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Hydra_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Chaos Hydra",
@@ -1793,7 +1793,7 @@
         "cost": "3500 gold, 1 sulfur",
         "special": "No enemy retaliation, Attacks all adjacent enemies",
         "url": "https://heroes.thelazy.net/index.php/Chaos_Hydra",
-        "imageFile": "images/creatures/Chaos_Hydra_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Chaos_Hydra_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Pixie",
@@ -1809,7 +1809,7 @@
         "cost": "25 gold",
         "special": "Flying",
         "url": "https://heroes.thelazy.net/index.php/Pixie",
-        "imageFile": "images/creatures/Pixie_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Pixie_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Sprite",
@@ -1825,7 +1825,7 @@
         "cost": "30 gold",
         "special": "Flying, No enemy retaliation",
         "url": "https://heroes.thelazy.net/index.php/Sprite",
-        "imageFile": "images/creatures/Sprite_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Sprite_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Air Elemental",
@@ -1841,7 +1841,7 @@
         "cost": "250 gold",
         "special": "Elemental, Immune to Meteor Shower, Vulnerable to Lightning Bolt, Chain Lightning, Titan's Lightning Bolt and Armageddon, +100% to basic damage to Earth and Magma Elementals",
         "url": "https://heroes.thelazy.net/index.php/Air_Elemental",
-        "imageFile": "images/creatures/Air_Elemental_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Air_Elemental_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Storm Elemental",
@@ -1857,7 +1857,7 @@
         "cost": "275 gold",
         "special": "Ranged (24 shots), Elemental, Immune to Meteor Shower, Vulnerable to Lightning Bolt, Chain Lightning, Titan's Lightning Bolt and Armageddon, +100% to basic damage to Earth and Magma Elementals, Spellcaster (Protection from Air)",
         "url": "https://heroes.thelazy.net/index.php/Storm_Elemental",
-        "imageFile": "images/creatures/Storm_Elemental_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Storm_Elemental_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Water Elemental",
@@ -1873,7 +1873,7 @@
         "cost": "300 gold",
         "special": "Elemental, Immune to Ice Bolt and Frost Ring, Vulnerable to Fireball, Inferno and Armageddon, +100% to basic damage to Fire and Energy Elementals",
         "url": "https://heroes.thelazy.net/index.php/Water_Elemental",
-        "imageFile": "images/creatures/Water_Elemental_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Water_Elemental_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Ice Elemental",
@@ -1889,7 +1889,7 @@
         "cost": "375 gold",
         "special": "Ranged (24 shots), Elemental, Immune to Ice Bolt and Frost Ring, Vulnerable to Fireball, Inferno and Armageddon, +100% to basic damage to Fire and Energy Elementals, Spellcaster (Protection from Water)",
         "url": "https://heroes.thelazy.net/index.php/Ice_Elemental",
-        "imageFile": "images/creatures/Ice_Elemental_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Ice_Elemental_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Fire Elemental",
@@ -1905,7 +1905,7 @@
         "cost": "350 gold",
         "special": "Elemental, Fire immunity, Vulnerable to Ice Bolt and Frost Ring, +100% to basic damage to Water and Ice Elementals",
         "url": "https://heroes.thelazy.net/index.php/Fire_Elemental",
-        "imageFile": "images/creatures/Fire_Elemental_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Fire_Elemental_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Energy Elemental",
@@ -1921,7 +1921,7 @@
         "cost": "400 gold",
         "special": "Elemental, Flying, Fire immunity, Vulnerable to Ice Bolt and Frost Ring, +100% to basic damage to Water and Ice Elementals, Spellcaster (Protection from Fire)",
         "url": "https://heroes.thelazy.net/index.php/Energy_Elemental",
-        "imageFile": "images/creatures/Energy_Elemental_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Energy_Elemental_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Earth Elemental",
@@ -1937,7 +1937,7 @@
         "cost": "400 gold",
         "special": "Elemental, Immune to Lightning Bolt, Chain Lightning, Titan's Lightning Bolt and Armageddon, Vulnerable to Meteor Shower, +100% to basic damage to Air and Storm Elementals",
         "url": "https://heroes.thelazy.net/index.php/Earth_Elemental",
-        "imageFile": "images/creatures/Earth_Elemental_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Earth_Elemental_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Magma Elemental",
@@ -1953,7 +1953,7 @@
         "cost": "500 gold",
         "special": "Elemental, Immune to Lightning Bolt, Chain Lightning, Titan's Lightning Bolt and Armageddon, Vulnerable to Meteor Shower, +100% to basic damage to Air and Storm Elementals, Spellcaster (Protection from Earth)",
         "url": "https://heroes.thelazy.net/index.php/Magma_Elemental",
-        "imageFile": "images/creatures/Magma_Elemental_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Magma_Elemental_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Psychic Elemental",
@@ -1969,7 +1969,7 @@
         "cost": "950 gold",
         "special": "Elemental, No enemy retaliation, Attacks all adjacent enemies, -50% damage to creatures with Mind spells immunity",
         "url": "https://heroes.thelazy.net/index.php/Psychic_Elemental",
-        "imageFile": "images/creatures/Psychic_Elemental_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Psychic_Elemental_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Magic Elemental",
@@ -1985,7 +1985,7 @@
         "cost": "1200 gold",
         "special": "Elemental, No enemy retaliation, Attacks all adjacent enemies, Magic immunity, -50% damage to creatures with Magic immunity",
         "url": "https://heroes.thelazy.net/index.php/Magic_Elemental",
-        "imageFile": "images/creatures/Magic_Elemental_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Magic_Elemental_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Firebird",
@@ -2001,7 +2001,7 @@
         "cost": "2000 gold",
         "special": "Flying, Breath attack, 50% Fire resistance",
         "url": "https://heroes.thelazy.net/index.php/Firebird",
-        "imageFile": "images/creatures/Firebird_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Firebird_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Phoenix",
@@ -2017,7 +2017,7 @@
         "cost": "3000 gold, 1 mercury",
         "special": "Flying, Breath attack, Fire immunity, Rebirth",
         "url": "https://heroes.thelazy.net/index.php/Phoenix",
-        "imageFile": "images/creatures/Phoenix_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Phoenix_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Nymph",
@@ -2033,7 +2033,7 @@
         "cost": "35 gold",
         "special": "Teleporting, Immune to Ice Bolt and Frost Ring",
         "url": "https://heroes.thelazy.net/index.php/Nymph",
-        "imageFile": "images/creatures/Nymph_(adventure_map).webp"
+        "imageFile": "images/creatures/Nymph_(adventure_map).gif"
       },
       {
         "name": "Oceanid",
@@ -2049,7 +2049,7 @@
         "cost": "45 gold",
         "special": "Teleporting, Immune to Ice Bolt and Frost Ring",
         "url": "https://heroes.thelazy.net/index.php/Oceanid",
-        "imageFile": "images/creatures/Oceanid_(adventure_map).webp"
+        "imageFile": "images/creatures/Oceanid_(adventure_map).gif"
       },
       {
         "name": "Crew Mate",
@@ -2065,7 +2065,7 @@
         "cost": "110 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Crew_Mate",
-        "imageFile": "images/creatures/Crew_Mate_(adventure_map).webp"
+        "imageFile": "images/creatures/Crew_Mate_(adventure_map).gif"
       },
       {
         "name": "Seaman",
@@ -2081,7 +2081,7 @@
         "cost": "140 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Seaman",
-        "imageFile": "images/creatures/Seaman_(adventure_map).webp"
+        "imageFile": "images/creatures/Seaman_(adventure_map).gif"
       },
       {
         "name": "Pirate",
@@ -2097,7 +2097,7 @@
         "cost": "225 gold",
         "special": "Ranged (4 shots), No melee penalty",
         "url": "https://heroes.thelazy.net/index.php/Pirate",
-        "imageFile": "images/creatures/Pirate_(adventure_map).webp"
+        "imageFile": "images/creatures/Pirate_(adventure_map).gif"
       },
       {
         "name": "Corsair",
@@ -2113,7 +2113,7 @@
         "cost": "275 gold",
         "special": "Ranged (4 shots), No melee penalty, No enemy retaliation",
         "url": "https://heroes.thelazy.net/index.php/Corsair",
-        "imageFile": "images/creatures/Corsair_(adventure_map).webp"
+        "imageFile": "images/creatures/Corsair_(adventure_map).gif"
       },
       {
         "name": "Sea Dog",
@@ -2129,7 +2129,7 @@
         "cost": "375 gold",
         "special": "Ranged (12 shots), No melee penalty, No enemy retaliation, Accurate shot",
         "url": "https://heroes.thelazy.net/index.php/Sea_Dog",
-        "imageFile": "images/creatures/Sea_Dog_(adventure_map).webp"
+        "imageFile": "images/creatures/Sea_Dog_(adventure_map).gif"
       },
       {
         "name": "Stormbird",
@@ -2145,7 +2145,7 @@
         "cost": "275 gold",
         "special": "Flying",
         "url": "https://heroes.thelazy.net/index.php/Stormbird",
-        "imageFile": "images/creatures/Stormbird_(adventure_map).webp"
+        "imageFile": "images/creatures/Stormbird_(adventure_map).gif"
       },
       {
         "name": "Ayssid",
@@ -2161,7 +2161,7 @@
         "cost": "325 gold",
         "special": "Flying, Ferocity",
         "url": "https://heroes.thelazy.net/index.php/Ayssid",
-        "imageFile": "images/creatures/Ayssid_(adventure_map).webp"
+        "imageFile": "images/creatures/Ayssid_(adventure_map).gif"
       },
       {
         "name": "Sea Witch",
@@ -2177,7 +2177,7 @@
         "cost": "515 gold",
         "special": "Ranged (12 shots), Spellcaster (after shot, Weakness / Disrupting Ray)",
         "url": "https://heroes.thelazy.net/index.php/Sea_Witch",
-        "imageFile": "images/creatures/Sea_Witch_(adventure_map).webp"
+        "imageFile": "images/creatures/Sea_Witch_(adventure_map).gif"
       },
       {
         "name": "Sorceress",
@@ -2193,7 +2193,7 @@
         "cost": "565 gold",
         "special": "Ranged (12 shots), Spellcaster (after shot, Weakness / Disrupting Ray)",
         "url": "https://heroes.thelazy.net/index.php/Sorceress",
-        "imageFile": "images/creatures/Sorceress_(adventure_map).webp"
+        "imageFile": "images/creatures/Sorceress_(adventure_map).gif"
       },
       {
         "name": "Nix",
@@ -2209,7 +2209,7 @@
         "cost": "1000 gold",
         "special": "Ignores 30% of enemy attack value",
         "url": "https://heroes.thelazy.net/index.php/Nix",
-        "imageFile": "images/creatures/Nix_(adventure_map).webp"
+        "imageFile": "images/creatures/Nix_(adventure_map).gif"
       },
       {
         "name": "Nix Warrior",
@@ -2225,7 +2225,7 @@
         "cost": "1300 gold",
         "special": "Ignores 60% of enemy attack value",
         "url": "https://heroes.thelazy.net/index.php/Nix_Warrior",
-        "imageFile": "images/creatures/Nix_Warrior_(adventure_map).webp"
+        "imageFile": "images/creatures/Nix_Warrior_(adventure_map).gif"
       },
       {
         "name": "Sea Serpent",
@@ -2241,7 +2241,7 @@
         "cost": "2200 gold, 1 sulfur",
         "special": "Poisonous",
         "url": "https://heroes.thelazy.net/index.php/Sea_Serpent",
-        "imageFile": "images/creatures/Sea_Serpent_(adventure_map).webp"
+        "imageFile": "images/creatures/Sea_Serpent_(adventure_map).gif"
       },
       {
         "name": "Haspid",
@@ -2257,7 +2257,7 @@
         "cost": "4000 gold, 2 sulfur",
         "special": "Poisonous, Revenge",
         "url": "https://heroes.thelazy.net/index.php/Haspid",
-        "imageFile": "images/creatures/Haspid_(adventure_map).webp"
+        "imageFile": "images/creatures/Haspid_(adventure_map).gif"
       },
       {
         "name": "Halfling",
@@ -2273,7 +2273,7 @@
         "cost": "40 gold",
         "special": "Ranged (24 shots), Positive Luck",
         "url": "https://heroes.thelazy.net/index.php/Halfling_(Factory)",
-        "imageFile": "images/creatures/Halfling_(Factory)_(adventure_map).webp"
+        "imageFile": "images/creatures/Halfling_(Factory)_(adventure_map).gif"
       },
       {
         "name": "Halfling Grenadier",
@@ -2289,7 +2289,7 @@
         "cost": "60 gold",
         "special": "Ranged (24 shots), Positive Luck, Ranged attack ignores 20% of enemy's defense skill",
         "url": "https://heroes.thelazy.net/index.php/Halfling_Grenadier",
-        "imageFile": "images/creatures/Halfling_Grenadier_(adventure_map).webp"
+        "imageFile": "images/creatures/Halfling_Grenadier_(adventure_map).gif"
       },
       {
         "name": "Mechanic",
@@ -2305,7 +2305,7 @@
         "cost": "140 gold",
         "special": "Breath attack, Repairing (10 HP per unit)",
         "url": "https://heroes.thelazy.net/index.php/Mechanic",
-        "imageFile": "images/creatures/Mechanic_(adventure_map).webp"
+        "imageFile": "images/creatures/Mechanic_(adventure_map).gif"
       },
       {
         "name": "Engineer",
@@ -2321,7 +2321,7 @@
         "cost": "170 gold",
         "special": "Breath attack, Repairing (20 HP per unit)",
         "url": "https://heroes.thelazy.net/index.php/Engineer",
-        "imageFile": "images/creatures/Engineer_(adventure_map).webp"
+        "imageFile": "images/creatures/Engineer_(adventure_map).gif"
       },
       {
         "name": "Armadillo",
@@ -2337,7 +2337,7 @@
         "cost": "200 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Armadillo",
-        "imageFile": "images/creatures/Armadillo_(adventure_map).webp"
+        "imageFile": "images/creatures/Armadillo_(adventure_map).gif"
       },
       {
         "name": "Bellwether Armadillo",
@@ -2353,7 +2353,7 @@
         "cost": "230 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Bellwether_Armadillo",
-        "imageFile": "images/creatures/Bellwether_Armadillo_(adventure_map).webp"
+        "imageFile": "images/creatures/Bellwether_Armadillo_(adventure_map).gif"
       },
       {
         "name": "Automaton",
@@ -2369,7 +2369,7 @@
         "cost": "350 gold",
         "special": "Mechanical, Detonation",
         "url": "https://heroes.thelazy.net/index.php/Automaton",
-        "imageFile": "images/creatures/Automaton_(adventure_map).webp"
+        "imageFile": "images/creatures/Automaton_(adventure_map).gif"
       },
       {
         "name": "Sentinel Automaton",
@@ -2385,7 +2385,7 @@
         "cost": "450 gold",
         "special": "Mechanical, Detonation, No enemy retaliation",
         "url": "https://heroes.thelazy.net/index.php/Sentinel_Automaton",
-        "imageFile": "images/creatures/Sentinel_Automaton_(adventure_map).webp"
+        "imageFile": "images/creatures/Sentinel_Automaton_(adventure_map).gif"
       },
       {
         "name": "Sandworm",
@@ -2401,7 +2401,7 @@
         "cost": "575 gold",
         "special": "Burrowing, Immune to Blinding and Stone gaze",
         "url": "https://heroes.thelazy.net/index.php/Sandworm",
-        "imageFile": "images/creatures/Sandworm_(adventure_map).webp"
+        "imageFile": "images/creatures/Sandworm_(adventure_map).gif"
       },
       {
         "name": "Olgoi-Khorkhoi",
@@ -2417,7 +2417,7 @@
         "cost": "650 gold",
         "special": "Burrowing, Immune to Blinding and Stone gaze, Devours corpses",
         "url": "https://heroes.thelazy.net/index.php/Olgoi-Khorkhoi",
-        "imageFile": "images/creatures/Olgoi-Khorkhoi_(adventure_map).webp"
+        "imageFile": "images/creatures/Olgoi-Khorkhoi_(adventure_map).gif"
       },
       {
         "name": "Gunslinger",
@@ -2433,7 +2433,7 @@
         "cost": "800 gold",
         "special": "Ranged (16 shots), Preemptive shot (once per round)",
         "url": "https://heroes.thelazy.net/index.php/Gunslinger",
-        "imageFile": "images/creatures/Gunslinger_(adventure_map).webp"
+        "imageFile": "images/creatures/Gunslinger_(adventure_map).gif"
       },
       {
         "name": "Bounty Hunter",
@@ -2449,7 +2449,7 @@
         "cost": "1100 gold",
         "special": "Ranged (24 shots), Preemptive shot (unlimited)",
         "url": "https://heroes.thelazy.net/index.php/Bounty_Hunter",
-        "imageFile": "images/creatures/Bounty_Hunter_(adventure_map).webp"
+        "imageFile": "images/creatures/Bounty_Hunter_(adventure_map).gif"
       },
       {
         "name": "Couatl",
@@ -2465,7 +2465,7 @@
         "cost": "2000 gold",
         "special": "Flying, Meditation (skiping a turn)",
         "url": "https://heroes.thelazy.net/index.php/Couatl",
-        "imageFile": "images/creatures/Couatl_(adventure_map).webp"
+        "imageFile": "images/creatures/Couatl_(adventure_map).gif"
       },
       {
         "name": "Crimson Couatl",
@@ -2481,7 +2481,7 @@
         "cost": "3500 gold, 1 crystal",
         "special": "Flying, Meditation (without skipping a turn)",
         "url": "https://heroes.thelazy.net/index.php/Crimson_Couatl",
-        "imageFile": "images/creatures/Crimson_Couatl_(adventure_map).webp"
+        "imageFile": "images/creatures/Crimson_Couatl_(adventure_map).gif"
       },
       {
         "name": "Dreadnought",
@@ -2497,7 +2497,7 @@
         "cost": "2200 gold, 1 crystal",
         "special": "Mechanical, Heat stroke",
         "url": "https://heroes.thelazy.net/index.php/Dreadnought",
-        "imageFile": "images/creatures/Dreadnought_(adventure_map).webp"
+        "imageFile": "images/creatures/Dreadnought_(adventure_map).gif"
       },
       {
         "name": "Juggernaut",
@@ -2513,7 +2513,7 @@
         "cost": "3500 gold, 2 crystal",
         "special": "Mechanical, Heat stroke",
         "url": "https://heroes.thelazy.net/index.php/Juggernaut",
-        "imageFile": "images/creatures/Juggernaut_(adventure_map).webp"
+        "imageFile": "images/creatures/Juggernaut_(adventure_map).gif"
       },
       {
         "name": "Kobold",
@@ -2753,7 +2753,7 @@
         "cost": "10 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Peasant",
-        "imageFile": "images/creatures/Peasant_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Peasant_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Boar",
@@ -2769,7 +2769,7 @@
         "cost": "150 gold",
         "special": "",
         "url": "https://heroes.thelazy.net/index.php/Boar",
-        "imageFile": "images/creatures/Boar_(adventure_map).webp"
+        "imageFile": "images/creatures/Boar_(adventure_map).gif"
       },
       {
         "name": "Rogue",
@@ -2785,7 +2785,7 @@
         "cost": "100 gold",
         "special": "Spying",
         "url": "https://heroes.thelazy.net/index.php/Rogue",
-        "imageFile": "images/creatures/Rogue_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Rogue_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Leprechaun",
@@ -2801,7 +2801,7 @@
         "cost": "100 gold",
         "special": "Doubles friendly units Luck chance, Spellcaster (Fortune)",
         "url": "https://heroes.thelazy.net/index.php/Leprechaun",
-        "imageFile": "images/creatures/Leprechaun_(adventure_map).webp"
+        "imageFile": "images/creatures/Leprechaun_(adventure_map).gif"
       },
       {
         "name": "Mummy",
@@ -2817,7 +2817,7 @@
         "cost": "300 gold",
         "special": "Undead, Curse",
         "url": "https://heroes.thelazy.net/index.php/Mummy",
-        "imageFile": "images/creatures/Mummy_(adventure_map).webp"
+        "imageFile": "images/creatures/Mummy_(adventure_map).gif"
       },
       {
         "name": "Nomad",
@@ -2833,7 +2833,7 @@
         "cost": "200 gold",
         "special": "Sandwalker",
         "url": "https://heroes.thelazy.net/index.php/Nomad",
-        "imageFile": "images/creatures/Nomad_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Nomad_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Sharpshooter",
@@ -2849,7 +2849,7 @@
         "cost": "400 gold",
         "special": "Ranged (32 shots), No range and obstacle penalty",
         "url": "https://heroes.thelazy.net/index.php/Sharpshooter",
-        "imageFile": "images/creatures/Sharpshooter_(adventure_map).webp"
+        "imageFile": "images/creatures/Sharpshooter_(adventure_map).gif"
       },
       {
         "name": "Satyr",
@@ -2865,7 +2865,7 @@
         "cost": "300 gold",
         "special": "Spellcaster (Mirth)",
         "url": "https://heroes.thelazy.net/index.php/Satyr",
-        "imageFile": "images/creatures/Satyr_(adventure_map).webp"
+        "imageFile": "images/creatures/Satyr_(adventure_map).gif"
       },
       {
         "name": "Steel Golem",
@@ -2881,7 +2881,7 @@
         "cost": "400 gold",
         "special": "Unliving, Spell damage resistance (+80%)",
         "url": "https://heroes.thelazy.net/index.php/Steel_Golem",
-        "imageFile": "images/creatures/Steel_Golem_(adventure_map).webp"
+        "imageFile": "images/creatures/Steel_Golem_(adventure_map).gif"
       },
       {
         "name": "Troll",
@@ -2897,7 +2897,7 @@
         "cost": "500 gold",
         "special": "Regeneration",
         "url": "https://heroes.thelazy.net/index.php/Troll",
-        "imageFile": "images/creatures/Troll_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Troll_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Gold Golem",
@@ -2913,7 +2913,7 @@
         "cost": "500 gold",
         "special": "Unliving, Spell damage resistance (+85%)",
         "url": "https://heroes.thelazy.net/index.php/Gold_Golem",
-        "imageFile": "images/creatures/Gold_Golem_(adventure_map).webp"
+        "imageFile": "images/creatures/Gold_Golem_(adventure_map).gif"
       },
       {
         "name": "Fangarm",
@@ -2929,7 +2929,7 @@
         "cost": "600 gold",
         "special": "Flying, Mind spells immunity, Unlimited retaliations, Hypnotizing attack",
         "url": "https://heroes.thelazy.net/index.php/Fangarm",
-        "imageFile": "images/creatures/Fangarm_(adventure_map).webp"
+        "imageFile": "images/creatures/Fangarm_(adventure_map).gif"
       },
       {
         "name": "Diamond Golem",
@@ -2945,7 +2945,7 @@
         "cost": "750 gold",
         "special": "Unliving, Spell Damage Resistance (+95%)",
         "url": "https://heroes.thelazy.net/index.php/Diamond_Golem",
-        "imageFile": "images/creatures/Diamond_Golem_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Diamond_Golem_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Enchanter",
@@ -2961,7 +2961,7 @@
         "cost": "750 gold",
         "special": "Ranged (32 shots), No melee and obstacle penalty, Spellcaster",
         "url": "https://heroes.thelazy.net/index.php/Enchanter",
-        "imageFile": "images/creatures/Enchanter_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Enchanter_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Faerie Dragon",
@@ -2977,7 +2977,7 @@
         "cost": "10000 gold, 8 gems",
         "special": "Dragon, Flying, Spellcaster, Natural Magic Mirror",
         "url": "https://heroes.thelazy.net/index.php/Faerie_Dragon",
-        "imageFile": "images/creatures/Faerie_Dragon_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Faerie_Dragon_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Rust Dragon",
@@ -2993,7 +2993,7 @@
         "cost": "15000 gold, 14 sulfur",
         "special": "Dragon, Flying, Breath attack, Acid breath",
         "url": "https://heroes.thelazy.net/index.php/Rust_Dragon",
-        "imageFile": "images/creatures/Rust_Dragon_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Rust_Dragon_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Crystal Dragon",
@@ -3009,7 +3009,7 @@
         "cost": "20000 gold, 10 crystal",
         "special": "Dragon, Crystal generation, Magic resistance (+20%)",
         "url": "https://heroes.thelazy.net/index.php/Crystal_Dragon",
-        "imageFile": "images/creatures/Crystal_Dragon_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Crystal_Dragon_(HotA)_(adventure_map).gif"
       },
       {
         "name": "Azure Dragon",
@@ -3025,7 +3025,7 @@
         "cost": "30000 gold, 20 mercury",
         "special": "Dragon, Flying, Breath attack, Fear, Fearless, 1-3 lvl spells immunity",
         "url": "https://heroes.thelazy.net/index.php/Azure_Dragon",
-        "imageFile": "images/creatures/Azure_Dragon_(HotA)_(adventure_map).webp"
+        "imageFile": "images/creatures/Azure_Dragon_(HotA)_(adventure_map).gif"
       }
     ]
   }
