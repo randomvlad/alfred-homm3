@@ -124,8 +124,7 @@ def artifact_row(item, parts_by_set):
         effects_text = lines("**Effects:**", *effect_lines)
     # "***" rather than "---": "---" right under a line of text makes that text a heading.
     details = "\n***\n".join([effects_text, lines(*facts)])
-    match_terms = [item["slot"], "artifact"]
-    return make_row(item, "Artifact", match_terms, details)
+    return make_row(item, "Artifact", [item["slot"], "artifact"], details)
 
 
 def dwelling_row(item):
@@ -150,9 +149,9 @@ def dwelling_row(item):
             table.append(f"| {unit_name} | {unit['growth']} / week | {cost} |")
         details = "\n\n".join(["**Recruits**", "\n".join(table), lines(*facts)])
     details += f"\n\n![]({data_image(name, item['visitingSchemeImageFile'])})"
-    unit_words = [u["name"] for u in units]
-    match_terms = [item["town"], "dwelling", *unit_words]
-    return make_row(item, "Dwelling", match_terms, details, card="dwelling")
+    return make_row(
+        item, "Dwelling", [item["town"], "dwelling"], details, card="dwelling"
+    )
 
 
 def map_object_row(item):
@@ -170,7 +169,7 @@ def map_object_row(item):
         ]
     )
     return make_row(
-        item, "Map Object", [item["environment"], "map object"], details, item["imageFiles"][0]
+        item, "Map Object", ["map object"], details, item["imageFiles"][0]
     )
 
 
@@ -189,7 +188,7 @@ def creature_row(item):
         f"**Level:** {item['level']}",
     )
     return make_row(
-        item, "Creature", [item["town"], "creature", f"level {item['level']}", item["special"]], details
+        item, "Creature", [item["town"], "creature"], details
     )
 
 
@@ -223,9 +222,9 @@ def spell_row(item):
     )
     effect_list = [f"- **{e['type']}:** {plain(name, e['effect'])}" for e in effects]
     details = "\n".join([facts, *effect_list])
-    # "1st" -> "level 1", as creatures are matched.
-    level = f"level {item['level'][0]}"
-    return make_row(item, "Spell", [item["school"], item["type"], "spell", level], details)
+    return make_row(
+        item, "Spell", [item["school"], "spell"], details
+    )
 
 
 def load_items(file_name, key):
