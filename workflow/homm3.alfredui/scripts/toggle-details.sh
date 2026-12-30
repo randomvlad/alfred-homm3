@@ -8,5 +8,5 @@ case "$1" in
   dwelling) dwelling=false ;;
   *) content=true ;;
 esac
-printf '{"update":{"ids":{"detailContent":{"hidden":%s},"itemCard":{"hidden":%s},"skillCard":{"hidden":%s},"dwellingCard":{"hidden":%s}}}}\n' \
-  "$content" "$item" "$skill" "$dwelling"
+printf '{"update":{"ids":{"detailType":{"hidden":%s},"detailContent":{"hidden":%s},"itemCard":{"hidden":%s},"skillCard":{"hidden":%s},"dwellingCard":{"hidden":%s}}}}\n' \
+  "$content" "$content" "$item" "$skill" "$dwelling"

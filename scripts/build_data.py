@@ -8,8 +8,8 @@ grid cell and "match" is what the search filter reads. "card" picks which card
 of item_details.json shows the item: "item" shows "imageSrc", "name" and the
 markdown "details", so each type decides what it shows; "skill" shows "name" and
 a level name, image and markdown text per skill level ("skillLevel1", "skillImage1",
-"skillText1", ...); "dwelling" shows "name" with a "Dwelling: " prefix, then
-"imageSrc" at its own size above "details". Spells use the "item" card.
+"skillText1", ...); "dwelling" shows "name", then "imageSrc" at its own size
+above "details". Spells use the "item" card. "type" is shown above every card.
 The "changed" event in items_list.json copies them into the cards. To add a type,
 write a function that returns make_row(...) and call it in main().
 """
@@ -72,7 +72,7 @@ def data_image(name, image_file):
     return f"../data/{image_file}"
 
 
-def make_row(item, match_terms, details, image_file=None, card="item"):
+def make_row(item, type_name, match_terms, details, image_file=None, card="item"):
     name = item["name"]
     image_src = data_image(name, image_file or item["imageFile"])
 
@@ -85,6 +85,7 @@ def make_row(item, match_terms, details, image_file=None, card="item"):
         "imageSrc": image_src,
         "match": match,
         "name": name,
+        "type": type_name,
         "details": details,
         "url": item["url"],
         "card": card,
@@ -124,7 +125,7 @@ def artifact_row(item, parts_by_set):
     # "***" rather than "---": "---" right under a line of text makes that text a heading.
     details = "\n***\n".join([effects_text, lines(*facts)])
     match_terms = [item["slot"], "artifact"]
-    return make_row(item, match_terms, details)
+    return make_row(item, "Artifact", match_terms, details)
 
 
 def dwelling_row(item):
@@ -151,7 +152,7 @@ def dwelling_row(item):
     details += f"\n\n![]({data_image(name, item['visitingSchemeImageFile'])})"
     unit_words = [u["name"] for u in units]
     match_terms = [item["town"], "dwelling", *unit_words]
-    return make_row(item, match_terms, details, card="dwelling")
+    return make_row(item, "Dwelling", match_terms, details, card="dwelling")
 
 
 def map_object_row(item):
@@ -168,7 +169,9 @@ def map_object_row(item):
             *schemes,
         ]
     )
-    return make_row(item, [item["environment"], "map object"], details, item["imageFiles"][0])
+    return make_row(
+        item, "Map Object", [item["environment"], "map object"], details, item["imageFiles"][0]
+    )
 
 
 def creature_row(item):
@@ -186,7 +189,7 @@ def creature_row(item):
         f"**Level:** {item['level']}",
     )
     return make_row(
-        item, [item["town"], "creature", f"level {item['level']}", item["special"]], details
+        item, "Creature", [item["town"], "creature", f"level {item['level']}", item["special"]], details
     )
 
 
@@ -195,7 +198,9 @@ def skill_row(item):
     if [level["level"] for level in levels] != SKILL_LEVELS:
         raise ValueError(f"{name}: levels are not {SKILL_LEVELS}")
     # The grid cell shows the Basic image, as the game does.
-    row = make_row(item, ["secondary skill"], "", levels[0]["imageFile"], card="skill")
+    row = make_row(
+        item, "Secondary Skill", ["secondary skill"], "", levels[0]["imageFile"], card="skill"
+    )
     for n, level in enumerate(levels, 1):
         row[f"skillLevel{n}"] = level["level"]
         row[f"skillImage{n}"] = data_image(name, level["imageFile"])
@@ -220,7 +225,7 @@ def spell_row(item):
     details = "\n".join([facts, *effect_list])
     # "1st" -> "level 1", as creatures are matched.
     level = f"level {item['level'][0]}"
-    return make_row(item, [item["school"], item["type"], "spell", level], details)
+    return make_row(item, "Spell", [item["school"], item["type"], "spell", level], details)
 
 
 def load_items(file_name, key):

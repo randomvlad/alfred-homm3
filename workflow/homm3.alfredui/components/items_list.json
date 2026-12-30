@@ -14,6 +14,7 @@
           "variables": {
             "imageSrc": "{value:self.selected.imageSrc}",
             "name": "{value:self.selected.name}",
+            "type": "{value:self.selected.type}",
             "details": "{value:self.selected.details}",
             "skillImage1": "{value:self.selected.skillImage1}",
             "skillImage2": "{value:self.selected.skillImage2}",
@@ -30,12 +31,13 @@
               "relayout": true,
               "ids": {
                 "detailImage": { "image": { "type": "file", "src": "{var:imageSrc}" } },
+                "detailType": { "text": "{var:type}" },
                 "detailName": { "text": "{var:name}" },
                 "detailText": { "text": "{var:details}" },
-                "dwellingName": { "text": "Dwelling: {var:name}" },
+                "dwellingName": { "text": "{var:name}" },
                 "dwellingImage": { "image": { "type": "file", "src": "{var:imageSrc}" } },
                 "dwellingText": { "text": "{var:details}" },
-                "skillName": { "text": "Skill: {var:name}" },
+                "skillName": { "text": "{var:name}" },
                 "skillImage1": { "image": { "type": "file", "src": "{var:skillImage1}" } },
                 "skillImage2": { "image": { "type": "file", "src": "{var:skillImage2}" } },
                 "skillImage3": { "image": { "type": "file", "src": "{var:skillImage3}" } },

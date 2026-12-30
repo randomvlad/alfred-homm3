@@ -10,6 +10,13 @@
   "spacing": 4,
   "components": [
     {
+      "constraints": { "region": "top", "position": "centre" },
+      "id": "detailType",
+      "type": "label",
+      "colour": "#A8873F",
+      "font": { "size": 12, "weight": "semibold" }
+    },
+    {
       "constraints": { "region": "centre" },
       "id": "detailContent",
       "type": "view",
