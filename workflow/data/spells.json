@@ -1,6 +1,6 @@
 {
   "spells": {
-    "generatedOn": "2026-12-20T08:50:38+00:00",
+    "generatedOn": "2026-12-30T21:09:00+00:00",
     "count": 70,
     "items": [
       {
@@ -613,15 +613,15 @@
         "effects": [
           {
             "type": "Basic",
-            "effect": "Shields a selected friendly unit, reducing the amount of damage it received from hand-to-hand attacks by 15%."
+            "effect": "Shields a selected friendly unit, reducing the amount of damage it receives from hand-to-hand attacks by 15%."
           },
           {
             "type": "Advanced",
-            "effect": "Shields a selected friendly unit, reducing the amount of damage it received from hand-to-hand attacks by 30%."
+            "effect": "Shields a selected friendly unit, reducing the amount of damage it receives from hand-to-hand attacks by 30%."
           },
           {
             "type": "Expert",
-            "effect": "Shields all friendly units, reducing the amount of damage they received from hand-to-hand attacks by 30%."
+            "effect": "Shields all friendly units, reducing the amount of damage they receives from hand-to-hand attacks by 30%."
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Shield",
@@ -925,15 +925,15 @@
         "effects": [
           {
             "type": "Basic",
-            "effect": "Causes the selected enemy unit to inflict minimum damage when attacking."
+            "effect": "Causes the target enemy unit to inflict minimum damage when attacking."
           },
           {
             "type": "Advanced",
-            "effect": "Causes the selected enemy unit to inflict (minimum damage -1) when attacking. Base damage for each creature cannot be reduced to below 1."
+            "effect": "Causes the target enemy unit to inflict (minimum damage -1) when attacking. The base damage of the creature cannot be reduced below 1."
           },
           {
             "type": "Expert",
-            "effect": "Causes all enemy units to inflict (minimum damage -1) when attacking. Base damage for each creature cannot be reduced to below 1."
+            "effect": "Causes all enemy units to inflict (minimum damage -1) when attacking. The base damage of each creature cannot be reduced below 1."
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Curse",
@@ -1309,15 +1309,15 @@
         "effects": [
           {
             "type": "Basic",
-            "effect": "50% of the creatures in target, enemy troop, with ranged attack forget to shoot and how to use melee attack."
+            "effect": "Causes 50% of the creatures in the target enemy stack of ranged units to forget how to use their ranged and melee attacks."
           },
           {
             "type": "Advanced",
-            "effect": "100% of creatures in target enemy troop with ranged attack cannot use their ranged attacks. Half of them forget how to use melee attack."
+            "effect": "Causes 100% of the creatures in the target enemy stack of ranged units to forget how to use their ranged attacks, and 50% of them also forget how to use their melee attacks."
           },
           {
             "type": "Expert",
-            "effect": "All enemy troops with ranged attacks cannot use their ranged attacks. Half of each of them forget how to use melee attack."
+            "effect": "Causes all enemy ranged units to forget how to use their ranged attacks, and 50% of them also forget how to use their melee attacks."
           }
         ],
         "url": "https://heroes.thelazy.net/index.php/Forgetfulness",

@@ -192,6 +192,24 @@ def creature_row(item):
     )
 
 
+def war_machine_row(item):
+    name = item["name"]
+    # The source writes multiplication as "*", which markdown would read as emphasis.
+    damage = item["damage"].replace("*", "×")
+    facts = [
+        f"**Attack Skill:** {item['attack']}",
+        f"**Defense Skill:** {item['defense']}",
+        f"**Damage:** {plain(name, damage)}",
+        f"**Health:** {item['health']}",
+        # Machines that don't shoot (Ammo Cart, First Aid Tent) leave Shots out.
+        f"**Shots:** {item['shots']}" if item["shots"] else None,
+        f"**Cost:** {plain(name, format_cost(item['cost']))}",
+        f"**Special:** {plain(name, item['special']) or 'None'}",
+    ]
+    details = lines(*filter(None, facts))
+    return make_row(item, "War Machine", ["war machine"], details)
+
+
 def skill_row(item):
     name, levels = item["name"], item["levels"]
     if [level["level"] for level in levels] != SKILL_LEVELS:
@@ -236,6 +254,7 @@ def main():
     dwellings = load_items("externalDwellings.json", "externalDwellings")
     map_objects = load_items("adventureMapObjects.json", "adventureMapObjects")
     creatures = load_items("creatures.json", "creatures")
+    war_machines = load_items("warMachines.json", "warMachines")
     skills = load_items("secondarySkills.json", "secondarySkills")
     spells = load_items("spells.json", "spells")
 
@@ -251,6 +270,7 @@ def main():
     rows += [dwelling_row(item) for item in dwellings]
     rows += [map_object_row(item) for item in map_objects]
     rows += [creature_row(item) for item in creatures]
+    rows += [war_machine_row(item) for item in war_machines]
     rows += [skill_row(item) for item in skills]
     rows += [spell_row(item) for item in spells]
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
@@ -260,6 +280,7 @@ def main():
     print(
         f"Wrote {len(artifacts)} artifacts, {len(dwellings)} external dwellings,"
         f" {len(map_objects)} adventure map objects, {len(creatures)} creatures"
+        f", {len(war_machines)} war machines"
         f", {len(skills)} secondary skills and {len(spells)} spells"
         f" to {OUTPUT.relative_to(ROOT)}"
     )
