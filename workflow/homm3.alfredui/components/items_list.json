@@ -81,7 +81,7 @@
       "cornerradius": 6,
       "components": [
         {
-          "constraints": { "position": "centre", "size": 50 },
+          "constraints": { "position": "centre" },
           "id": "image",
           "type": "imageview"
         }
