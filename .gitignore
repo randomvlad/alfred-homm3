@@ -4,8 +4,16 @@
 # Alfred: personal workflow configuration values
 workflow/prefs.plist
 
-# JetBrains: personal IDE state
-.idea/workspace.xml
-
 # Build output
 dist/
+
+# Virtual environments
+.venv
+
+# IntelliJ
+out/
+.idea/
+.idea_modules/
+*.iml
+*.ipr
+*.iws

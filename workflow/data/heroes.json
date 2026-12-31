@@ -1,0 +1,6336 @@
+{
+  "heroes": {
+    "generatedOn": "2026-12-31T03:22:58+00:00",
+    "count": 200,
+    "items": [
+      {
+        "name": "Orrin",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Knight",
+        "town": "Castle",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Archery skill percentage.",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Archery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Orrin",
+        "imageFile": "images/heroes/Hero_Orrin.png"
+      },
+      {
+        "name": "Valeska",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Knight",
+        "town": "Castle",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases the Speed of allied Archers and Marksmen by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Archery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "4–7 Archer",
+          "4–7 Archer",
+          "4–7 Archer"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Valeska",
+        "imageFile": "images/heroes/Hero_Valeska_(HotA).png"
+      },
+      {
+        "name": "Edric",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Knight",
+        "town": "Castle",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Griffins and Royal Griffins by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–5 Griffin",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Edric",
+        "imageFile": "images/heroes/Hero_Edric.png"
+      },
+      {
+        "name": "Sylvia",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Knight",
+        "town": "Castle",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a bonus of 75 extra movement points at sea per level.",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Navigation",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Sylvia",
+        "imageFile": "images/heroes/Hero_Sylvia_(HotA).png"
+      },
+      {
+        "name": "Beatrice",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Knight",
+        "town": "Castle",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases Scouting radius by 1 for every 6 levels.",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Scouting",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Beatrice",
+        "imageFile": "images/heroes/Hero_Beatrice.png"
+      },
+      {
+        "name": "Lord Haart",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Knight",
+        "town": "Castle",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Estates skill.",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Estates",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Lord_Haart",
+        "imageFile": "images/heroes/Hero_Lord_Haart.png"
+      },
+      {
+        "name": "Sorsha",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Knight",
+        "town": "Castle",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Swordsmen and Crusaders by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Offense",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Sorsha",
+        "imageFile": "images/heroes/Hero_Sorsha_(HotA).png"
+      },
+      {
+        "name": "Christian",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Knight",
+        "town": "Castle",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Ballista's Attack and Defense skills by 30% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Artillery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "1 Ballista",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Christian",
+        "imageFile": "images/heroes/Hero_Christian.png"
+      },
+      {
+        "name": "Tyris",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Knight",
+        "town": "Castle",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Cavaliers and Champions by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Tyris",
+        "imageFile": "images/heroes/Hero_Tyris.png"
+      },
+      {
+        "name": "Sir Mullich",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Knight",
+        "town": "Castle",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied creatures by 2.",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Sir_Mullich",
+        "imageFile": "images/heroes/Hero_Sir_Mullich_(HotA).png"
+      },
+      {
+        "name": "Adela",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Cleric",
+        "town": "Castle",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Increases the Damage of units affected by Bless by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Diplomacy",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Bless"
+        ],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Adela",
+        "imageFile": "images/heroes/Hero_Adela.png"
+      },
+      {
+        "name": "Cuthbert",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Cleric",
+        "town": "Castle",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Casts Weakness with effect increased by 4 for level 1–2 creatures, by 6 for level 3–4 creatures, by 8 for level 5–6 creatures, and by 10 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Estates",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Weakness"
+        ],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Cuthbert",
+        "imageFile": "images/heroes/Hero_Cuthbert.png"
+      },
+      {
+        "name": "Adelaide",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Cleric",
+        "town": "Castle",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Casts Frost Ring with Damage increased by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [
+          "Frost Ring"
+        ],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Adelaide",
+        "imageFile": "images/heroes/Hero_Adelaide_(HotA).png"
+      },
+      {
+        "name": "Ingham",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Cleric",
+        "town": "Castle",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Monks and Zealots by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Mysticism",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Curse"
+        ],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ingham",
+        "imageFile": "images/heroes/Hero_Ingham_(HotA).png"
+      },
+      {
+        "name": "Sanya",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Cleric",
+        "town": "Castle",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Eagle Eye skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Eagle Eye",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Dispel"
+        ],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Sanya",
+        "imageFile": "images/heroes/Hero_Sanya.png"
+      },
+      {
+        "name": "Loynis",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Cleric",
+        "town": "Castle",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Casts Prayer with effect increased by 3 for level 1–4 creatures, by 2 for level 5–6 creatures, and by 1 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Learning",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Prayer"
+        ],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Loynis",
+        "imageFile": "images/heroes/Hero_Loynis.png"
+      },
+      {
+        "name": "Caitlin",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Cleric",
+        "town": "Castle",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Increases kingdom's income by 350 gold per day.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Intelligence",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Cure"
+        ],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "4–7 Archer",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Caitlin",
+        "imageFile": "images/heroes/Hero_Caitlin_(HotA).png"
+      },
+      {
+        "name": "Rion",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Cleric",
+        "town": "Castle",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to bonus Health provided by the First Aid Tent.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "First Aid",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Stone Skin"
+        ],
+        "starterArmy": [
+          "10–20 Pikeman",
+          "1 First Aid Tent",
+          "4–5 Griffin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Rion",
+        "imageFile": "images/heroes/Hero_Rion.png"
+      },
+      {
+        "name": "Mephala",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Ranger",
+        "town": "Rampart",
+        "attack": 1,
+        "defense": 3,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Armorer skill percentage.",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Mephala",
+        "imageFile": "images/heroes/Hero_Mephala_(HotA).png"
+      },
+      {
+        "name": "Ufretin",
+        "race": "Dwarf",
+        "gender": "Male",
+        "class": "Ranger",
+        "town": "Rampart",
+        "attack": 1,
+        "defense": 3,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Dwarves and Battle Dwarves by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Interference",
+            "level": "Basic"
+          },
+          {
+            "name": "Luck",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "5–7 Dwarf",
+          "5–7 Dwarf",
+          "5–7 Dwarf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ufretin",
+        "imageFile": "images/heroes/Hero_Ufretin_(HotA).png"
+      },
+      {
+        "name": "Jenova",
+        "race": "Elf",
+        "gender": "Female",
+        "class": "Ranger",
+        "town": "Rampart",
+        "attack": 1,
+        "defense": 3,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Increases kingdom's income by 350 gold per day.",
+        "skills": [
+          {
+            "name": "Archery",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Jenova",
+        "imageFile": "images/heroes/Hero_Jenova.png"
+      },
+      {
+        "name": "Ryland",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Ranger",
+        "town": "Rampart",
+        "attack": 1,
+        "defense": 3,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Dendroid Guards and Dendroid Soldiers by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Diplomacy",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ryland",
+        "imageFile": "images/heroes/Hero_Ryland.png"
+      },
+      {
+        "name": "Thorgrim",
+        "race": "Dwarf",
+        "gender": "Male",
+        "class": "Ranger",
+        "town": "Rampart",
+        "attack": 1,
+        "defense": 3,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Resistance skill percentage.",
+        "skills": [
+          {
+            "name": "Resistance",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Thorgrim",
+        "imageFile": "images/heroes/Hero_Thorgrim_(HotA).png"
+      },
+      {
+        "name": "Giselle",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Ranger",
+        "town": "Rampart",
+        "attack": 1,
+        "defense": 3,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Interference skill percentage.",
+        "skills": [
+          {
+            "name": "Interference",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Giselle",
+        "imageFile": "images/heroes/Hero_Giselle.png"
+      },
+      {
+        "name": "Ivor",
+        "race": "Elf",
+        "gender": "Male",
+        "class": "Ranger",
+        "town": "Rampart",
+        "attack": 1,
+        "defense": 3,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1700,
+        "specialty": "Increases the Speed of allied Wood Elves and Grand Elves by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Archery",
+            "level": "Basic"
+          },
+          {
+            "name": "Offense",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "12–24 Centaur",
+          "2–4 Wood Elf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ivor",
+        "imageFile": "images/heroes/Hero_Ivor_(HotA).png"
+      },
+      {
+        "name": "Clancy",
+        "race": "Dwarf",
+        "gender": "Male",
+        "class": "Ranger",
+        "town": "Rampart",
+        "attack": 1,
+        "defense": 3,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Unicorns and War Unicorns by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Interference",
+            "level": "Basic"
+          },
+          {
+            "name": "Pathfinding",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Clancy",
+        "imageFile": "images/heroes/Hero_Clancy.png"
+      },
+      {
+        "name": "Kyrre",
+        "race": "Elf",
+        "gender": "Female",
+        "class": "Ranger",
+        "town": "Rampart",
+        "attack": 1,
+        "defense": 3,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1578,
+        "specialty": "Receives a 5% per level bonus to Logistics skill percentage.",
+        "skills": [
+          {
+            "name": "Logistics",
+            "level": "Basic"
+          },
+          {
+            "name": "Archery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Kyrre",
+        "imageFile": "images/heroes/Hero_Kyrre_(HotA).png"
+      },
+      {
+        "name": "Coronius",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Druid",
+        "town": "Rampart",
+        "attack": 0,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Casts Slayer with effect increased by 20 for level 1–2 creatures, by 16 for level 3–4 creatures, by 12 for level 5–6 creatures, and by 8 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Scholar",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Slayer"
+        ],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Coronius",
+        "imageFile": "images/heroes/Hero_Coronius_(HotA).png"
+      },
+      {
+        "name": "Uland",
+        "race": "Dwarf",
+        "gender": "Male",
+        "class": "Druid",
+        "town": "Rampart",
+        "attack": 0,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Casts Cure with effect increased by 10% for every (8 - N) hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Ballistics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Cure"
+        ],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Uland",
+        "imageFile": "images/heroes/Hero_Uland.png"
+      },
+      {
+        "name": "Elleshar",
+        "race": "Elf",
+        "gender": "Male",
+        "class": "Druid",
+        "town": "Rampart",
+        "attack": 0,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Intelligence skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Intelligence",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Curse"
+        ],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Elleshar",
+        "imageFile": "images/heroes/Hero_Elleshar.png"
+      },
+      {
+        "name": "Gem",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Druid",
+        "town": "Rampart",
+        "attack": 0,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1700,
+        "specialty": "Receives a 5% per level bonus to bonus Health provided by the First Aid Tent.",
+        "skills": [
+          {
+            "name": "First Aid",
+            "level": "Basic"
+          },
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Summon Boat or Bless (on maps with no water)"
+        ],
+        "starterArmy": [
+          "12–24 Centaur",
+          "1 First Aid Tent",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Gem",
+        "imageFile": "images/heroes/Hero_Gem_(HotA).png"
+      },
+      {
+        "name": "Malcom",
+        "race": "Dwarf",
+        "gender": "Male",
+        "class": "Druid",
+        "town": "Rampart",
+        "attack": 0,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Eagle Eye skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Eagle Eye",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Magic Arrow"
+        ],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Malcom",
+        "imageFile": "images/heroes/Hero_Malcom.png"
+      },
+      {
+        "name": "Melodia",
+        "race": "Elf",
+        "gender": "Female",
+        "class": "Druid",
+        "town": "Rampart",
+        "attack": 0,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Fortune always increases a unit's Luck by 3.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Luck",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Fortune"
+        ],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Melodia",
+        "imageFile": "images/heroes/Hero_Melodia_(HotA).png"
+      },
+      {
+        "name": "Alagar",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Druid",
+        "town": "Rampart",
+        "attack": 0,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Casts Ice Bolt with damage increased by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Sorcery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Ice Bolt"
+        ],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Alagar",
+        "imageFile": "images/heroes/Hero_Alagar_(HotA).png"
+      },
+      {
+        "name": "Aeris",
+        "race": "Elf",
+        "gender": "Male",
+        "class": "Druid",
+        "town": "Rampart",
+        "attack": 0,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Pegasi or Silver Pegasi by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Scouting",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Protection from Air"
+        ],
+        "starterArmy": [
+          "12–24 Centaur",
+          "5–7 Dwarf",
+          "2–4 Wood Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Aeris",
+        "imageFile": "images/heroes/Hero_Aeris.png"
+      },
+      {
+        "name": "Piquedram",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Alchemist",
+        "town": "Tower",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1760,
+        "specialty": "Increases the Speed of allied Stone Gargoyles and Obsidian Gargoyles by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Mysticism",
+            "level": "Basic"
+          },
+          {
+            "name": "Scouting",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Shield"
+        ],
+        "starterArmy": [
+          "5–7 Stone Gargoyle",
+          "5–7 Stone Gargoyle",
+          "5–7 Stone Gargoyle"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Piquedram",
+        "imageFile": "images/heroes/Hero_Piquedram.png"
+      },
+      {
+        "name": "Thane",
+        "race": "Genie",
+        "gender": "Male",
+        "class": "Alchemist",
+        "town": "Tower",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Genies and Master Genies by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Scholar",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [
+          "Magic Arrow"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "5–7 Stone Gargoyle",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Thane",
+        "imageFile": "images/heroes/Hero_Thane_(HotA).png"
+      },
+      {
+        "name": "Josephine",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Alchemist",
+        "town": "Tower",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Stone Golems and Iron Golems by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Mysticism",
+            "level": "Basic"
+          },
+          {
+            "name": "Sorcery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Haste"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "4–5 Stone Golem",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Josephine",
+        "imageFile": "images/heroes/Hero_Josephine.png"
+      },
+      {
+        "name": "Neela",
+        "race": "Genie",
+        "gender": "Female",
+        "class": "Alchemist",
+        "town": "Tower",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Armorer skill percentage.",
+        "skills": [
+          {
+            "name": "Scholar",
+            "level": "Basic"
+          },
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Shield"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "5–7 Stone Gargoyle",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Neela",
+        "imageFile": "images/heroes/Hero_Neela_(HotA).png"
+      },
+      {
+        "name": "Torosar",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Alchemist",
+        "town": "Tower",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Increases the Ballista's Attack and Defense skills by 30% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Mysticism",
+            "level": "Basic"
+          },
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Magic Arrow"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "1 Ballista",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Torosar",
+        "imageFile": "images/heroes/Hero_Torosar.png"
+      },
+      {
+        "name": "Fafner",
+        "race": "Genie",
+        "gender": "Male",
+        "class": "Alchemist",
+        "town": "Tower",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Nagas and Naga Queens by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Scholar",
+            "level": "Basic"
+          },
+          {
+            "name": "Interference",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Haste"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "5–7 Stone Gargoyle",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Fafner",
+        "imageFile": "images/heroes/Hero_Fafner.png"
+      },
+      {
+        "name": "Rissa",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Alchemist",
+        "town": "Tower",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Increases kingdom's mercury production by 1 per day.",
+        "skills": [
+          {
+            "name": "Mysticism",
+            "level": "Basic"
+          },
+          {
+            "name": "Offense",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Magic Arrow"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "5–7 Stone Gargoyle",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Rissa",
+        "imageFile": "images/heroes/Hero_Rissa.png"
+      },
+      {
+        "name": "Iona",
+        "race": "Genie",
+        "gender": "Female",
+        "class": "Alchemist",
+        "town": "Tower",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Genies and Master Genies by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Scholar",
+            "level": "Basic"
+          },
+          {
+            "name": "Intelligence",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Magic Arrow"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "5–7 Stone Gargoyle",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Iona",
+        "imageFile": "images/heroes/Hero_Iona_(HotA).png"
+      },
+      {
+        "name": "Astral",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Wizard",
+        "town": "Tower",
+        "attack": 0,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Casts Hypnotize with maximum health threshold increased by 10% for every N hero levels, where N is the level of the targeted creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [
+          "Hypnotize"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "5–7 Stone Gargoyle",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Astral",
+        "imageFile": "images/heroes/Hero_Astral.png"
+      },
+      {
+        "name": "Halon",
+        "race": "Genie",
+        "gender": "Male",
+        "class": "Wizard",
+        "town": "Tower",
+        "attack": 0,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Mysticism skill.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Mysticism",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Stone Skin"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "5–7 Stone Gargoyle",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Halon",
+        "imageFile": "images/heroes/Hero_Halon_(HotA).png"
+      },
+      {
+        "name": "Serena",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Wizard",
+        "town": "Tower",
+        "attack": 0,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Eagle Eye skill percentage.",
+        "skills": [
+          {
+            "name": "Eagle Eye",
+            "level": "Basic"
+          },
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Dispel"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "5–7 Stone Gargoyle",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Serena",
+        "imageFile": "images/heroes/Hero_Serena.png"
+      },
+      {
+        "name": "Daremyth",
+        "race": "Genie",
+        "gender": "Female",
+        "class": "Wizard",
+        "town": "Tower",
+        "attack": 0,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Fortune always increases a unit's Luck by 3.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Intelligence",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Fortune"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "5–7 Stone Gargoyle",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Daremyth",
+        "imageFile": "images/heroes/Hero_Daremyth.png"
+      },
+      {
+        "name": "Theodorus",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Wizard",
+        "town": "Tower",
+        "attack": 0,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Magi and Arch Magi by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Ballistics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Shield"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "5–7 Stone Gargoyle",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Theodorus",
+        "imageFile": "images/heroes/Hero_Theodorus.png"
+      },
+      {
+        "name": "Solmyr",
+        "race": "Genie",
+        "gender": "Male",
+        "class": "Wizard",
+        "town": "Tower",
+        "attack": 0,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Casts Chain Lightning with damage increased by 5% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Sorcery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Chain Lightning"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "5–7 Stone Gargoyle",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Solmyr",
+        "imageFile": "images/heroes/Hero_Solmyr_(HotA).png"
+      },
+      {
+        "name": "Aine",
+        "race": "Genie",
+        "gender": "Female",
+        "class": "Wizard",
+        "town": "Tower",
+        "attack": 0,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Increases kingdom's income by 350 gold per day.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Scholar",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Curse"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "5–7 Stone Gargoyle",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Aine",
+        "imageFile": "images/heroes/Hero_Aine_(HotA).png"
+      },
+      {
+        "name": "Cyra",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Wizard",
+        "town": "Tower",
+        "attack": 0,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Casts Haste with effect increased by 3 for level 1–4 creatures, by 2 for level 5–6 creatures, and by 1 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Diplomacy",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Haste"
+        ],
+        "starterArmy": [
+          "30–40 Gremlin",
+          "5–7 Stone Gargoyle",
+          "4–5 Stone Golem"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Cyra",
+        "imageFile": "images/heroes/Hero_Cyra.png"
+      },
+      {
+        "name": "Fiona",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Demoniac",
+        "town": "Inferno",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases the Speed of allied Hell Hounds and Cerberi by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Scouting",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Imp",
+          "4–5 Hell Hound",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Fiona",
+        "imageFile": "images/heroes/Hero_Fiona_(HotA).png"
+      },
+      {
+        "name": "Rashka",
+        "race": "Efreeti",
+        "gender": "Male",
+        "class": "Demoniac",
+        "town": "Inferno",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Efreet or Efreet Sultans by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Scholar",
+            "level": "Basic"
+          },
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Imp",
+          "5–7 Gog",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Rashka",
+        "imageFile": "images/heroes/Hero_Rashka.png"
+      },
+      {
+        "name": "Marius",
+        "race": "Demon",
+        "gender": "Female",
+        "class": "Demoniac",
+        "town": "Inferno",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Demons and Horned Demons by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Armorer",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Imp",
+          "5–7 Gog",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Marius",
+        "imageFile": "images/heroes/Hero_Marius_(HotA).png"
+      },
+      {
+        "name": "Ignatius",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Demoniac",
+        "town": "Inferno",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1700,
+        "specialty": "Increases the Speed of allied Imps and Familiars by 1 and their Attack and Defense skills by 10% for every level (rounded up).",
+        "skills": [
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          },
+          {
+            "name": "Interference",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Imp",
+          "20–30 Imp",
+          "20–30 Imp"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ignatius",
+        "imageFile": "images/heroes/Hero_Ignatius.png"
+      },
+      {
+        "name": "Octavia",
+        "race": "Efreeti",
+        "gender": "Female",
+        "class": "Demoniac",
+        "town": "Inferno",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases kingdom's income by 350 gold per day.",
+        "skills": [
+          {
+            "name": "Scholar",
+            "level": "Basic"
+          },
+          {
+            "name": "Offense",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Imp",
+          "5–7 Gog",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Octavia",
+        "imageFile": "images/heroes/Hero_Octavia.png"
+      },
+      {
+        "name": "Calh",
+        "race": "Demon",
+        "gender": "Male",
+        "class": "Demoniac",
+        "town": "Inferno",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases the Speed of allied Gogs and Magogs by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Archery",
+            "level": "Basic"
+          },
+          {
+            "name": "Scouting",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "5–7 Gog",
+          "5–7 Gog",
+          "5–7 Gog"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Calh",
+        "imageFile": "images/heroes/Hero_Calh_(HotA).png"
+      },
+      {
+        "name": "Pyre",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Demoniac",
+        "town": "Inferno",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1711,
+        "specialty": "Increases the Ballista's Attack and Defense skills by 30% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Logistics",
+            "level": "Basic"
+          },
+          {
+            "name": "Artillery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Imp",
+          "1 Ballista",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Pyre",
+        "imageFile": "images/heroes/Hero_Pyre_(HotA).png"
+      },
+      {
+        "name": "Nymus",
+        "race": "Demon",
+        "gender": "Female",
+        "class": "Demoniac",
+        "town": "Inferno",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Pit Fiends and Pit Lords by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Imp",
+          "5–7 Gog",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Nymus",
+        "imageFile": "images/heroes/Hero_Nymus_(HotA).png"
+      },
+      {
+        "name": "Ayden",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Heretic",
+        "town": "Inferno",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Intelligence skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Intelligence",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "View Earth"
+        ],
+        "starterArmy": [
+          "20–30 Imp",
+          "5–7 Gog",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ayden",
+        "imageFile": "images/heroes/Hero_Ayden_(HotA).png"
+      },
+      {
+        "name": "Xyron",
+        "race": "Efreeti",
+        "gender": "Male",
+        "class": "Heretic",
+        "town": "Inferno",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Casts Inferno with damage increased by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Scholar",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Inferno"
+        ],
+        "starterArmy": [
+          "20–30 Imp",
+          "5–7 Gog",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Xyron",
+        "imageFile": "images/heroes/Hero_Xyron.png"
+      },
+      {
+        "name": "Axsis",
+        "race": "Demon",
+        "gender": "Male",
+        "class": "Heretic",
+        "town": "Inferno",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Mysticism skill.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Mysticism",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Protection from Air"
+        ],
+        "starterArmy": [
+          "20–30 Imp",
+          "5–7 Gog",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Axsis",
+        "imageFile": "images/heroes/Hero_Axsis_(HotA).png"
+      },
+      {
+        "name": "Olema",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Heretic",
+        "town": "Inferno",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Casts Weakness with effect increased by 4 for level 1–2 creatures, by 6 for level 3–4 creatures, by 8 for level 5–6 creatures, and by 10 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Ballistics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Weakness"
+        ],
+        "starterArmy": [
+          "20–30 Imp",
+          "5–7 Gog",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Olema",
+        "imageFile": "images/heroes/Hero_Olema_(HotA).png"
+      },
+      {
+        "name": "Calid",
+        "race": "Demon",
+        "gender": "Female",
+        "class": "Heretic",
+        "town": "Inferno",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases kingdom's sulfur production by 1 per day.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Learning",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Haste"
+        ],
+        "starterArmy": [
+          "20–30 Imp",
+          "5–7 Gog",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Calid",
+        "imageFile": "images/heroes/Hero_Calid.png"
+      },
+      {
+        "name": "Ash",
+        "race": "Demon",
+        "gender": "Female",
+        "class": "Heretic",
+        "town": "Inferno",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Casts Bloodlust with effect increased by 10 for level 1–2 creatures, by 8 for level 3–4 creatures, by 6 for level 5–6 creatures, and by 4 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Eagle Eye",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Bloodlust"
+        ],
+        "starterArmy": [
+          "20–30 Imp",
+          "5–7 Gog",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ash",
+        "imageFile": "images/heroes/Hero_Ash_(HotA).png"
+      },
+      {
+        "name": "Zydar",
+        "race": "Efreeti",
+        "gender": "Male",
+        "class": "Heretic",
+        "town": "Inferno",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Sorcery skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Sorcery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Stone Skin"
+        ],
+        "starterArmy": [
+          "20–30 Imp",
+          "5–7 Gog",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Zydar",
+        "imageFile": "images/heroes/Hero_Zydar.png"
+      },
+      {
+        "name": "Xarfax",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Heretic",
+        "town": "Inferno",
+        "attack": 1,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Casts Fireball with damage increased by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Fireball"
+        ],
+        "starterArmy": [
+          "20–30 Imp",
+          "5–7 Gog",
+          "4–5 Hell Hound"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Xarfax",
+        "imageFile": "images/heroes/Hero_Xarfax.png"
+      },
+      {
+        "name": "Straker",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Death Knight",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 2,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Walking Dead and Zombies by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Interference",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Haste"
+        ],
+        "starterArmy": [
+          "6–8 Walking Dead",
+          "6–8 Walking Dead",
+          "6–8 Walking Dead"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Straker",
+        "imageFile": "images/heroes/Hero_Straker_(HotA).png"
+      },
+      {
+        "name": "Vokial",
+        "race": "Vampire",
+        "gender": "Male",
+        "class": "Death Knight",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 2,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Vampires and Vampire Lords by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Artillery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Stone Skin"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Vokial",
+        "imageFile": "images/heroes/Hero_Vokial.png"
+      },
+      {
+        "name": "Moandor",
+        "race": "Lich",
+        "gender": "Male",
+        "class": "Death Knight",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 2,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Liches and Power Liches by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Learning",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Slow"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Moandor",
+        "imageFile": "images/heroes/Hero_Moandor.png"
+      },
+      {
+        "name": "Charna",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Death Knight",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 2,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Wights and Wraiths by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Magic Arrow"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "4–6 Wight",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Charna",
+        "imageFile": "images/heroes/Hero_Charna_(HotA).png"
+      },
+      {
+        "name": "Tamika",
+        "race": "Vampire",
+        "gender": "Female",
+        "class": "Death Knight",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 2,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Black Knights and Dread Knights by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Offense",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Magic Arrow"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Tamika",
+        "imageFile": "images/heroes/Hero_Tamika.png"
+      },
+      {
+        "name": "Isra",
+        "race": "Lich",
+        "gender": "Female",
+        "class": "Death Knight",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 2,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Necromancy skill percentage.",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [
+          "Magic Arrow"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Isra",
+        "imageFile": "images/heroes/Hero_Isra_(HotA).png"
+      },
+      {
+        "name": "Clavius",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Death Knight",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 2,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Increases kingdom's income by 350 gold per day.",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Offense",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Magic Arrow"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Clavius",
+        "imageFile": "images/heroes/Hero_Clavius_(HotA).png"
+      },
+      {
+        "name": "Galthran",
+        "race": "Vampire",
+        "gender": "Male",
+        "class": "Death Knight",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 2,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases the Speed of allied Skeletons and Skeleton Warriors by 1 and their Attack and Defense skills by 10% for every level (rounded up).",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Shield"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "20–30 Skeleton",
+          "20–30 Skeleton"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Galthran",
+        "imageFile": "images/heroes/Hero_Galthran_(HotA).png"
+      },
+      {
+        "name": "Ranloo",
+        "race": "Vampire",
+        "gender": "Male",
+        "class": "Death Knight",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 2,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Ballista's Attack and Defense skills by 30% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Artillery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Haste"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "1 Ballista",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ranloo",
+        "imageFile": "images/heroes/Hero_Ranloo.png"
+      },
+      {
+        "name": "Haart Lich",
+        "race": "Lich",
+        "gender": "Male",
+        "class": "Death Knight",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 2,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Increases allied Black Knights and Dread Knights' Attack, Defense, and Damage by 10.",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [
+          "Slow"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Haart_Lich",
+        "imageFile": "images/heroes/Hero_Haart_Lich.png"
+      },
+      {
+        "name": "Septienna",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Necromancer",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Casts Death Ripple with damage increased by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Scholar",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Death Ripple"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Septienna",
+        "imageFile": "images/heroes/Hero_Septienna.png"
+      },
+      {
+        "name": "Aislinn",
+        "race": "Vampire",
+        "gender": "Female",
+        "class": "Necromancer",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Casts Meteor Shower with damage increased by 5% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Meteor Shower"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Aislinn",
+        "imageFile": "images/heroes/Hero_Aislinn.png"
+      },
+      {
+        "name": "Sandro",
+        "race": "Lich",
+        "gender": "Male",
+        "class": "Necromancer",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Sorcery skill percentage.",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Sorcery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Slow"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Sandro",
+        "imageFile": "images/heroes/Hero_Sandro.png"
+      },
+      {
+        "name": "Nimbus",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Necromancer",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Eagle Eye skill percentage.",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Eagle Eye",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Shield"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Nimbus",
+        "imageFile": "images/heroes/Hero_Nimbus_(HotA).png"
+      },
+      {
+        "name": "Thant",
+        "race": "Vampire",
+        "gender": "Male",
+        "class": "Necromancer",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Casts Animate Dead with effect increased by 5% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Mysticism",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Animate Dead"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Thant",
+        "imageFile": "images/heroes/Hero_Thant.png"
+      },
+      {
+        "name": "Xsi",
+        "race": "Lich",
+        "gender": "Female",
+        "class": "Necromancer",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Casts Stone Skin with effect increased by 10 for level 1–2 creatures, by 8 for level 3–4 creatures, by 6 for level 5–6 creatures, and by 4 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Learning",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Stone Skin"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Xsi",
+        "imageFile": "images/heroes/Hero_Xsi.png"
+      },
+      {
+        "name": "Vidomina",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Necromancer",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Necromancy skill percentage.",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [
+          "Curse"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Vidomina",
+        "imageFile": "images/heroes/Hero_Vidomina.png"
+      },
+      {
+        "name": "Nagash",
+        "race": "Lich",
+        "gender": "Male",
+        "class": "Necromancer",
+        "town": "Necropolis",
+        "attack": 1,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1500,
+        "specialty": "Increases kingdom's income by 350 gold per day.",
+        "skills": [
+          {
+            "name": "Necromancy",
+            "level": "Basic"
+          },
+          {
+            "name": "Intelligence",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Protection from Air"
+        ],
+        "starterArmy": [
+          "20–30 Skeleton",
+          "6–8 Walking Dead",
+          "4–6 Wight"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Nagash",
+        "imageFile": "images/heroes/Hero_Nagash.png"
+      },
+      {
+        "name": "Lorelei",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Overlord",
+        "town": "Dungeon",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1760,
+        "specialty": "Increases the Speed of allied Harpies and Harpy Hags by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Scouting",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "6–8 Harpy",
+          "6–8 Harpy",
+          "6–8 Harpy"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Lorelei",
+        "imageFile": "images/heroes/Hero_Lorelei.png"
+      },
+      {
+        "name": "Arlach",
+        "race": "Troglodyte",
+        "gender": "Male",
+        "class": "Overlord",
+        "town": "Dungeon",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Ballista's Attack and Defense skills by 30% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Artillery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "1 Ballista",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Arlach",
+        "imageFile": "images/heroes/Hero_Arlach.png"
+      },
+      {
+        "name": "Dace",
+        "race": "Minotaur",
+        "gender": "Male",
+        "class": "Overlord",
+        "town": "Dungeon",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Minotaurs and Minotaur Kings by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          },
+          {
+            "name": "Offense",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "6–8 Harpy",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Dace",
+        "imageFile": "images/heroes/Hero_Dace.png"
+      },
+      {
+        "name": "Ajit",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Overlord",
+        "town": "Dungeon",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Beholders and Evil Eyes by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Interference",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "3–4 Beholder",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ajit",
+        "imageFile": "images/heroes/Hero_Ajit_(HotA).png"
+      },
+      {
+        "name": "Damacon",
+        "race": "Troglodyte",
+        "gender": "Male",
+        "class": "Overlord",
+        "town": "Dungeon",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases kingdom's income by 350 gold per day.",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "6–8 Harpy",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Damacon",
+        "imageFile": "images/heroes/Hero_Damacon_(HotA).png"
+      },
+      {
+        "name": "Gunnar",
+        "race": "Minotaur",
+        "gender": "Male",
+        "class": "Overlord",
+        "town": "Dungeon",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1641,
+        "specialty": "Receives a 5% per level bonus to Logistics skill percentage.",
+        "skills": [
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          },
+          {
+            "name": "Logistics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "6–8 Harpy",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Gunnar",
+        "imageFile": "images/heroes/Hero_Gunnar_(HotA).png"
+      },
+      {
+        "name": "Synca",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Overlord",
+        "town": "Dungeon",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Manticores and Scorpicores by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Scholar",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "6–8 Harpy",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Synca",
+        "imageFile": "images/heroes/Hero_Synca.png"
+      },
+      {
+        "name": "Shakti",
+        "race": "Troglodyte",
+        "gender": "Male",
+        "class": "Overlord",
+        "town": "Dungeon",
+        "attack": 2,
+        "defense": 2,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases the Speed of allied Troglodytes and Infernal Troglodytes by 1 and their Attack and Defense skills by 10% for every level (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "20–30 Troglodyte",
+          "20–30 Troglodyte"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Shakti",
+        "imageFile": "images/heroes/Hero_Shakti.png"
+      },
+      {
+        "name": "Alamar",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Warlock",
+        "town": "Dungeon",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Casts Resurrection with effect increased by 5% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Scholar",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Resurrection"
+        ],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "6–8 Harpy",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Alamar",
+        "imageFile": "images/heroes/Hero_Alamar_(HotA).png"
+      },
+      {
+        "name": "Jaegar",
+        "race": "Troglodyte",
+        "gender": "Male",
+        "class": "Warlock",
+        "town": "Dungeon",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Mysticism skill.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Mysticism",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Shield"
+        ],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "6–8 Harpy",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Jaegar",
+        "imageFile": "images/heroes/Hero_Jaegar.png"
+      },
+      {
+        "name": "Malekith",
+        "race": "Minotaur",
+        "gender": "Male",
+        "class": "Warlock",
+        "town": "Dungeon",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Sorcery skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Sorcery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Bloodlust"
+        ],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "6–8 Harpy",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Malekith",
+        "imageFile": "images/heroes/Hero_Malekith.png"
+      },
+      {
+        "name": "Jeddite",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Warlock",
+        "town": "Dungeon",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Casts Resurrection with effect increased by 5% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [
+          "Resurrection"
+        ],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "6–8 Harpy",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Jeddite",
+        "imageFile": "images/heroes/Hero_Jeddite_(HotA).png"
+      },
+      {
+        "name": "Geon",
+        "race": "Troglodyte",
+        "gender": "Male",
+        "class": "Warlock",
+        "town": "Dungeon",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Eagle Eye skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Eagle Eye",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Slow"
+        ],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "6–8 Harpy",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Geon",
+        "imageFile": "images/heroes/Hero_Geon.png"
+      },
+      {
+        "name": "Deemer",
+        "race": "Minotaur",
+        "gender": "Male",
+        "class": "Warlock",
+        "town": "Dungeon",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Casts Meteor Shower with damage increased by 5% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Scouting",
+            "level": "Basic"
+          },
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Meteor Shower"
+        ],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "6–8 Harpy",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Deemer",
+        "imageFile": "images/heroes/Hero_Deemer.png"
+      },
+      {
+        "name": "Sephinroth",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Warlock",
+        "town": "Dungeon",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Increases kingdom's crystal production by 1 per day.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Intelligence",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Protection from Air"
+        ],
+        "starterArmy": [
+          "20-30 Troglodyte",
+          "6-8 Harpy",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Sephinroth",
+        "imageFile": "images/heroes/Hero_Sephinroth_(HotA).png"
+      },
+      {
+        "name": "Darkstorn",
+        "race": "Minotaur",
+        "gender": "Male",
+        "class": "Warlock",
+        "town": "Dungeon",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Casts Stone Skin with effect increased by 10 for level 1–2 creatures, by 8 for level 3–4 creatures, by 6 for level 5–6 creatures, and by 4 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Learning",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Stone Skin"
+        ],
+        "starterArmy": [
+          "20–30 Troglodyte",
+          "6–8 Harpy",
+          "3–4 Beholder"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Darkstorn",
+        "imageFile": "images/heroes/Hero_Darkstorn.png"
+      },
+      {
+        "name": "Yog",
+        "race": "Genie/Human",
+        "gender": "Male",
+        "class": "Barbarian",
+        "town": "Stronghold",
+        "attack": 4,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Cyclopes and Cyclops Kings by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Ballistics",
+            "level": "Basic"
+          },
+          {
+            "name": "Offense",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Goblin",
+          "5–7 Wolf Rider",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Yog",
+        "imageFile": "images/heroes/Hero_Yog_(HotA).png"
+      },
+      {
+        "name": "Gurnisson",
+        "race": "Goblin",
+        "gender": "Male",
+        "class": "Barbarian",
+        "town": "Stronghold",
+        "attack": 4,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Ballista's Attack and Defense skills by 30% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Artillery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Goblin",
+          "1 Ballista",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Gurnisson",
+        "imageFile": "images/heroes/Hero_Gurnisson_(HotA).png"
+      },
+      {
+        "name": "Jabarkas",
+        "race": "Ogre",
+        "gender": "Male",
+        "class": "Barbarian",
+        "town": "Stronghold",
+        "attack": 4,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases the Speed of allied Orcs and Orc Chieftains by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Archery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Goblin",
+          "5–6 Orc",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Jabarkas",
+        "imageFile": "images/heroes/Hero_Jabarkas.png"
+      },
+      {
+        "name": "Shiva",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Barbarian",
+        "town": "Stronghold",
+        "attack": 4,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Rocs and Thunderbirds by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Scouting",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Goblin",
+          "5–7 Wolf Rider",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Shiva",
+        "imageFile": "images/heroes/Hero_Shiva.png"
+      },
+      {
+        "name": "Gretchin",
+        "race": "Goblin",
+        "gender": "Female",
+        "class": "Barbarian",
+        "town": "Stronghold",
+        "attack": 4,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1700,
+        "specialty": "Increases the Speed of allied Goblins and Hobgoblins by 1 and their Attack and Defense skills by 10% for every level (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Pathfinding",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Goblin",
+          "20–30 Goblin",
+          "20–30 Goblin"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Gretchin",
+        "imageFile": "images/heroes/Hero_Gretchin_(HotA).png"
+      },
+      {
+        "name": "Krellion",
+        "race": "Ogre",
+        "gender": "Male",
+        "class": "Barbarian",
+        "town": "Stronghold",
+        "attack": 4,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Ogres and Ogre Magi by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Interference",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Goblin",
+          "5–7 Wolf Rider",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Krellion",
+        "imageFile": "images/heroes/Hero_Krellion_(HotA).png"
+      },
+      {
+        "name": "Crag Hack",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Barbarian",
+        "town": "Stronghold",
+        "attack": 4,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Offense skill percentage.",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Goblin",
+          "5–7 Wolf Rider",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Crag_Hack",
+        "imageFile": "images/heroes/Hero_Crag_Hack.png"
+      },
+      {
+        "name": "Tyraxor",
+        "race": "Goblin",
+        "gender": "Male",
+        "class": "Barbarian",
+        "town": "Stronghold",
+        "attack": 4,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1760,
+        "specialty": "Increases the Speed of allied Wolf Riders and Wolf Raiders by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "5–7 Wolf Rider",
+          "5–7 Wolf Rider",
+          "5–7 Wolf Rider"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Tyraxor",
+        "imageFile": "images/heroes/Hero_Tyraxor_(HotA).png"
+      },
+      {
+        "name": "Gird",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Battle Mage",
+        "town": "Stronghold",
+        "attack": 2,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Sorcery skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Sorcery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Bloodlust"
+        ],
+        "starterArmy": [
+          "20–30 Goblin",
+          "5–7 Wolf Rider",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Gird",
+        "imageFile": "images/heroes/Hero_Gird.png"
+      },
+      {
+        "name": "Vey",
+        "race": "Ogre",
+        "gender": "Male",
+        "class": "Battle Mage",
+        "town": "Stronghold",
+        "attack": 2,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Ogres and Ogre Magi by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Magic Arrow"
+        ],
+        "starterArmy": [
+          "20–30 Goblin",
+          "5–7 Wolf Rider",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Vey",
+        "imageFile": "images/heroes/Hero_Vey_(HotA).png"
+      },
+      {
+        "name": "Dessa",
+        "race": "Ogre",
+        "gender": "Male",
+        "class": "Battle Mage",
+        "town": "Stronghold",
+        "attack": 2,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1641,
+        "specialty": "Receives a 5% per level bonus to Logistics skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Logistics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Stone Skin"
+        ],
+        "starterArmy": [
+          "20–30 Goblin",
+          "5–7 Wolf Rider",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Dessa",
+        "imageFile": "images/heroes/Hero_Dessa.png"
+      },
+      {
+        "name": "Terek",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Battle Mage",
+        "town": "Stronghold",
+        "attack": 2,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Casts Haste with effect increased by 3 for level 1–4 creatures, by 2 for level 5–6 creatures, and by 1 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Haste"
+        ],
+        "starterArmy": [
+          "20–30 Goblin",
+          "5–7 Wolf Rider",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Terek",
+        "imageFile": "images/heroes/Hero_Terek_(HotA).png"
+      },
+      {
+        "name": "Zubin",
+        "race": "Goblin",
+        "gender": "Male",
+        "class": "Battle Mage",
+        "town": "Stronghold",
+        "attack": 2,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Casts Precision with effect increased by 10 for level 1–2 creatures, by 8 for level 3–4 creatures, by 6 for level 5–6 creatures, and by 4 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Artillery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Precision"
+        ],
+        "starterArmy": [
+          "20–30 Goblin",
+          "5–7 Wolf Rider",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Zubin",
+        "imageFile": "images/heroes/Hero_Zubin_(HotA).png"
+      },
+      {
+        "name": "Gundula",
+        "race": "Ogre",
+        "gender": "Female",
+        "class": "Battle Mage",
+        "town": "Stronghold",
+        "attack": 2,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Offense skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Offense",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Slow"
+        ],
+        "starterArmy": [
+          "20–30 Goblin",
+          "5–7 Wolf Rider",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Gundula",
+        "imageFile": "images/heroes/Hero_Gundula_(HotA).png"
+      },
+      {
+        "name": "Oris",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Battle Mage",
+        "town": "Stronghold",
+        "attack": 2,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Eagle Eye skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Eagle Eye",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Protection from Air"
+        ],
+        "starterArmy": [
+          "20–30 Goblin",
+          "5–7 Wolf Rider",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Oris",
+        "imageFile": "images/heroes/Hero_Oris.png"
+      },
+      {
+        "name": "Saurug",
+        "race": "Ogre",
+        "gender": "Male",
+        "class": "Battle Mage",
+        "town": "Stronghold",
+        "attack": 2,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases kingdom's gem production by 1 per day.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Interference",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Bloodlust"
+        ],
+        "starterArmy": [
+          "20–30 Goblin",
+          "5–7 Wolf Rider",
+          "5–6 Orc"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Saurug",
+        "imageFile": "images/heroes/Hero_Saurug_(HotA).png"
+      },
+      {
+        "name": "Bron",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Beastmaster",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Basilisks and Greater Basilisks by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          },
+          {
+            "name": "Interference",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "4–7 Basilisk",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Bron",
+        "imageFile": "images/heroes/Hero_Bron_(HotA).png"
+      },
+      {
+        "name": "Drakon",
+        "race": "Gnoll",
+        "gender": "Male",
+        "class": "Beastmaster",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases the Speed of allied Gnolls and Gnoll Marauders by 1 and their Attack and Defense skills by 10% for every level (rounded up).",
+        "skills": [
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          },
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "15–25 Gnoll",
+          "15–25 Gnoll"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Drakon",
+        "imageFile": "images/heroes/Hero_Drakon.png"
+      },
+      {
+        "name": "Wystan",
+        "race": "Lizardman",
+        "gender": "Male",
+        "class": "Beastmaster",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases the Speed of allied Lizardmen and Lizard Warriors by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          },
+          {
+            "name": "Archery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "4-7 Lizardman",
+          "4-7 Lizardman",
+          "4-7 Lizardman"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Wystan",
+        "imageFile": "images/heroes/Hero_Wystan_(HotA).png"
+      },
+      {
+        "name": "Tazar",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Beastmaster",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Armorer skill percentage.",
+        "skills": [
+          {
+            "name": "Armorer",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "4–7 Lizardman",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Tazar",
+        "imageFile": "images/heroes/Hero_Tazar_(HotA).png"
+      },
+      {
+        "name": "Alkin",
+        "race": "Gnoll",
+        "gender": "Male",
+        "class": "Beastmaster",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Gorgons and Mighty Gorgons by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          },
+          {
+            "name": "Offense",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "4–7 Lizardman",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Alkin",
+        "imageFile": "images/heroes/Hero_Alkin.png"
+      },
+      {
+        "name": "Korbac",
+        "race": "Lizardman",
+        "gender": "Male",
+        "class": "Beastmaster",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Serpent Flies and Dragon Flies by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          },
+          {
+            "name": "Pathfinding",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "3–4 Serpent Fly",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Korbac",
+        "imageFile": "images/heroes/Hero_Korbac.png"
+      },
+      {
+        "name": "Gerwulf",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Beastmaster",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Ballista's Attack and Defense skills by 30% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          },
+          {
+            "name": "Artillery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "1 Ballista",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Gerwulf",
+        "imageFile": "images/heroes/Hero_Gerwulf.png"
+      },
+      {
+        "name": "Broghild",
+        "race": "Lizardman",
+        "gender": "Male",
+        "class": "Beastmaster",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Wyverns and Wyvern Monarchs by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          },
+          {
+            "name": "Scouting",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "4–7 Lizardman",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Broghild",
+        "imageFile": "images/heroes/Hero_Broghild_(HotA).png"
+      },
+      {
+        "name": "Mirlanda",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Witch",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Casts Weakness with effect increased by 4 for level 1–2 creatures, by 6 for level 3–4 creatures, by 8 for level 5–6 creatures, and by 10 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [
+          "Weakness"
+        ],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "4–7 Lizardman",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Mirlanda",
+        "imageFile": "images/heroes/Hero_Mirlanda.png"
+      },
+      {
+        "name": "Rosic",
+        "race": "Gnoll",
+        "gender": "Female",
+        "class": "Witch",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Mysticism skill.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Mysticism",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Magic Arrow"
+        ],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "4–7 Lizardman",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Rosic",
+        "imageFile": "images/heroes/Hero_Rosic.png"
+      },
+      {
+        "name": "Voy",
+        "race": "Lizardwoman",
+        "gender": "Female",
+        "class": "Witch",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Receives a bonus of 75 extra movement points at sea per level.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Navigation",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Slow"
+        ],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "4–7 Lizardman",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Voy",
+        "imageFile": "images/heroes/Hero_Voy.png"
+      },
+      {
+        "name": "Kinkeria",
+        "race": "Lizardwoman",
+        "gender": "Female",
+        "class": "Witch",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Learning skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Learning",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Slow"
+        ],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "4–7 Lizardman",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Kinkeria",
+        "imageFile": "images/heroes/Hero_Kinkeria.png"
+      },
+      {
+        "name": "Verdish",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Witch",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to bonus Health provided by the First Aid Tent.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "First Aid",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Protection from Fire"
+        ],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "1 First Aid Tent",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Verdish",
+        "imageFile": "images/heroes/Hero_Verdish.png"
+      },
+      {
+        "name": "Merist",
+        "race": "Gnoll",
+        "gender": "Female",
+        "class": "Witch",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Casts Stone Skin with effect increased by 10 for level 1–2 creatures, by 8 for level 3–4 creatures, by 6 for level 5–6 creatures, and by 4 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Learning",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Stone Skin"
+        ],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "4–7 Lizardman",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Merist",
+        "imageFile": "images/heroes/Hero_Merist_(HotA).png"
+      },
+      {
+        "name": "Styg",
+        "race": "Lizardwoman",
+        "gender": "Female",
+        "class": "Witch",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Sorcery skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Sorcery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Shield"
+        ],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "4–7 Lizardman",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Styg",
+        "imageFile": "images/heroes/Hero_Styg_(HotA).png"
+      },
+      {
+        "name": "Andra",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Witch",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Intelligence skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Intelligence",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Dispel"
+        ],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "4–7 Lizardman",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Andra",
+        "imageFile": "images/heroes/Hero_Andra.png"
+      },
+      {
+        "name": "Tiva",
+        "race": "Gnoll",
+        "gender": "Female",
+        "class": "Witch",
+        "town": "Fortress",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Eagle Eye skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Eagle Eye",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Stone Skin"
+        ],
+        "starterArmy": [
+          "15–25 Gnoll",
+          "4–7 Lizardman",
+          "3–4 Serpent Fly"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Tiva",
+        "imageFile": "images/heroes/Hero_Tiva_(HotA).png"
+      },
+      {
+        "name": "Pasis",
+        "race": "Psychic Elemental",
+        "gender": "Female",
+        "class": "Planeswalker",
+        "town": "Conflux",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1760,
+        "specialty": "Increases allied Psychic Elementals and Magic Elementals' Attack and Defense by 5.",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Artillery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "2–3 Air Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Pasis",
+        "imageFile": "images/heroes/Hero_Pasis_(HotA).png"
+      },
+      {
+        "name": "Thunar",
+        "race": "Earth Elemental",
+        "gender": "Female",
+        "class": "Planeswalker",
+        "town": "Conflux",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases allied Earth Elementals and Magma Elementals' Attack by 3, Defense by 2, and Damage by 5.",
+        "skills": [
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          },
+          {
+            "name": "Estates",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "3–5 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Thunar",
+        "imageFile": "images/heroes/Hero_Thunar.png"
+      },
+      {
+        "name": "Ignissa",
+        "race": "Fire Elemental",
+        "gender": "Female",
+        "class": "Planeswalker",
+        "town": "Conflux",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases allied Fire Elementals and Energy Elementals' Attack by 3, Defense by 4, and their Damage by 2.",
+        "skills": [
+          {
+            "name": "Artillery",
+            "level": "Basic"
+          },
+          {
+            "name": "Offense",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "3–5 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ignissa",
+        "imageFile": "images/heroes/Hero_Ignissa.png"
+      },
+      {
+        "name": "Lacus",
+        "race": "Water Elemental",
+        "gender": "Female",
+        "class": "Planeswalker",
+        "town": "Conflux",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases allied Water Elementals and Ice Elementals' Attack by 12.",
+        "skills": [
+          {
+            "name": "Tactics",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Water Elemental",
+          "2–3 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Lacus",
+        "imageFile": "images/heroes/Hero_Lacus.png"
+      },
+      {
+        "name": "Monere",
+        "race": "Magic Elemental",
+        "gender": "Male",
+        "class": "Planeswalker",
+        "town": "Conflux",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1848,
+        "specialty": "Increases allied Psychic Elementals and Magic Elementals' Attack and Defense by 5.",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Logistics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "2–3 Air Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Monere",
+        "imageFile": "images/heroes/Hero_Monere_(HotA).png"
+      },
+      {
+        "name": "Erdamon",
+        "race": "Magma Elemental",
+        "gender": "Male",
+        "class": "Planeswalker",
+        "town": "Conflux",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases allied Earth Elementals and Magma Elementals' Attack by 3, Defense by 2, and Damage by 5.",
+        "skills": [
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          },
+          {
+            "name": "Estates",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "3–5 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Erdamon",
+        "imageFile": "images/heroes/Hero_Erdamon_(HotA).png"
+      },
+      {
+        "name": "Fiur",
+        "race": "Energy Elemental",
+        "gender": "Male",
+        "class": "Planeswalker",
+        "town": "Conflux",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases allied Fire Elementals and Energy Elementals' Attack by 3, Defense by 4, and their Damage by 2.",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "3–5 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Fiur",
+        "imageFile": "images/heroes/Hero_Fiur_(HotA).png"
+      },
+      {
+        "name": "Kalt",
+        "race": "Ice Elemental",
+        "gender": "Male",
+        "class": "Planeswalker",
+        "town": "Conflux",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases allied Water Elementals and Ice Elementals' Attack by 12.",
+        "skills": [
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          },
+          {
+            "name": "Learning",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Water Elemental",
+          "2–3 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Kalt",
+        "imageFile": "images/heroes/Hero_Kalt_(HotA).png"
+      },
+      {
+        "name": "Luna",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Elementalist",
+        "town": "Conflux",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 3,
+        "movement": 1630,
+        "specialty": "Increases the Damage from Fire Wall by 25%.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Fire Magic",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Fire Wall"
+        ],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "3–5 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Luna",
+        "imageFile": "images/heroes/Hero_Luna_(HotA).png"
+      },
+      {
+        "name": "Brissa",
+        "race": "Genie",
+        "gender": "Female",
+        "class": "Elementalist",
+        "town": "Conflux",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 3,
+        "movement": 1630,
+        "specialty": "Casts Haste with effect increased by 3 for level 1–4 creatures, by 2 for level 5–6 creatures, and by 1 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Air Magic",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Haste"
+        ],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "3–5 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Brissa",
+        "imageFile": "images/heroes/Hero_Brissa_(HotA).png"
+      },
+      {
+        "name": "Ciele",
+        "race": "Elf",
+        "gender": "Female",
+        "class": "Elementalist",
+        "town": "Conflux",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 3,
+        "movement": 1630,
+        "specialty": "Increases the Damage of Magic Arrow by 50%.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Water Magic",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Magic Arrow"
+        ],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "3–5 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ciele",
+        "imageFile": "images/heroes/Hero_Ciele_(HotA).png"
+      },
+      {
+        "name": "Labetha",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Elementalist",
+        "town": "Conflux",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 3,
+        "movement": 1630,
+        "specialty": "Casts Stone Skin with effect increased by 10 for level 1–2 creatures, by 8 for level 3–4 creatures, by 6 for level 5–6 creatures, and by 4 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Earth Magic",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Stone Skin"
+        ],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "3–5 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Labetha",
+        "imageFile": "images/heroes/Hero_Labetha_(HotA).png"
+      },
+      {
+        "name": "Inteus",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Elementalist",
+        "town": "Conflux",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 3,
+        "movement": 1630,
+        "specialty": "Casts Bloodlust with effect increased by 10 for level 1–2 creatures, by 8 for level 3–4 creatures, by 6 for level 5–6 creatures, and by 4 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Fire Magic",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Bloodlust"
+        ],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "3–5 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Inteus",
+        "imageFile": "images/heroes/Hero_Inteus_(HotA).png"
+      },
+      {
+        "name": "Aenain",
+        "race": "Genie",
+        "gender": "Male",
+        "class": "Elementalist",
+        "town": "Conflux",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 3,
+        "movement": 1630,
+        "specialty": "Casts Disrupting Ray with effect increased by 10.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Air Magic",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Disrupting Ray"
+        ],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "3–5 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Aenain",
+        "imageFile": "images/heroes/Hero_Aenain_(HotA).png"
+      },
+      {
+        "name": "Gelare",
+        "race": "Elf",
+        "gender": "Male",
+        "class": "Elementalist",
+        "town": "Conflux",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 3,
+        "movement": 1630,
+        "specialty": "Increases kingdom's income by 350 gold per day.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Water Magic",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Dispel"
+        ],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "3–5 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Gelare",
+        "imageFile": "images/heroes/Hero_Gelare_(HotA).png"
+      },
+      {
+        "name": "Grindan",
+        "race": "Dwarf",
+        "gender": "Male",
+        "class": "Elementalist",
+        "town": "Conflux",
+        "attack": 0,
+        "defense": 0,
+        "power": 3,
+        "knowledge": 3,
+        "movement": 1630,
+        "specialty": "Increases kingdom's income by 350 gold per day.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Earth Magic",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Slow"
+        ],
+        "starterArmy": [
+          "15–25 Pixie",
+          "3–5 Air Elemental",
+          "3–5 Water Elemental"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Grindan",
+        "imageFile": "images/heroes/Hero_Grindan_(HotA).png"
+      },
+      {
+        "name": "Corkes",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Captain",
+        "town": "Cove",
+        "attack": 3,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Receives a 5% per level bonus to Offense skill percentage.",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Pathfinding",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Nymph",
+          "6–9 Crew Mate",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Corkes",
+        "imageFile": "images/heroes/Hero_Corkes.png"
+      },
+      {
+        "name": "Jeremy",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Captain",
+        "town": "Cove",
+        "attack": 3,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1700,
+        "specialty": "Increases the Cannon's Attack and Defense skills by 20% for every 6 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Artillery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Nymph",
+          "1 Cannon",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Jeremy",
+        "imageFile": "images/heroes/Hero_Jeremy.png"
+      },
+      {
+        "name": "Illor",
+        "race": "Elf",
+        "gender": "Male",
+        "class": "Captain",
+        "town": "Cove",
+        "attack": 3,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1700,
+        "specialty": "Increases the Speed of allied Stormbirds and Ayssids by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          },
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Nymph",
+          "3–5 Stormbird",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Illor",
+        "imageFile": "images/heroes/Hero_Illor.png"
+      },
+      {
+        "name": "Derek",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Captain",
+        "town": "Cove",
+        "attack": 3,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1700,
+        "specialty": "Increases the Speed of allied Crew Mates and Seamen by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "6–9 Crew Mate",
+          "6–9 Crew Mate",
+          "6–9 Crew Mate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Derek",
+        "imageFile": "images/heroes/Hero_Derek.png"
+      },
+      {
+        "name": "Elmore",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Captain",
+        "town": "Cove",
+        "attack": 3,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Receives a bonus of 75 extra movement points at sea per level.",
+        "skills": [
+          {
+            "name": "Navigation",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Nymph",
+          "6–9 Crew Mate",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Elmore",
+        "imageFile": "images/heroes/Hero_Elmore.png"
+      },
+      {
+        "name": "Leena",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Captain",
+        "town": "Cove",
+        "attack": 3,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1630,
+        "specialty": "Increases kingdom's income by 350 gold per day.",
+        "skills": [
+          {
+            "name": "Pathfinding",
+            "level": "Basic"
+          },
+          {
+            "name": "Estates",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Nymph",
+          "6–9 Crew Mate",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Leena",
+        "imageFile": "images/heroes/Hero_Leena.png"
+      },
+      {
+        "name": "Anabel",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Captain",
+        "town": "Cove",
+        "attack": 3,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1700,
+        "specialty": "Increases the Speed of allied Pirates, Corsairs, and Sea Dogs by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Archery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Nymph",
+          "4–7 Pirate",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Anabel",
+        "imageFile": "images/heroes/Hero_Anabel.png"
+      },
+      {
+        "name": "Cassiopeia",
+        "race": "Nymph",
+        "gender": "Female",
+        "class": "Captain",
+        "town": "Cove",
+        "attack": 3,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1760,
+        "specialty": "Increases the Speed of allied Nymphs and Oceanids by 1 and their Attack and Defense skills by 10% for every level (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Nymph",
+          "15–25 Nymph",
+          "15–25 Nymph"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Cassiopeia",
+        "imageFile": "images/heroes/Hero_Cassiopeia.png"
+      },
+      {
+        "name": "Miriam",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Captain",
+        "town": "Cove",
+        "attack": 3,
+        "defense": 0,
+        "power": 2,
+        "knowledge": 1,
+        "movement": 1711,
+        "specialty": "Increases Scouting radius by 1 for every 6 levels.",
+        "skills": [
+          {
+            "name": "Logistics",
+            "level": "Basic"
+          },
+          {
+            "name": "Scouting",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15-25 Nymph",
+          "6–9 Crew Mate",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Miriam",
+        "imageFile": "images/heroes/Hero_Miriam.png"
+      },
+      {
+        "name": "Casmetra",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Navigator",
+        "town": "Cove",
+        "attack": 2,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1630,
+        "specialty": "Increases the Speed of allied Sea Witches and Sorceresses by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Water Magic",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Dispel"
+        ],
+        "starterArmy": [
+          "15–25 Nymph",
+          "6–9 Crew Mate",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Casmetra",
+        "imageFile": "images/heroes/Hero_Casmetra.png"
+      },
+      {
+        "name": "Eovacius",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Navigator",
+        "town": "Cove",
+        "attack": 2,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1630,
+        "specialty": "The first cast of Clone per combat summons 2 clones of the target unit. If only 1 clone can be created, then only 1 clone is created, and the next cast will not produce 2 clones.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Intelligence",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Clone"
+        ],
+        "starterArmy": [
+          "15–25 Nymph",
+          "6–9 Crew Mate",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Eovacius",
+        "imageFile": "images/heroes/Hero_Eovacius.png"
+      },
+      {
+        "name": "Spint",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Navigator",
+        "town": "Cove",
+        "attack": 2,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1630,
+        "specialty": "Receives a 5% per level bonus to Sorcery skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Sorcery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Bless"
+        ],
+        "starterArmy": [
+          "15–25 Nymph",
+          "6–9 Crew Mate",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Spint",
+        "imageFile": "images/heroes/Hero_Spint.png"
+      },
+      {
+        "name": "Andal",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Navigator",
+        "town": "Cove",
+        "attack": 2,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1630,
+        "specialty": "Increases kingdom's crystal production by 1 per day.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Pathfinding",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Slow"
+        ],
+        "starterArmy": [
+          "15–25 Nymph",
+          "6–9 Crew Mate",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Andal",
+        "imageFile": "images/heroes/Hero_Andal.png"
+      },
+      {
+        "name": "Manfred",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Navigator",
+        "town": "Cove",
+        "attack": 2,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1630,
+        "specialty": "Casts Fireball with damage increased by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Fire Magic",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Fireball"
+        ],
+        "starterArmy": [
+          "15–25 Nymph",
+          "6–9 Crew Mate",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Manfred",
+        "imageFile": "images/heroes/Hero_Manfred.png"
+      },
+      {
+        "name": "Zilare",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Navigator",
+        "town": "Cove",
+        "attack": 2,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1630,
+        "specialty": "Increases the number of units affected by Forgetfulness in the target stack by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Interference",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Forgetfulness"
+        ],
+        "starterArmy": [
+          "15–25 Nymph",
+          "6–9 Crew Mate",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Zilare",
+        "imageFile": "images/heroes/Hero_Zilare.png"
+      },
+      {
+        "name": "Astra",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Navigator",
+        "town": "Cove",
+        "attack": 2,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1630,
+        "specialty": "Casts Cure with effect increased by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Luck",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Cure"
+        ],
+        "starterArmy": [
+          "15–25 Nymph",
+          "6–9 Crew Mate",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Astra",
+        "imageFile": "images/heroes/Hero_Astra.png"
+      },
+      {
+        "name": "Dargem",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Navigator",
+        "town": "Cove",
+        "attack": 2,
+        "defense": 0,
+        "power": 1,
+        "knowledge": 2,
+        "movement": 1630,
+        "specialty": "Casts Air Shield with effect increased by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Air Shield"
+        ],
+        "starterArmy": [
+          "15–25 Nymph",
+          "6–9 Crew Mate",
+          "4–7 Pirate"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Dargem",
+        "imageFile": "images/heroes/Hero_Dargem.png"
+      },
+      {
+        "name": "Henrietta",
+        "race": "Halfling",
+        "gender": "Female",
+        "class": "Mercenary",
+        "town": "Factory",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1700,
+        "specialty": "Increases the Speed of allied Halflings and Halfling Grenadiers by 1 and their Attack and Defense skills by 10% for every level (rounded up).",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Luck",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Halfling",
+          "15–25 Halfling",
+          "15–25 Halfling"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Henrietta",
+        "imageFile": "images/heroes/Hero_Henrietta.png"
+      },
+      {
+        "name": "Sam",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Mercenary",
+        "town": "Factory",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1760,
+        "specialty": "Increases the Speed of allied Mechanics and Engineers by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "7–9 Mechanic",
+          "7–9 Mechanic",
+          "7–9 Mechanic"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Sam",
+        "imageFile": "images/heroes/Hero_Sam.png"
+      },
+      {
+        "name": "Tancred",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Mercenary",
+        "town": "Factory",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Gunslingers and Bounty Hunters by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Archery",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Halfling",
+          "7–9 Mechanic",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Tancred",
+        "imageFile": "images/heroes/Hero_Tancred.png"
+      },
+      {
+        "name": "Melchior",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Mercenary",
+        "town": "Factory",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Diplomacy skill percentage when surrendering.",
+        "skills": [
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          },
+          {
+            "name": "Diplomacy",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Halfling",
+          "7–9 Mechanic",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Melchior",
+        "imageFile": "images/heroes/Hero_Melchior.png"
+      },
+      {
+        "name": "Floribert",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Mercenary",
+        "town": "Factory",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to bonus Health provided by the First Aid Tent.",
+        "skills": [
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          },
+          {
+            "name": "First Aid",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Halfling",
+          "1 First Aid Tent",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Floribert",
+        "imageFile": "images/heroes/Hero_Floribert.png"
+      },
+      {
+        "name": "Wynona",
+        "race": "Dark Elf",
+        "gender": "Female",
+        "class": "Mercenary",
+        "town": "Factory",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases Scouting radius by 1 for every 6 levels.",
+        "skills": [
+          {
+            "name": "Archery",
+            "level": "Basic"
+          },
+          {
+            "name": "Scouting",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Halfling",
+          "7–9 Mechanic",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Wynona",
+        "imageFile": "images/heroes/Hero_Wynona.png"
+      },
+      {
+        "name": "Dury",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Mercenary",
+        "town": "Factory",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Receives a 5% per level bonus to Armorer skill percentage.",
+        "skills": [
+          {
+            "name": "Offense",
+            "level": "Basic"
+          },
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Halfling",
+          "7–9 Mechanic",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Dury",
+        "imageFile": "images/heroes/Hero_Dury.png"
+      },
+      {
+        "name": "Morton",
+        "race": "Goblin",
+        "gender": "Male",
+        "class": "Mercenary",
+        "town": "Factory",
+        "attack": 3,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Ballista's Attack and Defense skills by 30% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Artillery",
+            "level": "Basic"
+          },
+          {
+            "name": "Ballistics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "15–25 Halfling",
+          "1 Ballista",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Morton",
+        "imageFile": "images/heroes/Hero_Morton.png"
+      },
+      {
+        "name": "Celestine",
+        "race": "Halfling",
+        "gender": "Female",
+        "class": "Artificer",
+        "town": "Factory",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1630,
+        "specialty": "Increases the Speed of allied Armadillos and Bellwether Armadillos by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Pathfinding",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Haste"
+        ],
+        "starterArmy": [
+          "15–25 Halfling",
+          "4–6 Armadillo",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Celestine",
+        "imageFile": "images/heroes/Hero_Celestine.png"
+      },
+      {
+        "name": "Todd",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Artificer",
+        "town": "Factory",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Automatons and Sentinel Automatons by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Shield"
+        ],
+        "starterArmy": [
+          "15–25 Halfling",
+          "3–5 Automaton",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Todd",
+        "imageFile": "images/heroes/Hero_Todd.png"
+      },
+      {
+        "name": "Agar",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Artificer",
+        "town": "Factory",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Sandworms and Olgoi-Khorkhoi by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [
+          "View Earth"
+        ],
+        "starterArmy": [
+          "15–25 Halfling",
+          "7–9 Mechanic",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Agar",
+        "imageFile": "images/heroes/Hero_Agar.png"
+      },
+      {
+        "name": "Bertram",
+        "race": "Dwarf",
+        "gender": "Male",
+        "class": "Artificer",
+        "town": "Factory",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Increases kingdom's income by 350 gold per day.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Scholar",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Magic Arrow"
+        ],
+        "starterArmy": [
+          "15–25 Halfling",
+          "7–9 Mechanic",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Bertram",
+        "imageFile": "images/heroes/Hero_Bertram.png"
+      },
+      {
+        "name": "Wrathmont",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Artificer",
+        "town": "Factory",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Casts Frenzy with effect increased by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Intelligence",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Frenzy"
+        ],
+        "starterArmy": [
+          "15–25 Halfling",
+          "7–9 Mechanic",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Wrathmont",
+        "imageFile": "images/heroes/Hero_Wrathmont.png"
+      },
+      {
+        "name": "Ziph",
+        "race": "Gremlin",
+        "gender": "Female",
+        "class": "Artificer",
+        "town": "Factory",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Casts Lightning Bolt with damage increased by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Sorcery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Lightning Bolt"
+        ],
+        "starterArmy": [
+          "15–25 Halfling",
+          "7–9 Mechanic",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ziph",
+        "imageFile": "images/heroes/Hero_Ziph.png"
+      },
+      {
+        "name": "Victoria",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Artificer",
+        "town": "Factory",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Casts Land Mine with damage increased by 10% for every N hero levels, where N is the level of the targeted creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Learning",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Land Mine"
+        ],
+        "starterArmy": [
+          "15–25 Halfling",
+          "7–9 Mechanic",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Victoria",
+        "imageFile": "images/heroes/Hero_Victoria.png"
+      },
+      {
+        "name": "Eanswythe",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Artificer",
+        "town": "Factory",
+        "attack": 0,
+        "defense": 1,
+        "power": 2,
+        "knowledge": 2,
+        "movement": 1560,
+        "specialty": "Casts Weakness with effect increased by 4 for level 1–2 creatures, by 6 for level 3–4 creatures, by 8 for level 5–6 creatures, and by 10 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Estates",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Weakness"
+        ],
+        "starterArmy": [
+          "15–25 Halfling",
+          "7-9 Mechanic",
+          "4–6 Armadillo"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Eanswythe",
+        "imageFile": "images/heroes/Hero_Eanswythe.png"
+      },
+      {
+        "name": "Dhuin",
+        "race": "Snow Elf",
+        "gender": "Male",
+        "class": "Chieftain",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Snow Elves and Steel Elves by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Archery",
+            "level": "Basic"
+          },
+          {
+            "name": "Pathfinding",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Kobold",
+          "3–5 Snow Elf",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Dhuin",
+        "imageFile": "images/heroes/Hero_Dhuin.png"
+      },
+      {
+        "name": "Oidana",
+        "race": "Snow Elf",
+        "gender": "Female",
+        "class": "Chieftain",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Diplomacy skill percentage when surrendering.",
+        "skills": [
+          {
+            "name": "Archery",
+            "level": "Basic"
+          },
+          {
+            "name": "Diplomacy",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Kobold",
+          "6–8 Mountain Ram",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Oidana",
+        "imageFile": "images/heroes/Hero_Oidana.png"
+      },
+      {
+        "name": "Neia",
+        "race": "Snow Elf",
+        "gender": "Female",
+        "class": "Chieftain",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Archery skill percentage.",
+        "skills": [
+          {
+            "name": "Archery",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Kobold",
+          "6–8 Mountain Ram",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Neia",
+        "imageFile": "images/heroes/Hero_Neia.png"
+      },
+      {
+        "name": "Eikthurn",
+        "race": "Jotunn",
+        "gender": "Male",
+        "class": "Chieftain",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1921,
+        "specialty": "Increases the Speed of allied Mountain Rams and Argali by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          },
+          {
+            "name": "Logistics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "6–8 Mountain Ram",
+          "6–8 Mountain Ram",
+          "6–8 Mountain Ram"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Eikthurn",
+        "imageFile": "images/heroes/Hero_Eikthurn.png"
+      },
+      {
+        "name": "Creyle",
+        "race": "Jotunn",
+        "gender": "Female",
+        "class": "Chieftain",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Mammoths and War Mammoths by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Armorer",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Kobold",
+          "6–8 Mountain Ram",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Creyle",
+        "imageFile": "images/heroes/Hero_Creyle.png"
+      },
+      {
+        "name": "Spadum",
+        "race": "Yeti",
+        "gender": "Male",
+        "class": "Chieftain",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Yeti and Yeti Runemasters by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Pathfinding",
+            "level": "Basic"
+          },
+          {
+            "name": "Leadership",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Kobold",
+          "6–8 Mountain Ram",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Spadum",
+        "imageFile": "images/heroes/Hero_Spadum.png"
+      },
+      {
+        "name": "Kynr",
+        "race": "Kobold",
+        "gender": "Male",
+        "class": "Chieftain",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1560,
+        "specialty": "Increases the Speed of allied Kobolds and Kobold Foremen by 1 and their Attack and Defense skills by 10% for every level (rounded up).",
+        "skills": [
+          {
+            "name": "Estates",
+            "level": "Basic"
+          },
+          {
+            "name": "Tactics",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Kobold",
+          "20–30 Kobold",
+          "20–30 Kobold"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Kynr",
+        "imageFile": "images/heroes/Hero_Kynr.png"
+      },
+      {
+        "name": "Ergon",
+        "race": "Human",
+        "gender": "Male",
+        "class": "Chieftain",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 4,
+        "power": 1,
+        "knowledge": 1,
+        "movement": 1500,
+        "specialty": "Receives a 10% reduction to the cost of moving on rough terrain.",
+        "skills": [
+          {
+            "name": "Pathfinding",
+            "level": "Basic"
+          },
+          {
+            "name": "Scouting",
+            "level": "Basic"
+          }
+        ],
+        "spells": [],
+        "starterArmy": [
+          "20–30 Kobold",
+          "6–8 Mountain Ram",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Ergon",
+        "imageFile": "images/heroes/Hero_Ergon.png"
+      },
+      {
+        "name": "Kriv",
+        "race": "Snow Elf",
+        "gender": "Male",
+        "class": "Elder",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Increases the Speed of allied Shamans and Great Shamans by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Advanced"
+          }
+        ],
+        "spells": [
+          "View Air"
+        ],
+        "starterArmy": [
+          "20–30 Kobold",
+          "6–8 Mountain Ram",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Kriv",
+        "imageFile": "images/heroes/Hero_Kriv.png"
+      },
+      {
+        "name": "Glacius",
+        "race": "Snow Elf",
+        "gender": "Male",
+        "class": "Elder",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Casts Frost Ring with Damage increased by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Learning",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Frost Ring"
+        ],
+        "starterArmy": [
+          "20–30 Kobold",
+          "6–8 Mountain Ram",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Glacius",
+        "imageFile": "images/heroes/Hero_Glacius.png"
+      },
+      {
+        "name": "Sial",
+        "race": "Snow Elf",
+        "gender": "Female",
+        "class": "Elder",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Casts Ice Bolt with Damage increased by 10% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Intelligence",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Ice Bolt"
+        ],
+        "starterArmy": [
+          "20–30 Kobold",
+          "6–8 Mountain Ram",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Sial",
+        "imageFile": "images/heroes/Hero_Sial.png"
+      },
+      {
+        "name": "Dalton",
+        "race": "Jotunn",
+        "gender": "Male",
+        "class": "Elder",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Casts Shield with effect increased by 5% for every N hero levels, where N is the level of the target creature.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Armorer",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Shield"
+        ],
+        "starterArmy": [
+          "20–30 Kobold",
+          "6–8 Mountain Ram",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Dalton",
+        "imageFile": "images/heroes/Hero_Dalton.png"
+      },
+      {
+        "name": "Biarma",
+        "race": "Jotunn",
+        "gender": "Female",
+        "class": "Elder",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to bonus Health provided by the First Aid Tent.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "First Aid",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Dispel"
+        ],
+        "starterArmy": [
+          "20–30 Kobold",
+          "1 First Aid Tent",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Biarma",
+        "imageFile": "images/heroes/Hero_Biarma.png"
+      },
+      {
+        "name": "Akka",
+        "race": "Yeti",
+        "gender": "Female",
+        "class": "Elder",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Casts Bloodlust with effect increased by 10 for level 1–2 creatures, by 8 for level 3–4 creatures, by 6 for level 5–6 creatures, and by 4 for level 7 creatures.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Mysticism",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Bloodlust"
+        ],
+        "starterArmy": [
+          "20–30 Kobold",
+          "6–8 Mountain Ram",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Akka",
+        "imageFile": "images/heroes/Hero_Akka.png"
+      },
+      {
+        "name": "Vehr",
+        "race": "Kobold",
+        "gender": "Female",
+        "class": "Elder",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Increases kingdom's income by 350 gold per day.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Eagle Eye",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "View Earth"
+        ],
+        "starterArmy": [
+          "20–30 Kobold",
+          "6–8 Mountain Ram",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Vehr",
+        "imageFile": "images/heroes/Hero_Vehr.png"
+      },
+      {
+        "name": "Allora",
+        "race": "Human",
+        "gender": "Female",
+        "class": "Elder",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Receives a 5% per level bonus to Sorcery skill percentage.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Sorcery",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Haste"
+        ],
+        "starterArmy": [
+          "20–30 Kobold",
+          "6–8 Mountain Ram",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Allora",
+        "imageFile": "images/heroes/Hero_Allora.png"
+      },
+      {
+        "name": "Haugir",
+        "race": "Jotunn",
+        "gender": "Male",
+        "class": "Elder",
+        "town": "Bulwark",
+        "attack": 0,
+        "defense": 1,
+        "power": 1,
+        "knowledge": 3,
+        "movement": 1500,
+        "specialty": "Receives a bonus of 75 extra movement points at sea per level.",
+        "skills": [
+          {
+            "name": "Wisdom",
+            "level": "Basic"
+          },
+          {
+            "name": "Navigation",
+            "level": "Basic"
+          }
+        ],
+        "spells": [
+          "Dispel"
+        ],
+        "starterArmy": [
+          "20–30 Kobold",
+          "6–8 Mountain Ram",
+          "3–5 Snow Elf"
+        ],
+        "url": "https://heroes.thelazy.net/index.php/Haugir",
+        "imageFile": "images/heroes/Hero_Haugir.png"
+      }
+    ]
+  }
+}
