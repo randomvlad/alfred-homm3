@@ -178,6 +178,10 @@ def map_object_row(item):
 def creature_row(item):
     name = item["name"]
     row = make_row(item, "Creature", [item["town"], "creature"], "", card="creature")
+    # Both growths share a row, as the stat table has no height left for another one.
+    growth = f"{item['growth']} / week"
+    if item["growthMax"] is not None:
+        growth += f" (max {item['growthMax']})"
     row.update(
         {
             "creaturePortrait": data_image(name, item["portraitImageFile"]),
@@ -190,7 +194,7 @@ def creature_row(item):
             "creatureDamage": f"{item['damageMin']}–{item['damageMax']}",
             "creatureHealth": str(item["health"]),
             "creatureSpeed": str(item["speed"]),
-            "creatureGrowth": f"{item['growth']} / week",
+            "creatureGrowth": growth,
             "creatureTown": item["town"],
             "creatureLevel": item["level"],
         }
