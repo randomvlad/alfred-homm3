@@ -1,0 +1,35 @@
+{
+  "type": "view",
+  "layout": "border",
+  "components": [
+    {
+      "constraints": { "region": "centre" },
+      "type": "view",
+      "layout": "border",
+      "padding": 6,
+      "components": [
+        {
+          "constraints": { "region": "left", "position": "left" },
+          "type": "label",
+          "text": "{param:label}",
+          "colour": "#EFE6CF",
+          "font": { "size": 15, "weight": "semibold" }
+        },
+        {
+          "constraints": { "region": "centre", "position": "right", "stretch": "horizontal" },
+          "id": "creature{param:stat}",
+          "type": "label",
+          "colour": "#FFFFFF",
+          "font": { "size": 15, "weight": "semibold" },
+          "textalign": "right"
+        }
+      ]
+    },
+    {
+      "constraints": { "region": "bottom", "size": { "height": 1 } },
+      "type": "view",
+      "background": "#A8873F40",
+      "components": []
+    }
+  ]
+}

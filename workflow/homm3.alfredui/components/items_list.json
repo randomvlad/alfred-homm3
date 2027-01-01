@@ -24,7 +24,18 @@
             "skillLevel3": "{value:self.selected.skillLevel3}",
             "skillText1": "{value:self.selected.skillText1}",
             "skillText2": "{value:self.selected.skillText2}",
-            "skillText3": "{value:self.selected.skillText3}"
+            "skillText3": "{value:self.selected.skillText3}",
+            "creaturePortrait": "{value:self.selected.creaturePortrait}",
+            "creatureCost": "{value:self.selected.creatureCost}",
+            "creatureSpecial": "{value:self.selected.creatureSpecial}",
+            "creatureAttack": "{value:self.selected.creatureAttack}",
+            "creatureDefense": "{value:self.selected.creatureDefense}",
+            "creatureDamage": "{value:self.selected.creatureDamage}",
+            "creatureHealth": "{value:self.selected.creatureHealth}",
+            "creatureSpeed": "{value:self.selected.creatureSpeed}",
+            "creatureGrowth": "{value:self.selected.creatureGrowth}",
+            "creatureTown": "{value:self.selected.creatureTown}",
+            "creatureLevel": "{value:self.selected.creatureLevel}"
           },
           "src": {
             "update": {
@@ -46,7 +57,20 @@
                 "skillLevel3": { "text": "{var:skillLevel3}" },
                 "skillText1": { "text": "{var:skillText1}" },
                 "skillText2": { "text": "{var:skillText2}" },
-                "skillText3": { "text": "{var:skillText3}" }
+                "skillText3": { "text": "{var:skillText3}" },
+                "creatureImage": { "image": { "type": "file", "src": "{var:imageSrc}" } },
+                "creatureName": { "text": "{var:name}" },
+                "creaturePortrait": { "image": { "type": "file", "src": "{var:creaturePortrait}" } },
+                "creatureCost": { "text": "{var:creatureCost}" },
+                "creatureSpecial": { "text": "{var:creatureSpecial}" },
+                "creatureAttack": { "text": "{var:creatureAttack}" },
+                "creatureDefense": { "text": "{var:creatureDefense}" },
+                "creatureDamage": { "text": "{var:creatureDamage}" },
+                "creatureHealth": { "text": "{var:creatureHealth}" },
+                "creatureSpeed": { "text": "{var:creatureSpeed}" },
+                "creatureGrowth": { "text": "{var:creatureGrowth}" },
+                "creatureTown": { "text": "{var:creatureTown}" },
+                "creatureLevel": { "text": "{var:creatureLevel}" }
               }
             }
           }

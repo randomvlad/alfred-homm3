@@ -9,7 +9,9 @@ of item_details.json shows the item: "item" shows "imageSrc", "name" and the
 markdown "details", so each type decides what it shows; "skill" shows "name" and
 a level name, image and markdown text per skill level ("skillLevel1", "skillImage1",
 "skillText1", ...); "dwelling" shows "name", then "imageSrc" at its own size
-above "details". Spells use the "item" card. "type" is shown above every card.
+above "details"; "creature" shows "imageSrc" and "name", then a portrait, cost, stat
+table and special abilities from the "creature..." keys. Spells use the "item" card.
+"type" is shown above every card.
 The "changed" event in items_list.json copies them into the cards. To add a type,
 write a function that returns make_row(...) and call it in main().
 """
@@ -175,21 +177,25 @@ def map_object_row(item):
 
 def creature_row(item):
     name = item["name"]
-    details = lines(
-        f"**Attack Skill:** {item['attack']}",
-        f"**Defense Skill:** {item['defense']}",
-        f"**Damage:** {item['damageMin']}-{item['damageMax']}",
-        f"**Health:** {item['health']}",
-        f"**Speed:** {item['speed']}",
-        f"**Growth:** {item['growth']} / week",
-        f"**Cost:** {plain(name, format_cost(item['cost']))}",
-        f"**Special:** {plain(name, item['special']) or 'None'}",
-        f"**Town:** {plain(name, item['town'])}",
-        f"**Level:** {item['level']}",
+    row = make_row(item, "Creature", [item["town"], "creature"], "", card="creature")
+    row.update(
+        {
+            "creaturePortrait": data_image(name, item["portraitImageFile"]),
+            # One resource per line.
+            "creatureCost": format_cost(item["cost"]).replace(", ", "\n"),
+            # The special text is a markdownarea, so it scrolls when it is too long.
+            "creatureSpecial": f"**Special:** {plain(name, item['special']) or 'None'}",
+            "creatureAttack": str(item["attack"]),
+            "creatureDefense": str(item["defense"]),
+            "creatureDamage": f"{item['damageMin']}–{item['damageMax']}",
+            "creatureHealth": str(item["health"]),
+            "creatureSpeed": str(item["speed"]),
+            "creatureGrowth": f"{item['growth']} / week",
+            "creatureTown": item["town"],
+            "creatureLevel": item["level"],
+        }
     )
-    return make_row(
-        item, "Creature", [item["town"], "creature"], details
-    )
+    return row
 
 
 def hero_row(item):
